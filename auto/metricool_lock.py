@@ -11,7 +11,7 @@ def serializar(marca, timeout=1800):
         def executar(*args, **kwargs):
             pasta = Path.home()/'.local/share/metricool-intervalo'
             pasta.mkdir(parents=True, exist_ok=True)
-            with (pasta/('inematds_'+marca+'.publicacao.lock')).open('w') as lock:
+            with (pasta/('linnoff88-dev_'+marca+'.publicacao.lock')).open('w') as lock:
                 limite = time.monotonic()+timeout
                 while True:
                     try:

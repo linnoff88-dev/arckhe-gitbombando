@@ -1,6 +1,6 @@
 🔥 **Top 8 do GitHub · segurança digital · 12/11/2026**
 
-Saiu o carrossel com os 8 repositórios de segurança digital que mais crescem no GitHub, do teste de invasão feito por agentes de IA ao rastreio de cripto roubada. Veja quais você já pode testar. Cursos de IA grátis no inema.club, direto na internet.
+Saiu o carrossel com os 8 repositórios de segurança digital que mais crescem no GitHub, do teste de invasão feito por agentes de IA ao rastreio de cripto roubada. Veja quais você já pode testar. Cursos de IA grátis no ARCKHÉ AI, direto na internet.
 
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-carrossel-area/slides/10-fecho.png]]
 ---

@@ -7,8 +7,8 @@
 - 23 testes locais aprovados; publicação real dos carrosséis e vídeos pelo Codex/MCP.
 
 ## 1.7.0 — 15/11/2026
-- Metricool integrado à assinatura Codex: consulta e publicação usam MCP metricool-inematds no perfil autenticado ~/.codex-2. Claude segue disponível por configuração.
-- Ferramentas MCP limitadas por etapa, shell sem escrita, demais conectores desativados só na chamada e confirmação obrigatória da conta inematds.
+- Metricool integrado à assinatura Codex: consulta e publicação usam MCP metricool-linnoff88-dev no perfil autenticado ~/.codex-2. Claude segue disponível por configuração.
+- Ferramentas MCP limitadas por etapa, shell sem escrita, demais conectores desativados só na chamada e confirmação obrigatória da conta linnoff88-dev.
 - Legendas anexadas ao executor, JSON do conector normalizado e verificação de mídia já agendada para evitar duplicação.
 - Agenda com horário inválido bloqueia agendamento; retomada de semana/mês respeita 2h/4h após horário efetivo do dia.
 - 21 testes locais e consulta real de agenda pelo executor integrado aprovados.
@@ -36,16 +36,16 @@
 - Vídeo gera às 09:00 (era 06:30) e publica às 11:00; semana às 13:00 e mês às 15:00 (YouTube e Metricool).
 - Capa: quando título + manchete passam de 600 px, mede pelo TOP 10 amarelo e sobe a arte (manchete não cai atrás do avatar).
 - Whisper: tapa-buraco retranscreve só o buraco (pulava o pódio de novo).
-- Carrossel: vai para o Instagram/TikTok inema.tech (marca FTD, lives3); legenda sem link; gancho encolhe até caber;
-  lista do fecho com reticências; QR code legível no README é descartado; cartão INEMA quando falta imagem;
+- Carrossel: vai para o Instagram/TikTok ARCKHÉ.tech (marca FTD, lives3); legenda sem link; gancho encolhe até caber;
+  lista do fecho com reticências; QR code legível no README é descartado; cartão ARCKHÉ quando falta imagem;
   filtro de tema da área (`claude -p`) tira projeto que só usa a etiqueta.
 - Revisores: defeito pequeno que não atrapalha entender vira sugestão e a peça segue (Nei: "pouca coisa, deixa rodar").
 
 ## 1.2.0 — 04/11/2026
 - Dois carrosséis diários (`carrossel/`, `auto/carrossel.sh`): Top 10 do GitHub às 14h e Top da área às 18h (uma área por dia da
   semana, busca por tópico na API do GitHub). Slide no estilo "repositório da semana": gancho, print do README, o que é, 2
-  benefícios, como usa e link. Portão de texto e de desenho + revisor `claude -p`. Publica no tópico fixo do INEMA.DEV
-  (álbum), no Instagram (carrossel) e no TikTok (fotos) inema.tds pelo Metricool e avisa no v3.
+  benefícios, como usa e link. Portão de texto e de desenho + revisor `claude -p`. Publica no tópico fixo do ARCKHÉ.DEV
+  (álbum), no Instagram (carrossel) e no TikTok (fotos) ARCKHÉ.tds pelo Metricool e avisa no v3.
 - Vídeo: gera às 06:30 (estúdio HeyGen livre) e publica às 11:00 (`GB_PUBLICAR_AS`), no lugar das 16:00.
 
 ## 1.1.0 — 04/11/2026
@@ -60,4 +60,4 @@
 ## 1.0.0 — 28/10/2026
 - Primeira versão: coleta do GitHub Trending (dia/semana/mês) ordenada por estrelas ganhas, retrato de estrelas de hora em hora,
   roteiro por `claude -p`, cartões dos 10 projetos + ranking, capa do Codex, avatar no estúdio HeyGen, painel com contador e
-  gráfico, revisor `claude -p`, publicação no lives4 + bot v3 + tópico fixo no INEMA.TOOLS, timer diário às 16:00.
+  gráfico, revisor `claude -p`, publicação no lives4 + bot v3 + tópico fixo no ARCKHÉ.TOOLS, timer diário às 16:00.

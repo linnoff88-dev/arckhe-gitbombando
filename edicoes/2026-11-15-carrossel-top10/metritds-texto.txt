@@ -1,6 +1,6 @@
 Top 10 do GitHub · 15/11/2026
 
-O Google Chrome dominou o dia no GitHub com duas ferramentas para deixar a sua IA melhor em criar e testar sites. Passe o carrossel e veja os 10 projetos que mais cresceram hoje. No inema.club está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.
+O Google Chrome dominou o dia no GitHub com duas ferramentas para deixar a sua IA melhor em criar e testar sites. Passe o carrossel e veja os 10 projetos que mais cresceram hoje. No ARCKHÉ AI está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.
 
 1. GoogleChrome/modern-web-guidance-src
 2. backnotprop/plannotator
@@ -13,5 +13,5 @@ O Google Chrome dominou o dia no GitHub com duas ferramentas para deixar a sua I
 9. louislam/uptime-kuma
 10. martin-olivier/airgorah
 
-Tá tudo no inema.club: lá você aprende a integrar estes projetos em vez de só copiar, direto na internet
-#github #opensource #ia #programacao #inemaclub
+Tá tudo no ARCKHÉ AI: lá você aprende a integrar estes projetos em vez de só copiar, direto na internet
+#github #opensource #ia #programacao #ARCKHÉclub

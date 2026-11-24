@@ -1,6 +1,6 @@
 Top 10 do GitHub · 11/11/2026
 
-Meta, OpenAI e Google Chrome abriram projetos novos e o GitHub inteiro foi atrás. Arrasta para o lado e veja os 10 que mais ganharam estrelas hoje, explicados em português simples. Quer aprender a usar IA de graça? Está tudo no inema.club.
+Meta, OpenAI e Google Chrome abriram projetos novos e o GitHub inteiro foi atrás. Arrasta para o lado e veja os 10 que mais ganharam estrelas hoje, explicados em português simples. Quer aprender a usar IA de graça? Está tudo no ARCKHÉ AI.
 
 1. meta/astryx
 2. we-promise/sure
@@ -13,5 +13,5 @@ Meta, OpenAI e Google Chrome abriram projetos novos e o GitHub inteiro foi atrá
 9. TheAlgorithms/Java
 10. openai/codex-security
 
-Cursos grátis de IA em inema.club
-#github #opensource #ia #programacao #inemaclub
+Cursos grátis de IA em ARCKHÉ AI
+#github #opensource #ia #programacao #ARCKHÉclub

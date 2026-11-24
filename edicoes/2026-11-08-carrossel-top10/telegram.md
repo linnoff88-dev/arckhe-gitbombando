@@ -1,6 +1,6 @@
 🔥 **Top 10 do GitHub · 08/11/2026**
 
-Saiu o Top 10 do GitHub de hoje: Google, Anthropic e Cloudflare liberaram as receitas que ensinam a IA a trabalhar. Veja no carrossel o que cada projeto faz. Os cursos grátis para aprender a usar estão no inema.club.
+Saiu o Top 10 do GitHub de hoje: Google, Anthropic e Cloudflare liberaram as receitas que ensinam a IA a trabalhar. Veja no carrossel o que cada projeto faz. Os cursos grátis para aprender a usar estão no ARCKHÉ AI.
 
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/10-9.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/11-10.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-carrossel-top10/slides/12-fecho.png]]
 ---

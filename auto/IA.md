@@ -50,7 +50,7 @@ Somente depois de o Nei autorizar expressamente a API da Anthropic para as etapa
 2. Selecionar cada etapa desejada, por exemplo:
 
 ```bash
-./ia configurar roteiro --tipo api --motor anthropic --modelo claude-opus-5-5 --esforco low --chave-nome inemapro-api-key
+./ia configurar roteiro --tipo api --motor anthropic --modelo claude-opus-5-5 --esforco low --chave-nome ARCKHÉpro-api-key
 ./ia validar
 ```
 
@@ -68,7 +68,7 @@ python3 -m unittest discover -s tests -v
 bash -n auto/rodar.sh auto/carrossel.sh auto/metritds.sh
 ```
 
-A trava de intervalo usada pelo projeto está em `auto/intervalo.py`, cópia local da regra de 1 h do metricool-inematds com a chamada de IA substituída pelo executor. Não altera o serviço compartilhado dos outros projetos. As marcas continuam usando o registro compartilhado de horários em `~/.local/share/metricool-intervalo/`.
+A trava de intervalo usada pelo projeto está em `auto/intervalo.py`, cópia local da regra de 1 h do metricool-linnoff88-dev com a chamada de IA substituída pelo executor. Não altera o serviço compartilhado dos outros projetos. As marcas continuam usando o registro compartilhado de horários em `~/.local/share/metricool-intervalo/`.
 
 Verificação anterior, v1.4.0 (15/11/2026): 12 testes passaram e o portão real aprovou uma ficha de 13 partes/2.272 caracteres em pasta temporária. A chamada mínima real do Claude aceitou as opções, mas retornou o limite semanal até 16/11 às 21h; não houve resposta de modelo nem publicação.
 
@@ -102,7 +102,7 @@ Os dois motores geraram uma ficha do Top 10 de 14/11, com os mesmos dados e o me
 
 | Motor | Modelo / esforço | Resultado do roteiro | Tempo observado |
 |---|---|---|---|
-| API Anthropic, chave inemapro-api-key | claude-opus-5-5 / low | 13 partes, 2.275 caracteres, aprovado | 37,87 s |
+| API Anthropic, chave ARCKHÉpro-api-key | claude-opus-5-5 / low | 13 partes, 2.275 caracteres, aprovado | 37,87 s |
 | Assinatura Codex | gpt-6.1-sol / medium | 13 partes, 1.945 caracteres, aprovado | 42,15 s |
 
 A chamada Anthropic retornou o modelo claude-opus-5-5 e registrou 22.138 tokens de entrada e 4.649 de saída (1.643 de raciocínio). São contagens medidas, não estimativa de custo em dinheiro. O teste Codex usou a assinatura, sem chave de API.
@@ -113,21 +113,21 @@ O script `tests/teste_motores_reais.py` permite repetir o teste em um destino no
 
 ## Ativação em produção — 15/11/2026 (v1.6.0)
 
-Pedido posterior do Nei: “entao deixa ele operacional com claude api, ok”. Anthropic ativada em roteiro, revisao_video, carrossel_filtro, carrossel_textos e carrossel_revisao. Chave referenciada: inemapro-api-key no wifi/.env. Os modelos e esforços permanecem Opus 5.5/low para texto/filtro e Opus 5.5/medium para revisão. O YAML registra a autorização e limita o uso às cinco etapas. Não é necessário reiniciar os timers; as próximas chamadas leem a configuração.
+Pedido posterior do Nei: “entao deixa ele operacional com claude api, ok”. Anthropic ativada em roteiro, revisao_video, carrossel_filtro, carrossel_textos e carrossel_revisao. Chave referenciada: ARCKHÉpro-api-key no wifi/.env. Os modelos e esforços permanecem Opus 5.5/low para texto/filtro e Opus 5.5/medium para revisão. O YAML registra a autorização e limita o uso às cinco etapas. Não é necessário reiniciar os timers; as próximas chamadas leem a configuração.
 
 A capa permanece Codex por assinatura. A consulta da agenda e o agendamento pelo Metricool permanecem Claude por assinatura/MCP: a API de texto não fornece esse conector. Portanto, o limite semanal da assinatura ainda pode impedir a publicação no Metricool, embora texto e revisão já usem API. Não houve reexecução de edições anteriores nesta ativação. OpenAI/OpenRouter seguem desativadas.
 
 ## Metricool pelo Codex em operação — 15/11/2026 (v1.7.0)
 
-Pedido do Nei: integrar o conector Codex e publicar pendências seguindo as regras. metricool_agenda e metricool_publicacao passaram para assinatura/codex, gpt-6.1-sol/medium, codex_home ~/.codex-2 e mcp_servidor metricool-inematds. A consulta real pelo executor integrado funcionou. Os demais servidores MCP ficam desativados somente nessa execução; o conector correto expõe apenas as ferramentas necessárias à etapa. O shell permanece read-only, e as legendas são anexadas sem precisar ler arquivos por shell.
+Pedido do Nei: integrar o conector Codex e publicar pendências seguindo as regras. metricool_agenda e metricool_publicacao passaram para assinatura/codex, gpt-6.1-sol/medium, codex_home ~/.codex-2 e mcp_servidor metricool-linnoff88-dev. A consulta real pelo executor integrado funcionou. Os demais servidores MCP ficam desativados somente nessa execução; o conector correto expõe apenas as ferramentas necessárias à etapa. O shell permanece read-only, e as legendas são anexadas sem precisar ler arquivos por shell.
 
-Antes de agendar, o executor exige ownerUsername inematds@gmail.com. A marca do vídeo é inema.tds/7797870 e a dos carrosséis é FTD/7908265. A consulta precisa devolver horários válidos para preservar o intervalo de 1 hora por marca; caso contrário, não agenda. O publicador consulta a mesma mídia no dia alvo antes de criar e não deve duplicá-la. O JSON final é normalizado em uma linha.
+Antes de agendar, o executor exige ownerUsername linnoff88-dev@gmail.com. A marca do vídeo é ARCKHÉ.tds/7797870 e a dos carrosséis é FTD/7908265. A consulta precisa devolver horários válidos para preservar o intervalo de 1 hora por marca; caso contrário, não agenda. O publicador consulta a mesma mídia no dia alvo antes de criar e não deve duplicá-la. O JSON final é normalizado em uma linha.
 
 Capa continua Codex/image_gen, e texto/revisão continuam API Anthropic. OpenAI/OpenRouter permanecem desativadas. Os registros antigos de dependência do Claude acima descrevem versões anteriores. A publicação não depende mais da cota semanal do Claude; depende da autenticação vigente do conector no perfil Codex configurado.
 
 ## Proteções de publicação verificadas na retomada
 
-Na v1.7.1, consulta da agenda, criação e registro ficam sob trava por marca em ~/.local/share/metricool-intervalo/inematds_<marca>.publicacao.lock. Marcas diferentes não se bloqueiam. Isso corrige a corrida em que duas consultas simultâneas viam o mesmo horário livre. O recibo é conferido novamente dentro da trava.
+Na v1.7.1, consulta da agenda, criação e registro ficam sob trava por marca em ~/.local/share/metricool-intervalo/linnoff88-dev_<marca>.publicacao.lock. Marcas diferentes não se bloqueiam. Isso corrige a corrida em que duas consultas simultâneas viam o mesmo horário livre. O recibo é conferido novamente dentro da trava.
 
 O MP4 aprovado permanece em video.mp4. O publicador gera video-social.mp4 em 720p, AAC e faststart, mais leve para a ingestão do Metricool, e resolve o redirecionamento público da release para seu CDN. O endereço CDN pode conter assinatura temporária e não deve ser impresso em relatórios. Na retomada, o original de 31 MB falhou no download remoto; a cópia de 11 MB foi aceita. Publicações já existentes não devem ser recriadas.
 

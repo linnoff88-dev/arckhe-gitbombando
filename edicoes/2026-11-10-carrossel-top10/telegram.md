@@ -1,6 +1,6 @@
 🔥 **Top 10 do GitHub · 10/11/2026**
 
-Saiu o Top 10 do GitHub de hoje: receitas para o Claude, um navegador só da IA e o kit de telas da Meta. Veja o carrossel e escolha o que testar primeiro. Cursos grátis de IA no inema.club.
+Saiu o Top 10 do GitHub de hoje: receitas para o Claude, um navegador só da IA e o kit de telas da Meta. Veja o carrossel e escolha o que testar primeiro. Cursos grátis de IA no ARCKHÉ AI.
 
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/10-9.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/11-10.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-top10/slides/12-fecho.png]]
 ---

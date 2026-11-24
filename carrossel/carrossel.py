@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Carrosséis diários do Bombando no GitHub (Instagram/TikTok inema.tech, marca FTD do lives3 + tópico no INEMA.DEV; Nei 09/11/2026: "carrossel no lives3, os outros no lives4").
+"""Carrosséis diários do Bombando no GitHub (Instagram/TikTok ARCKHÉ.tech, marca FTD do lives3 + tópico no ARCKHÉ.DEV; Nei 09/11/2026: "carrossel no lives3, os outros no lives4").
 
 Dois tipos (Nei, 04/11/2026: "2 carrosséis e 1 vídeo diário"):
   top10  — os 10 do GitHub Trending do dia (reusa a coleta do vídeo da manhã), sai às 14h
@@ -10,7 +10,7 @@ Dois tipos (Nei, 04/11/2026: "2 carrosséis e 1 vídeo diário"):
   python3 carrossel/carrossel.py montar   <pasta>      prints do README → slides.json → slides/*.png + portão + folha.jpg
   python3 carrossel/carrossel.py revisar  <pasta>      claude -p olha a folha (carrossel/revisor.md) → revisao.json
   python3 carrossel/carrossel.py fazer    <pasta> top10|area [dia]   tudo acima, na ordem
-  python3 carrossel/carrossel.py publicar <pasta>      Telegram INEMA.DEV → metritds (Instagram + TikTok) → aviso azul no v3
+  python3 carrossel/carrossel.py publicar <pasta>      Telegram ARCKHÉ.DEV → metritds (Instagram + TikTok) → aviso azul no v3
 
 Desligar partes: SEM_TG=1 SEM_METRI=1 SEM_BOT=1. RASCUNHO=1 agenda no Metricool como rascunho.
 """
@@ -33,11 +33,11 @@ R = AQUI.parent
 sys.path.insert(0, str(R))
 from auto.ia import executar as executar_ia
 from auto.metricool_lock import serializar
-CONTA = "@inema.tech"
-GRUPO_TG = "INEMA.DEV"
+CONTA = "@ARCKHÉ.tech"
+GRUPO_TG = "ARCKHÉ.DEV"
 TOPICO_TG = R / "auto/telegram-topico-carrossel.txt"
 HIST = R / "historico/carrossel-area.jsonl"
-AGENDA = "Todo dia no <b>@inema.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"
+AGENDA = "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"
 ICONES = {"zap", "video", "image", "mic", "code", "terminal", "bot", "brain", "shield", "lock", "search", "globe", "layers",
           "clock", "cpu", "database", "wand", "chart", "folder", "link", "chat", "download"}
 PROIBIDO = re.compile(r"revolucion|incrível|inacreditável|insano|mude sua vida|!!|\bmort[eoa]s?\b|\btu\b|\bteu\b", re.I)
@@ -299,8 +299,8 @@ def textos_pub(cd, d, S, t):
     links = "\n".join(f"{s['pos']}. {s['nome']}" for s in S["slides"])
     titulo = (f"Top {len(S['slides'])} do GitHub · {S['data_br']}" if d["tipo"] == "top10"
               else f"Top {len(S['slides'])} do GitHub · {d['area']['curto']} · {S['data_br']}")
-    leg = (f"{titulo}\n\n{t['legenda_abertura'].strip()}\n\n{links}\n\nTá tudo no inema.club: lá você aprende a integrar estes projetos em vez de só copiar, direto na internet\n"
-           f"#github #opensource #ia #programacao #inemaclub")
+    leg = (f"{titulo}\n\n{t['legenda_abertura'].strip()}\n\n{links}\n\nTá tudo no ARCKHÉ AI: lá você aprende a integrar estes projetos em vez de só copiar, direto na internet\n"
+           f"#github #opensource #ia #programacao #ARCKHÉclub")
     return titulo, leg[:2150]
 
 
@@ -337,20 +337,20 @@ def telegram(cd, d, S, t, titulo):
         for ln in reversed((tg / "logs/postagens.jsonl").read_text().strip().splitlines()[-20:]):
             ev = json.loads(ln)
             if ev.get("etapa") == "criar_topico" and ev.get("titulo", "").startswith("BOMBANDO NO GITHUB - Carross"):
-                TOPICO_TG.write_text(f"{ev['topico']}\n"); log("tópico do INEMA.DEV criado:", ev["topico"]); break
+                TOPICO_TG.write_text(f"{ev['topico']}\n"); log("tópico do ARCKHÉ.DEV criado:", ev["topico"]); break
     return True
 
 
 @serializar("FTD")
 def metritds(cd, d, S, leg, titulo):
-    """carrossel no Instagram + TikTok (modo foto) inema.tech (marca FTD) pelo Metricool da conta inematds (claude -p, assinatura)"""
+    """carrossel no Instagram + TikTok (modo foto) ARCKHÉ.tech (marca FTD) pelo Metricool da conta linnoff88-dev (claude -p, assinatura)"""
     marca = cd / "metritds.txt"
     if marca.exists() and not os.environ.get("RASCUNHO") and not os.environ.get("FORCAR"):
         log("metritds: já agendado"); return {"ok": True, "redes": marca.read_text().splitlines()[1:2]}
     rel = "social"
-    if subprocess.run(["gh", "release", "view", rel, "-R", "inematds/gitbombando"], capture_output=True).returncode:
-        subprocess.run(["gh", "release", "create", rel, "-R", "inematds/gitbombando", "--title", "Vídeos para redes sociais",
-                        "--notes", "Cópias das peças do Bombando no GitHub usadas pelo Metricool (Instagram/TikTok inema.tds)."],
+    if subprocess.run(["gh", "release", "view", rel, "-R", "linnoff88-dev/gitbombando"], capture_output=True).returncode:
+        subprocess.run(["gh", "release", "create", rel, "-R", "linnoff88-dev/gitbombando", "--title", "Vídeos para redes sociais",
+                        "--notes", "Cópias das peças do Bombando no GitHub usadas pelo Metricool (Instagram/TikTok ARCKHÉ.tds)."],
                        capture_output=True)
     urls = []
     with tempfile.TemporaryDirectory() as tmp:
@@ -359,15 +359,15 @@ def metritds(cd, d, S, leg, titulo):
             j = Path(tmp) / f"gitbombando-{cd.name}-{k:02d}.jpg"
             Image.open(p).convert("RGB").save(j, quality=92)
             arqs.append(j)
-            urls.append(f"https://github.com/inematds/gitbombando/releases/download/{rel}/{j.name}")
-        r = subprocess.run(["gh", "release", "upload", rel, *map(str, arqs), "-R", "inematds/gitbombando", "--clobber"],
+            urls.append(f"https://github.com/linnoff88-dev/gitbombando/releases/download/{rel}/{j.name}")
+        r = subprocess.run(["gh", "release", "upload", rel, *map(str, arqs), "-R", "linnoff88-dev/gitbombando", "--clobber"],
                            capture_output=True, text=True, timeout=900)
         if r.returncode:
             return {"ok": False, "erro": "upload na release: " + r.stderr[:200]}
     (cd / "metritds-texto.txt").write_text(leg)
     alvo = time.time() + 600
     if not os.environ.get("RASCUNHO"):   # trava de 1 h entre posts da marca (Nei, 12/11/2026); INTERVALO_LIVRE=1 libera
-        t = subprocess.run(["python3", str(TRAVA), "--conector", "metricool-inematds", "--marca", "FTD", "--alvo", str(int(alvo)), "--cwd", str(cd)],
+        t = subprocess.run(["python3", str(TRAVA), "--conector", "metricool-linnoff88-dev", "--marca", "FTD", "--alvo", str(int(alvo)), "--cwd", str(cd)],
                            capture_output=True, text=True)
         log("metritds:", t.stderr.strip()[-200:])
         if t.returncode:
@@ -375,8 +375,8 @@ def metritds(cd, d, S, leg, titulo):
         alvo = int(t.stdout.split()[-1])
     quando = time.strftime("%Y-%m-%dT%H:%M:00", time.gmtime(alvo))   # UTC (lição do metricool-pub2)
     rascunho = "true" if os.environ.get("RASCUNHO") else "false"
-    pedido = f"""Use só as ferramentas do servidor MCP metricool-inematds.
-1) getBrandSettings: use a marca FTD (blogId 7908265, Instagram + TikTok inema.tech) e veja em networksData se instagram e tiktok estão conectados.
+    pedido = f"""Use só as ferramentas do servidor MCP metricool-linnoff88-dev.
+1) getBrandSettings: use a marca FTD (blogId 7908265, Instagram + TikTok ARCKHÉ.tech) e veja em networksData se instagram e tiktok estão conectados.
 2) Consulte getScheduledPosts da marca no dia alvo. Se a MESMA mídia já estiver agendada, retorne ok=true com as redes/planner existentes e não duplique. Caso contrário, createScheduledPost UMA vez com as redes conectadas (das duas) em providers. É um CARROSSEL DE IMAGENS (não vídeo):
    date = {quando}Z ; publicationDate = {{dateTime: "{quando}", timezone: "UTC"}}
    media = {json.dumps(urls)} (nesta ordem, todas)
@@ -388,7 +388,7 @@ def metritds(cd, d, S, leg, titulo):
 3) Responda APENAS uma linha JSON, sem crase: {{"ok":true|false,"redes":[...],"faltam":[...],"planner":[...],"erro":"texto ou vazio"}}"""
     try:
         resposta = executar_ia("metricool_publicacao", pedido, cd, agente=True, arquivos=[cd / "metritds-texto.txt"],
-                    ferramentas="mcp__metricool-inematds__getBrandSettings mcp__metricool-inematds__getScheduledPosts mcp__metricool-inematds__createScheduledPost Read")
+                    ferramentas="mcp__metricool-linnoff88-dev__getBrandSettings mcp__metricool-linnoff88-dev__getScheduledPosts mcp__metricool-linnoff88-dev__createScheduledPost Read")
     except Exception as e:
         return {"ok": False, "erro": str(e)}
     (cd / "metritds.log").write_text(resposta)
@@ -421,7 +421,7 @@ def cmd_publicar(cd):
               f"ok · {', '.join(res.get('redes', []))}" + (" (RASCUNHO)" if os.environ.get("RASCUNHO") else "") if res.get("ok")
               else f"⚠ NÃO AGENDOU: {res.get('erro', '')[:200]}")
     msg = (f"{faixa}\n🔵 CARROSSEL PUBLICADO DIRETO · {titulo}\n{faixa}\n"
-           f"Telegram {GRUPO_TG}: {tg_txt}\nInstagram/TikTok inema.tech (FTD): {mt_txt}"
+           f"Telegram {GRUPO_TG}: {tg_txt}\nInstagram/TikTok ARCKHÉ.tech (FTD): {mt_txt}"
            + (f"\nAinda não conectadas: {', '.join(res['faltam'])}" if res.get("faltam") else "")
            + f"\n{len(S['slides']) + 2} slides · revisor: {rev.get('veredito', '?')}"
            + (f"\n🟥 SUGESTÃO: {rev['sugestao'][:300]}" if rev.get("sugestao") else ""))

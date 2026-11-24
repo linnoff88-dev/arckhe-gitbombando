@@ -4,13 +4,13 @@ Motor de telejornal copiado do r7ex (que veio do eventosextremospub); roda sozin
 
   python3 gb.py coletar <pasta> [dia|semana|mes]   Top 10 → pesquisa/top10.json (coleta/trending.py)
   python3 gb.py checar <pasta>            portão do roteiro (ficha.yaml escrita pelo claude -p a partir de auto/roteiro.md)
-  python3 gb.py imagens <pasta>           Codex desenha a capa (manchete); cartões dos 10 projetos + ranking; imagem padrão do inema.club
+  python3 gb.py imagens <pasta>           Codex desenha a capa (manchete); cartões dos 10 projetos + ranking; imagem padrão do ARCKHÉ AI
   python3 gb.py avatar <pasta>            avatar no estúdio do HeyGen (precisa de avatar/APROVADO_HEYGEN)
   python3 gb.py cena <pasta>              tempos das palavras + ritmo + cena.js
   python3 gb.py render <pasta>            vídeo → <pasta>/video.mp4 (tela :99)
   python3 gb.py revisar <pasta>           folha de 18 quadros + revisor claude -p (auto/revisor.md) → revisao.json
   python3 gb.py fazer <pasta>             checar → imagens + avatar → cena → render → revisar
-  python3 gb.py publicar <pasta>          YouTube lives4 (yt-pubx) → bot v3 → tópico do INEMA.TOOLS no Telegram
+  python3 gb.py publicar <pasta>          YouTube lives4 (yt-pubx) → bot v3 → tópico do ARCKHÉ.TOOLS no Telegram
 """
 import concurrent.futures as cf
 import datetime as dt
@@ -27,11 +27,11 @@ from nucleo import cartao, cena as CENA, pecas, retempo as RT, ritmo as RITMO  #
 
 VERSAO = "1.7.1"
 CANAL = os.environ.get("GB_CANAL", "lives4")
-PERFIL = Path(os.environ.get("R7X_HEYGEN_PERFIL", Path.home() / ".cache/inemaccbot/perfil-heygen"))
+PERFIL = Path(os.environ.get("R7X_HEYGEN_PERFIL", Path.home() / ".cache/ARCKHÉccbot/perfil-heygen"))
 TEMPLATE_HEYGEN = os.environ.get("R7X_HEYGEN_TEMPLATE", "TEMPLATE-AVATAR16")
 HEYGEN_DIR = R / "heygen"
 TELA = ":99"
-TROCAS_PADRAO = {"inema ponto club": "inema.club", "dois mil e vinte e seis": "2026", "dois mil e vinte e sete": "2027"}
+TROCAS_PADRAO = {"ARCKHÉ ponto club": "ARCKHÉ AI", "dois mil e vinte e seis": "2026", "dois mil e vinte e sete": "2027"}
 PERIODO = {"dia": "HOJE", "semana": "NA SEMANA", "mes": "NO MÊS"}
 UNID = {"dia": "⭐ HOJE", "semana": "⭐ NA SEMANA", "mes": "⭐ NO MÊS"}
 ANTES = {"dia": "ONTEM", "semana": "HÁ 7 DIAS", "mes": "HÁ 30 DIAS"}
@@ -40,8 +40,8 @@ NOME_P = {"dia": "do dia", "semana": "da semana", "mes": "do mês"}
 def nome(d):   # 09/11/2026: Top N (5 a 10) — o Trending às vezes traz menos de 10 projetos
     return f"Top {len(d['top10'])} {NOME_P[d['modo']]}"
 PROIBIDO = re.compile(r"\b(tu|teu|tua|teus|tuas|contigo|segue o canal|se inscreve|inscreva-se|mort[eoa]s?|morreu|óbitos?)\b", re.I)
-ESTILO = ("Estilo foto cinematográfica realista de impacto, como pôster de filme: UM único objeto ou assunto principal, grande, "
-          "na metade de CIMA do quadro, numa AÇÃO ou estado dramático; luz dramática de cinema (foco forte ou contraluz com "
+ESTILO = ("Estilo foto cARCKHÉtográfica realista de impacto, como pôster de filme: UM único objeto ou assunto principal, grande, "
+          "na metade de CIMA do quadro, numa AÇÃO ou estado dramático; luz dramática de cARCKHÉ (foco forte ou contraluz com "
           "recorte), sombras profundas, contraste alto; luz do assunto amarela (#FACC15) ou, se houver perigo, vermelha (#ff2a1f); "
           "fundo liso e escuro (#0c0c10), a metade de baixo escura e vazia. Sem logotipo de empresa, sem marca d'água, sem pessoas "
           "reconhecíveis (rostos de lado, na sombra ou de costas).")
@@ -132,15 +132,15 @@ def cmd_checar(pasta):
         erros.append("gancho de lista ('10 projetos…'), 'você sabia' ou 'eu fiz' é proibido: abra com o fato mais forte (número do #1, o projeto mais estranho)")
     if not (f.get("abertura") or {}).get("cena"):
         erros.append("abertura.cena")
-    if P and ("inema ponto club" not in P[-1]["fala"]):
-        erros.append("parte 13 precisa de 'inema ponto club'")
+    if P and ("ARCKHÉ ponto club" not in P[-1]["fala"]):
+        erros.append("parte 13 precisa de 'ARCKHÉ ponto club'")
     for i, x in enumerate(P, 1):
         if re.search(r"\bIAs\b", x.get("fala", "")):
             erros.append(f"parte {i}: na fala use inteligências artificiais ou i-ás, nunca IAs")
         if re.search(r"\d", x.get("fala", "")):
             erros.append(f"parte {i}: algarismo na fala (o avatar lê errado): escreva por extenso e use 'trocas'")
         if PROIBIDO.search(x.get("fala", "")):
-            erros.append(f"parte {i}: palavra proibida ({PROIBIDO.search(x['fala']).group(0)}): use 'você'; CTA só inema.club; nunca 'morte'")
+            erros.append(f"parte {i}: palavra proibida ({PROIBIDO.search(x['fala']).group(0)}): use 'você'; CTA só ARCKHÉ AI; nunca 'morte'")
         if x.get("fala", "").rstrip(".!?… ").split()[-1:] and re.fullmatch(r"(mil|cem|cento|\w+entos?|dez|vinte|trinta|quarenta|cinquenta|sessenta|setenta|oitenta|noventa|um|dois|três|quatro|cinco|seis|sete|oito|nove)",
                                                                          x["fala"].rstrip(".!?… ").split()[-1], re.I):
             erros.append(f"parte {i}: fala termina num número solto (a trilha corta a última sílaba): ponha a unidade depois")
@@ -148,7 +148,7 @@ def cmd_checar(pasta):
     if not pub.get("titulo") or len(pub["titulo"]) > 90:
         erros.append("publicar.titulo (até 90 caracteres, chamada forte, sem '#Shorts' — o gb.py põe)")
     if not pub.get("telegram"):
-        erros.append("publicar.telegram (texto curto do post no INEMA.TOOLS)")
+        erros.append("publicar.telegram (texto curto do post no ARCKHÉ.TOOLS)")
     cta = f.get("cta") or {}
     if not (cta.get("a") and cta.get("b")):
         erros.append("cta.a e cta.b (a caixa vermelha de pergunta do fecho)")
@@ -161,7 +161,7 @@ def cmd_checar(pasta):
 def ficha_motor(p, f, d):
     """completa a ficha que o motor (nucleo/cena.py) entende: telas, painéis com contador e gráfico, fonte, selo, cta"""
     modo = d["modo"]; rp = repos(d); data_br = dt.date.fromisoformat(d["dia"]).strftime("%d/%m/%Y")
-    M = {"marca": "INEMA · BOMBANDO NO GITHUB", "selo": f"TOP {len(d['top10'])} {PERIODO[modo]}",
+    M = {"marca": "ARCKHÉ · BOMBANDO NO GITHUB", "selo": f"TOP {len(d['top10'])} {PERIODO[modo]}",
          "fonte": f"<b>github.com/trending</b> · estrelas ganhas {PERIODO[modo].lower()} · {data_br}",
          "gancho": f["gancho"], "abertura": f["abertura"], "trocas": f.get("trocas") or {}, "cores": f.get("cores") or {},
          "cta": {**f["cta"], "de": f["cta"].get("de") or f["partes"][-1]["fala"].split()[0].strip(",.?!:;")}, "club": f.get("club") or "aprenda a usar IA de verdade", "partes": []}
@@ -192,7 +192,7 @@ def ficha_motor(p, f, d):
                     pn["l"] = f"+{str(cr['pct']).replace('.', ',')}% em {'24 h' if modo == 'dia' else '7 dias' if modo == 'semana' else '30 dias'}"
             q["painel"] = pn
         elif x["etapa"] == "comentario":
-            q["print"] = {"url": "https://inema.club", "selo": "inema.club"}
+            q["print"] = {"url": "https://ARCKHÉ AI", "selo": "ARCKHÉ AI"}
         M["partes"].append(q)
     if f.get("ritmo"):
         M["ritmo"] = f["ritmo"]
@@ -216,8 +216,8 @@ def cmd_imagens(pasta):
                 tarefas.append(ex.submit(cartao.cartao_repo, it, modo, x["desc"], prints / f"r{it['pos']}.png", x.get("destaque")))
         for t in tarefas:
             t.result()
-    # fecho: imagem padrão do inema.club (Nei, 14/11/2026), no lugar do print do site (pequeno e escuro no celular)
-    pecas.print_card(R / "assets/inema-hero.webp", prints / "p13-c.png", brilho=1.0)
+    # fecho: imagem padrão do ARCKHÉ AI (Nei, 14/11/2026), no lugar do print do site (pequeno e escuro no celular)
+    pecas.print_card(R / "assets/ARCKHÉ-hero.webp", prints / "p13-c.png", brilho=1.0)
     g, a = f["gancho"], f["abertura"]
     if not (capa / "abertura.png").exists():
         pedido = (f"Gere 1 imagem com a ferramenta de geração de imagem (image_gen) e salve nesta pasta como abertura.png, em PNG, "
@@ -248,7 +248,7 @@ def cmd_imagens(pasta):
             falha("o Codex não gerou capa/abertura.png (capa/codex.log)")
     pecas.vertical(capa / "abertura.png")
     pecas.abertura(capa / "abertura.png")
-    log(f"imagens OK (capa, ranking, {len(d['top10'])} cartões, imagem do inema.club)")
+    log(f"imagens OK (capa, ranking, {len(d['top10'])} cartões, imagem do ARCKHÉ AI)")
 
 
 # ------------------------------------------------------------------ avatar (estúdio HeyGen, assinatura)
@@ -309,7 +309,7 @@ def cmd_cena(pasta):
     r = RITMO.aplicar(p, M)
     if r:
         log(f"ritmo: {r['wpm_heygen']:.0f} → {r['wpm']:.0f} palavras/min · {r['duracao']:.1f} s")
-    # o comentário da parte 13 usa a imagem padrão do inema.club (prints/p13-c.png), como no r7ex
+    # o comentário da parte 13 usa a imagem padrão do ARCKHÉ AI (prints/p13-c.png), como no r7ex
     dur, nt, npn, nl = CENA.montar(p, M, fl)
     log(f"cena.js ok: {dur} s · {nt} telas · {npn} painéis · {nl} blocos de legenda")
 
@@ -386,9 +386,9 @@ def cmd_publicar(pasta):
     if not os.environ.get("SEM_YT"):
         tit = pub["titulo"][:88] + " #Shorts"
         N = len(d["top10"])
-        ctx = (f"Short '{nome(d)}' do GitHub ({data_br}) do INEMA com Nei Maldaner: os {N} projetos que mais ganharam estrelas "
+        ctx = (f"Short '{nome(d)}' do GitHub ({data_br}) do ARCKHÉ com Nei Maldaner: os {N} projetos que mais ganharam estrelas "
                f"{PERIODO[modo].lower()} no GitHub Trending, do #{N} ao #1. {pub.get('contexto', '')} Fonte: github.com/trending. "
-               f"Links dos {N} projetos na descrição. Curso gratuito em https://inema.club.")
+               f"Links dos {N} projetos na descrição. Curso gratuito em https://ARCKHÉ AI.")
         links = "\n".join(f"#{x['pos']} {x['nome']} — https://github.com/{x['nome']}" for x in sorted(d["top10"], key=lambda x: x["pos"]))
         (p / "yt.txt").write_text(pub["titulo"] + "\n\n" + links + "\n")
         with open(p / "publicar.log", "w") as lg:
@@ -415,7 +415,7 @@ def cmd_publicar(pasta):
 
 
 def telegram(p, f, d, url):
-    """posta o vídeo e o resumo no tópico fixo do INEMA.TOOLS (cria o tópico na primeira vez e guarda o id)"""
+    """posta o vídeo e o resumo no tópico fixo do ARCKHÉ.TOOLS (cria o tópico na primeira vez e guarda o id)"""
     tg = Path.home() / "projetos/telegramtopicosindex"
     arq_top = R / "auto/telegram-topico.txt"
     modo = d["modo"]; data_br = dt.date.fromisoformat(d["dia"]).strftime("%d/%m/%Y")
@@ -431,7 +431,7 @@ def telegram(p, f, d, url):
         linhas += ["", f"▶️ No YouTube: {url}"]
     linhas += ["", "Qual desses você vai testar primeiro? 👇"]
     md = p / "telegram.md"; md.write_text("\n".join(linhas) + "\n")
-    cmd = [str(tg / "venv/bin/python"), "postar_topico.py", "--grupo", "INEMA.TOOLS", "--texto", str(md), "--enviar"]
+    cmd = [str(tg / "venv/bin/python"), "postar_topico.py", "--grupo", "ARCKHÉ.TOOLS", "--texto", str(md), "--enviar"]
     if arq_top.exists():
         cmd += ["--topico", arq_top.read_text().strip(), "--titulo", f"{nome(d)} · {data_br}"]
     else:
@@ -455,7 +455,7 @@ def telegram(p, f, d, url):
             if ev.get("etapa") == "criar_topico" and ev.get("titulo", "").startswith("BOMBANDO NO GITHUB"):
                 tid = ev.get("topico"); break
         if tid:
-            arq_top.write_text(f"{tid}\n"); log("tópico do INEMA.TOOLS criado:", tid)
+            arq_top.write_text(f"{tid}\n"); log("tópico do ARCKHÉ.TOOLS criado:", tid)
         else:
             log("⚠ não achei o id do tópico novo em logs/postagens.jsonl")
 

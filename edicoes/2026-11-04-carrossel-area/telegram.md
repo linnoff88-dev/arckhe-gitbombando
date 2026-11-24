@@ -1,6 +1,6 @@
 🔥 **Top 8 do GitHub · vídeo, imagem e áudio com IA · 04/11/2026**
 
-Saiu o carrossel com os 8 repositórios de vídeo, imagem e áudio com IA que mais crescem no GitHub. Tem editor de vídeo aberto, clonagem de vídeo viral e modelo de imagem que escreve texto certo. Veja o carrossel e os cursos grátis no inema.club.
+Saiu o carrossel com os 8 repositórios de vídeo, imagem e áudio com IA que mais crescem no GitHub. Tem editor de vídeo aberto, clonagem de vídeo viral e modelo de imagem que escreve texto certo. Veja o carrossel e os cursos grátis no ARCKHÉ AI.
 
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-carrossel-area/slides/10-fecho.png]]
 ---

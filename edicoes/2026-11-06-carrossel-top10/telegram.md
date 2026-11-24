@@ -1,6 +1,6 @@
 🔥 **Top 10 do GitHub · 06/11/2026**
 
-Saiu o Top 10 do dia no GitHub: a IA agora usa os programas do seu computador, vira equipe de programação e até desenha na face de um CD. Veja cada projeto no carrossel e aprenda a usar IA de graça no inema.club.
+Saiu o Top 10 do dia no GitHub: a IA agora usa os programas do seu computador, vira equipe de programação e até desenha na face de um CD. Veja cada projeto no carrossel e aprenda a usar IA de graça no ARCKHÉ AI.
 
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/10-9.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/11-10.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-carrossel-top10/slides/12-fecho.png]]
 ---

@@ -19,7 +19,7 @@
 #    motor: anthropic
 #    modelo: claude-opus-5-5
 #    esforco: low
-#    chave_nome: inemapro-api-key
+#    chave_nome: ARCKHÉpro-api-key
 #    Autorizada pelo Nei em 15/11 para texto e revisão dos crons deste projeto.
 #    Escopo registrado abaixo em api.autorizacao e api.etapas_autorizadas.
 #
@@ -66,7 +66,7 @@ api:
     - carrossel_textos
     - carrossel_revisao
   arquivo_chaves: /home/nmaldaner/projetos/wifi/.env
-  chave_nome: inemapro-api-key
+  chave_nome: ARCKHÉpro-api-key
   versao_anthropic: '2023-06-01'
   # Autorizações e referências são independentes por serviço. Não colocar chaves aqui.
   # OpenAI e OpenRouter estão preparados, sem autorização nem teste real de API.
@@ -135,7 +135,7 @@ etapas:
     esforco: "medium"
     timeout: 600
     codex_home: "/home/nmaldaner/.codex-2"
-    mcp_servidor: "metricool-inematds"
+    mcp_servidor: "metricool-linnoff88-dev"
   # METRICOOL: agendar publicação (exige conector MCP).
   metricool_publicacao:
     tipo: "assinatura"
@@ -144,4 +144,4 @@ etapas:
     esforco: "medium"
     timeout: 900
     codex_home: "/home/nmaldaner/.codex-2"
-    mcp_servidor: "metricool-inematds"
+    mcp_servidor: "metricool-linnoff88-dev"

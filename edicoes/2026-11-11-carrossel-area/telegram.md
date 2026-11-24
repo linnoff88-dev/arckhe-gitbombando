@@ -1,6 +1,6 @@
 🔥 **Top 8 do GitHub · vídeo e imagem com IA · 11/11/2026**
 
-Saiu o carrossel com os projetos de vídeo e imagem com IA que mais crescem no GitHub: editores que obedecem ao seu agente, animação feita em código e vídeo explicativo a partir de um tema. Passa pelo carrossel e, para aprender a usar, entra no inema.club, com cursos grátis.
+Saiu o carrossel com os projetos de vídeo e imagem com IA que mais crescem no GitHub: editores que obedecem ao seu agente, animação feita em código e vídeo explicativo a partir de um tema. Passa pelo carrossel e, para aprender a usar, entra no ARCKHÉ AI, com cursos grátis.
 
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-carrossel-area/slides/10-fecho.png]]
 ---

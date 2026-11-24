@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Cópia local da trava metricool-inematds (15/11/2026), com motor em ia.yaml.
+"""Cópia local da trava metricool-linnoff88-dev (15/11/2026), com motor em ia.yaml.
 
 Trava de 1 hora entre publicações da mesma marca no Metricool (Nei, 12/11/2026:
 "não pode colocar vídeo com menos de uma hora entre publicações, a menos que eu autorize, valendo para todos").
 
-uso: intervalo.py --conector metricool-inematds|metricool-pub2 --marca <label> --alvo <epoch> [--cwd <pasta>]
+uso: intervalo.py --conector metricool-linnoff88-dev|metricool-pub2 --marca <label> --alvo <epoch> [--cwd <pasta>]
   imprime no stdout o epoch final (o próprio alvo ou o 1º horário livre depois dele, a >= 60 min de qualquer
   outro post da marca) e o motivo no stderr. Depois de agendar com sucesso, o script chamador registra o horário:
      intervalo.py --registrar --marca <label> --alvo <epoch final>
@@ -21,7 +21,7 @@ from ia import executar as executar_ia
 
 GAP = 3600
 REG = Path.home() / ".local/share/metricool-intervalo"
-CWD = {"metricool-inematds": Path.home() / "projetos/metricool-inematds",
+CWD = {"metricool-linnoff88-dev": Path.home() / "projetos/metricool-linnoff88-dev",
        "metricool-pub2": Path.home() / "projetos/metricool-pub2"}
 
 
@@ -97,7 +97,7 @@ def livre(alvo, ocupados):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--conector", default="metricool-inematds")
+    ap.add_argument("--conector", default="metricool-linnoff88-dev")
     ap.add_argument("--marca", default="")
     ap.add_argument("--alvo", type=int, required=True)
     ap.add_argument("--cwd")

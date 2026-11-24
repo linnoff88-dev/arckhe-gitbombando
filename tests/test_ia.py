@@ -226,12 +226,12 @@ class ContratosIA(unittest.TestCase):
 
     def test_metricool_codex_limita_conector_e_ferramentas_sem_shell_livre(self):
         home = self.p/'codex-home'; home.mkdir()
-        (home/'config.toml').write_text('[mcp_servers.metricool-inematds]\nurl="https://ai.metricool.com/mcp"\n[mcp_servers.metricool]\nurl="https://ai.metricool.com/mcp"\n')
+        (home/'config.toml').write_text('[mcp_servers.metricool-linnoff88-dev]\nurl="https://ai.metricool.com/mcp"\n[mcp_servers.metricool]\nurl="https://ai.metricool.com/mcp"\n')
         c = {**self.cfg['etapas']['metricool_agenda'], 'motor': 'codex', 'modelo': 'gpt-6.1-sol',
              'codex_home': str(home)}
-        cmd = ia.comando(c, 'mcp__metricool-inematds__getBrandSettings mcp__metricool-inematds__getScheduledPosts',
+        cmd = ia.comando(c, 'mcp__metricool-linnoff88-dev__getBrandSettings mcp__metricool-linnoff88-dev__getScheduledPosts',
                          True, self.p/'resposta')
-        self.assertIn('mcp_servers.metricool-inematds.enabled=true', cmd)
+        self.assertIn('mcp_servers.metricool-linnoff88-dev.enabled=true', cmd)
         self.assertIn('mcp_servers.metricool.enabled=false', cmd)
         filtro = next(x for x in cmd if 'enabled_tools=' in x)
         self.assertNotIn('createScheduledPost', filtro)
@@ -245,12 +245,12 @@ class ContratosIA(unittest.TestCase):
     def test_metricool_codex_recusa_ferramenta_fora_do_contrato(self):
         c = {**self.cfg['etapas']['metricool_publicacao'], 'motor': 'codex', 'modelo': 'gpt-6.1-sol'}
         with self.assertRaisesRegex(ValueError, 'fora do contrato'):
-            ia.comando(c, 'mcp__metricool-inematds__deleteScheduledPost', True, self.p/'out')
+            ia.comando(c, 'mcp__metricool-linnoff88-dev__deleteScheduledPost', True, self.p/'out')
 
     def test_intervalo_nao_ignora_horario_ilegivel(self):
         inter = modulo('intervalo_data_invalida', R/'auto/intervalo.py')
         with patch.object(inter, 'executar_ia', return_value='{"ok":true,"posts":[{"dateTime":"ilegivel"}]}'):
-            self.assertIsNone(inter.agenda('metricool-inematds', 'FTD', 10000, str(self.p)))
+            self.assertIsNone(inter.agenda('metricool-linnoff88-dev', 'FTD', 10000, str(self.p)))
 
 
     def test_publicacoes_da_mesma_marca_nao_sobrepoem_regiao_critica(self):
@@ -323,7 +323,7 @@ class ContratosIA(unittest.TestCase):
               'beneficios': [{'icone': 'zap', 'titulo': 'Organização', 'texto': 'Reúna as tarefas do dia para acompanhar o andamento.'},
                              {'icone': 'clock', 'titulo': 'Planejamento', 'texto': 'Defina a próxima tarefa e acompanhe suas entregas.'}],
               'fluxo': ['ABRA O PROJETO', 'CRIE A TAREFA', 'ACOMPANHE']}},
-             'legenda_abertura': 'Veja os projetos do dia.', 'telegram': 'Aprenda no inema.club.'}
+             'legenda_abertura': 'Veja os projetos do dia.', 'telegram': 'Aprenda no ARCKHÉ AI.'}
         with patch.object(car, 'executar_ia', return_value=json.dumps(t)):
             car.cmd_textos(self.p)
         self.assertEqual(car.checar_textos(d, json.loads((self.p/'textos.json').read_text())), [])
@@ -336,7 +336,7 @@ class ContratosIA(unittest.TestCase):
         inter = modulo('intervalo_teste', R/'auto/intervalo.py')
         self.assertEqual(inter.livre(10000, [10000, 13600]), 17200)
         with patch.object(inter, 'executar_ia', return_value='{"ok":false,"erro":"sem agenda"}'):
-            self.assertIsNone(inter.agenda('metricool-inematds', 'FTD', 10000, str(self.p)))
+            self.assertIsNone(inter.agenda('metricool-linnoff88-dev', 'FTD', 10000, str(self.p)))
 
 
 if __name__ == '__main__':

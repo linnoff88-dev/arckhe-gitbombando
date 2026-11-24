@@ -1,4 +1,4 @@
-﻿# gitbombando â€” Bombando no GitHub
+# gitbombando â€” Bombando no GitHub
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,7 +6,7 @@
 </div>
 
 
-[![Bombando no GitHub](guia/assets/banner.jpg)](https://inematds.github.io/gitbombando/guia/)
+[![Bombando no GitHub](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -17,9 +17,9 @@ Instagram: o **Top 10 do GitHub** (14h) e o **Top da Ã¡rea** (18h, uma Ã¡rea
 ganharam estrelas no GitHub naquele dia, em contagem regressiva do #10 ao #1. Cada projeto aparece num cartÃ£o com a posiÃ§Ã£o,
 a foto do dono, o que ele faz em portuguÃªs simples e o nÃºmero de estrelas, com um contador e um grÃ¡fico embaixo. O avatar do
 Nei apresenta tudo com chamada forte e fecha pedindo um comentÃ¡rio. Aos domingos sai tambÃ©m o Top 10 da semana, e no dia 1Âº o
-do mÃªs. O vÃ­deo vai para o YouTube (canal lives4), para o Instagram e o TikTok @inema.tds, para o bot do Nei e para um tÃ³pico fixo
-do grupo INEMA.TOOLS no Telegram. Os carrossÃ©is vÃ£o para o Instagram e o TikTok @inema.tds e para um tÃ³pico fixo do grupo
-INEMA.DEV no Telegram. Ã‰ para quem quer saber o que estÃ¡ bombando em tecnologia sem ler inglÃªs nem cÃ³digo. Roda na mÃ¡quina do INEMA
+do mÃªs. O vÃ­deo vai para o YouTube (canal lives4), para o Instagram e o TikTok @ARCKHÉ.tds, para o bot do Nei e para um tÃ³pico fixo
+do grupo ARCKHÉ.TOOLS no Telegram. Os carrossÃ©is vÃ£o para o Instagram e o TikTok @ARCKHÉ.tds e para um tÃ³pico fixo do grupo
+ARCKHÉ.DEV no Telegram. Ã‰ para quem quer saber o que estÃ¡ bombando em tecnologia sem ler inglÃªs nem cÃ³digo. Roda na mÃ¡quina do ARCKHÉ
 (Python, Node, Codex, Claude Code e a assinatura do HeyGen).
 
 ## Controle de IA por etapa
@@ -32,7 +32,7 @@ As cinco opÃ§Ãµes estÃ£o documentadas com `#` no prÃ³prio YAML: assinatu
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/gitbombando/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ---
 
@@ -46,16 +46,16 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/gitbomband
 | 1 | Agenda | timer `gitbombando.timer` Ã s **09:00** â†’ `auto/rodar.sh <dia>` (gera com o estÃºdio do HeyGen livre): o dia sempre, publicado Ã s **11:00** (`GB_PUBLICAR_AS`); no domingo, depois dele, a semana e, no dia 1Âº, o mÃªs, que saem assim que ficam prontos (comeÃ§o da tarde) | âš™ï¸ |
 | 2 | Coleta | `coleta/trending.py <pasta> dia\|semana\|mes`: pÃ¡gina do GitHub Trending + API do GitHub (descriÃ§Ã£o, README, linguagem, estrelas, foto do dono); Top 10 ordenado pelas estrelas ganhas â†’ `pesquisa/top10.json`; com menos de 10 no Trending espera atÃ© 1 h e, se ainda faltar, segue com Top N (mÃ­nimo 5) | âš™ï¸ |
 | 3 | Roteiro | `claude -p` com `auto/roteiro.md` escreve `ficha.yaml`: gancho sensacionalista com o fato mais forte, panorama, #10 â†’ #1, pergunta final | ðŸ¤– |
-| 4 | PortÃ£o do roteiro | `python3 gb.py checar <pasta>`: N+3 partes na ordem (13 no Top 10), projetos certos, 1.300â€“2.500 caracteres, manchete â‰¤ 6 palavras, sem algarismo na fala, "vocÃª", CTA sÃ³ inema.club | âš™ï¸ |
-| 5 | Avatar + imagens | `gb.py fazer`: fala ao estÃºdio do HeyGen (assinatura; autorizaÃ§Ã£o em pÃ© do Nei, 28/10/2026) e, ao mesmo tempo, capa com a manchete (Codex), ranking, 10 cartÃµes e a imagem padrÃ£o do inema.club | âš™ï¸ |
+| 4 | PortÃ£o do roteiro | `python3 gb.py checar <pasta>`: N+3 partes na ordem (13 no Top 10), projetos certos, 1.300â€“2.500 caracteres, manchete â‰¤ 6 palavras, sem algarismo na fala, "vocÃª", CTA sÃ³ ARCKHÉ AI | âš™ï¸ |
+| 5 | Avatar + imagens | `gb.py fazer`: fala ao estÃºdio do HeyGen (assinatura; autorizaÃ§Ã£o em pÃ© do Nei, 28/10/2026) e, ao mesmo tempo, capa com a manchete (Codex), ranking, 10 cartÃµes e a imagem padrÃ£o do ARCKHÉ AI | âš™ï¸ |
 | 6 | Montagem | tempo de cada palavra (Whisper), ritmo (~182 palavras/min, pausa antes do #1), cena com contador e grÃ¡fico em cada projeto, render no motor de telejornal | âš™ï¸ |
 | 7 | RevisÃ£o | `claude -p` com `auto/revisor.md` lÃª a folha de 18 quadros: aprovado segue; reprovado para e avisa no v3 | ðŸ¤– |
-| 8 | Publicar | `gb.py publicar`: YouTube **lives4** (yt-pubx, tÃ­tulo com #Shorts, links dos 10 na descriÃ§Ã£o) â†’ bot **v3** â†’ tÃ³pico fixo **BOMBANDO NO GITHUB** no INEMA.TOOLS | âš™ï¸ |
-| 8b | Metritds | `auto/metritds.sh <pasta>`: sobe o vÃ­deo na release `social` do repo e agenda (agora + 10 min) no **Instagram + TikTok inema.tds** (marca do lives4) pelo Metricool da conta inematds (conector `metricool-inematds`, via `claude -p`); dia ~11:10, semana 13:00, mÃªs 15:00; aviso azul no v3 | ðŸ¤– |
+| 8 | Publicar | `gb.py publicar`: YouTube **lives4** (yt-pubx, tÃ­tulo com #Shorts, links dos 10 na descriÃ§Ã£o) â†’ bot **v3** â†’ tÃ³pico fixo **BOMBANDO NO GITHUB** no ARCKHÉ.TOOLS | âš™ï¸ |
+| 8b | Metritds | `auto/metritds.sh <pasta>`: sobe o vÃ­deo na release `social` do repo e agenda (agora + 10 min) no **Instagram + TikTok ARCKHÉ.tds** (marca do lives4) pelo Metricool da conta linnoff88-dev (conector `metricool-linnoff88-dev`, via `claude -p`); dia ~11:10, semana 13:00, mÃªs 15:00; aviso azul no v3 | ðŸ¤– |
 | 9 | Guardar | git commit + push (roteiro, dados e histÃ³rico; mÃ­dia fica fora) | âš™ï¸ |
 | 10 | Carrossel Top 10 | timer `gitbombando-carrossel-top10` Ã s 12:45 â†’ `auto/carrossel.sh <dia> top10` (publica Ã s **14:00**): reusa a coleta do vÃ­deo; `claude -p` com `carrossel/textos.md` escreve gancho, "o que Ã©", 2 benefÃ­cios e o fluxo de cada um; print de cada projeto tirado do README (`carrossel/prints.py`); 12 slides 1080Ã—1350 (`carrossel/render.mjs`); portÃ£o do texto e do desenho; revisor `claude -p` (`carrossel/revisor.md`) | âš™ï¸ðŸ¤– |
 | 11 | Carrossel da Ã¡rea | timer `gitbombando-carrossel-area` Ã s 16:45 â†’ `auto/carrossel.sh <dia> area` (publica Ã s **18:00**): `carrossel/area.py` busca no GitHub os repositÃ³rios da Ã¡rea do dia criados nos Ãºltimos 120 dias, ordenados por estrelas por dia, sem repetir as Ãºltimas 8 semanas e sem conteÃºdo adulto; depois o mesmo caminho do passo 10 com 8 projetos | âš™ï¸ðŸ¤– |
-| 12 | Publicar o carrossel | `carrossel/carrossel.py publicar`: Ã¡lbum no tÃ³pico fixo **BOMBANDO NO GITHUB - CarrossÃ©is diÃ¡rios** do **INEMA.DEV** (Telegram) â†’ carrossel no Instagram + fotos no TikTok **inema.tech** (marca FTD = lives3, desde 09/11/2026; Metricool, agora + 10 min, legenda sem link) â†’ aviso azul no v3 â†’ git. Reprovado = nÃ£o publica e avisa no v3 | âš™ï¸ðŸ¤– |
+| 12 | Publicar o carrossel | `carrossel/carrossel.py publicar`: Ã¡lbum no tÃ³pico fixo **BOMBANDO NO GITHUB - CarrossÃ©is diÃ¡rios** do **ARCKHÉ.DEV** (Telegram) â†’ carrossel no Instagram + fotos no TikTok **ARCKHÉ.tech** (marca FTD = lives3, desde 09/11/2026; Metricool, agora + 10 min, legenda sem link) â†’ aviso azul no v3 â†’ git. Reprovado = nÃ£o publica e avisa no v3 | âš™ï¸ðŸ¤– |
 
 Teste sem publicar: `ED=/tmp/teste-video AVATAR_DE=<avatar.mp4> SEM_YT=1 SEM_BOT=1 SEM_TG=1 SEM_METRI=1 SEM_GIT=1 GB_SEM_HISTORICO=1 auto/rodar.sh 2026-10-28 dia`.
 Carrossel sem publicar: `ED=/tmp/teste SEM_TG=1 SEM_METRI=1 SEM_BOT=1 SEM_GIT=1 auto/carrossel.sh 2026-11-04 area`
@@ -77,7 +77,7 @@ systemctl --user enable --now gitbombando-retrato.timer gitbombando.timer gitbom
 - **Cada projeto:** cartÃ£o com `#posiÃ§Ã£o`, foto do dono, nome, o que faz em portuguÃªs, linguagem, total de estrelas e data de
   criaÃ§Ã£o. Embaixo, o contador das estrelas ganhas chegando ao nÃºmero no instante em que Ã© dito e o grÃ¡fico: a curva por hora
   (dia) ou por dia (semana/mÃªs) quando jÃ¡ hÃ¡ retratos, ou "antes Ã— agora" com o crescimento em %.
-- **Fecho:** pergunta em caixa vermelha, o gesto do comentÃ¡rio sendo digitado e a pÃ­lula inema.club.
+- **Fecho:** pergunta em caixa vermelha, o gesto do comentÃ¡rio sendo digitado e a pÃ­lula ARCKHÉ AI.
 
 ## Os carrossÃ©is
 
@@ -85,7 +85,7 @@ systemctl --user enable --now gitbombando-retrato.timer gitbombando.timer gitbom
   a soma das estrelas.
 - **Um slide por projeto** (do #1 em diante): posiÃ§Ã£o, nome, gancho de 2 linhas, o print do README com as estrelas ganhas, "O que
   Ã©", 2 benefÃ­cios, "como usa" em 3 passos e o link do repositÃ³rio com o total de estrelas.
-- **Fecho:** "os links estÃ£o na legenda", a lista dos projetos, a agenda do dia e inema.club. A legenda traz os links.
+- **Fecho:** "os links estÃ£o na legenda", a lista dos projetos, a agenda do dia e ARCKHÉ AI. A legenda traz os links.
 - **Ãreas:** segunda agentes de IA Â· terÃ§a Claude Code e MCP Â· quarta IA para vÃ­deo e imagem Â· quinta seguranÃ§a Â· sexta
   automaÃ§Ã£o Â· sÃ¡bado dev web e apps Â· domingo IA no seu PC (`carrossel/area.py`, `AREAS`).
 

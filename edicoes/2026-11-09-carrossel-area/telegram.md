@@ -1,6 +1,6 @@
 🔥 **Top 8 do GitHub · agentes de IA · 09/11/2026**
 
-Saiu o carrossel com os agentes de IA que mais crescem no GitHub, do celular que trabalha sozinho ao agente que revisa o próprio projeto. Veja cada um no carrossel e aprenda a usar agentes de IA de graça no inema.club.
+Saiu o carrossel com os agentes de IA que mais crescem no GitHub, do celular que trabalha sozinho ao agente que revisa o próprio projeto. Veja cada um no carrossel e aprenda a usar agentes de IA de graça no ARCKHÉ AI.
 
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-carrossel-area/slides/10-fecho.png]]
 ---

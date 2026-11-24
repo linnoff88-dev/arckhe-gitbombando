@@ -1,6 +1,6 @@
 🔥 **Top 8 do GitHub · Claude Code, MCP e skills · 10/11/2026**
 
-Saiu o carrossel com os repositórios que mais crescem no GitHub em Claude Code, MCP e skills: vídeo em código, efeitos de pixel art, diagramas e mods de jogo. Veja cada um no carrossel e aprenda a usar no inema.club.
+Saiu o carrossel com os repositórios que mais crescem no GitHub em Claude Code, MCP e skills: vídeo em código, efeitos de pixel art, diagramas e mods de jogo. Veja cada um no carrossel e aprenda a usar no ARCKHÉ AI.
 
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-carrossel-area/slides/10-fecho.png]]
 ---

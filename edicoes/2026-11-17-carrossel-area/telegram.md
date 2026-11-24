@@ -1,6 +1,6 @@
 🔥 **Top 8 do GitHub · Claude Code, MCP e skills · 17/11/2026**
 
-Saiu o carrossel com os 8 projetos de Claude Code, MCP e skills que mais crescem no GitHub, da IA que usa seu celular ao agente que gasta menos. Está tudo no inema.club, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.
+Saiu o carrossel com os 8 projetos de Claude Code, MCP e skills que mais crescem no GitHub, da IA que usa seu celular ao agente que gasta menos. Está tudo no ARCKHÉ AI, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.
 
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-17-carrossel-area/slides/10-fecho.png]]
 ---

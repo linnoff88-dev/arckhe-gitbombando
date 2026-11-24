@@ -4,7 +4,7 @@
 - cartao_ranking: os 10 projetos em barras (estrelas ganhas no período) — o "panorama".
 
 HTML desenhado aqui e fotografado pelo Chrome headless do Playwright (o mesmo do pecas.screenshot).
-Cores e fontes do kit INEMA: preto #0c0c10, amarelo #FACC15, títulos Archivo Black/Sora, corpo Inter.
+Cores e fontes do kit ARCKHÉ: preto #0c0c10, amarelo #FACC15, títulos Archivo Black/Sora, corpo Inter.
 """
 import html, subprocess, tempfile
 from pathlib import Path

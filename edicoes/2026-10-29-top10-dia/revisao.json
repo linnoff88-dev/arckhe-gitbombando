@@ -1,7 +1,7 @@
 {
  "veredito": "aprovado",
  "impacto": 7,
- "motivo": "Não achei defeito visível: a manchete do quadro 0 bate com gancho.manchete, as posições e as estrelas de hoje dos cartões #10 a #1 e o total de 12.640 batem com o top10.json, o avatar está em meia tela no gancho e depois no canto, e o fecho tem a caixa vermelha e a pílula inema.club.",
+ "motivo": "Não achei defeito visível: a manchete do quadro 0 bate com gancho.manchete, as posições e as estrelas de hoje dos cartões #10 a #1 e o total de 12.640 batem com o top10.json, o avatar está em meia tela no gancho e depois no canto, e o fecho tem a caixa vermelha e a pílula ARCKHÉ AI.",
  "sugestoes": [
   "63,24 s (#6 thinkrail): o gráfico aparece quase vazio, com barras rentes ao eixo e o contador em 1; vale achatar menos a escala ou começar a contagem já perto do valor final, para o cartão não parecer sem dados.",
   "73,12 s: na troca do #6 para o #5 os dois cartões se sobrepõem (texto do thinkrail por baixo do ai-design-skills) e o gráfico do #5 aparece apagado em 0; um corte seco ou um fade mais curto evita essa leitura confusa.",

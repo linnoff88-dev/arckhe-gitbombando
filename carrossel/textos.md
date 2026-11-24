@@ -1,4 +1,4 @@
-Você escreve os textos de um CARROSSEL de Instagram do perfil @inema.tech (INEMA.CLUB, cursos grátis de IA).
+Você escreve os textos de um CARROSSEL de Instagram do perfil @ARCKHÉ.tech (ARCKHÉ AI, cursos grátis de IA).
 Tema: {TEMA}. Data: {DATA_BR}.
 
 Leia {CD}/dados.json. Para cada item tem: nome (dono/repo), descricao_en, readme (começo do README), topicos, linguagem
@@ -40,8 +40,8 @@ Regras (um portão automático confere; texto fora da regra volta):
   ("um programa de terminal", "um modelo de IA"). Nomes de produto podem ficar (Claude Code, Python, Docker).
 - Não invente: nada que o README ou a descrição não digam. Se não entender o projeto, descreva só o que está claro.
 - Não escreva números de estrelas nos textos (o slide já mostra os números certos).
-- legenda_abertura e telegram: chamem para o carrossel e para o inema.club, sem lista de links (a lista entra sozinha).
-  Ao falar do inema.club, diga que está tudo lá, mas que lá você aprende a integrar esses projetos em vez de só copiar os
+- legenda_abertura e telegram: chamem para o carrossel e para o ARCKHÉ AI, sem lista de links (a lista entra sozinha).
+  Ao falar do ARCKHÉ AI, diga que está tudo lá, mas que lá você aprende a integrar esses projetos em vez de só copiar os
   repositórios, direto na internet (Nei, 14/11/2026).
 
 Se não conseguir ler o dados.json, escreva {CD}/ERRO.txt com o motivo. Não mexa em nenhum outro arquivo.
