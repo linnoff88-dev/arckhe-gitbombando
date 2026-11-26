@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Agenda o reel do "Bombando no GitHub" no Instagram + TikTok inema.tds pelo Metricool da conta inematds
-# (conector MCP "metricool-inematds", apelido "metritds"). Pedido do Nei em 01/11/2026:
-# "direcione o gitbombando publicar além do lives também para o metricool-inematds".
+# Agenda o reel do "Bombando no GitHub" no Instagram + TikTok ARCKHÉ.tds pelo Metricool da conta linnoff88-dev
+# (conector MCP "metricool-linnoff88-dev", apelido "metritds"). Pedido do Nei em 01/11/2026:
+# "direcione o gitbombando publicar além do lives também para o metricool-linnoff88-dev".
 # uso: auto/metritds.sh <pasta-da-ediçêo>
 #   publica em agora + 10 min. RASCUNHO=1 agenda como rascunho · SEM_BOT=1 nêo avisa no v3 · FORCAR=1 refaz.
-# Vídeo público para o Metricool: anexo da release "social" do repo público inematds/gitbombando.
+# Vídeo público para o Metricool: anexo da release "social" do repo público linnoff88-dev/gitbombando.
 set -uo pipefail
 export PATH="$HOME/.local/bin:$HOME/.npm-global/bin:$PATH"
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
@@ -26,7 +26,7 @@ V="$SOCIAL"
 
 # A consulta e o agendamento formam uma operaçêo serial por marca.
 mkdir -p "$HOME/.local/share/metricool-intervalo"
-exec 7>"$HOME/.local/share/metricool-intervalo/inematds_inema.tds.publicacao.lock"
+exec 7>"$HOME/.local/share/metricool-intervalo/linnoff88-dev_ARCKHÉ.tds.publicacao.lock"
 flock -w 1800 7 || { echo "trava de publicaçêo ocupada"; exit 1; }
 [ -s "$ED/metritds.txt" ] && [ -z "${RASCUNHO:-}${FORCAR:-}" ] && { echo "já agendado por outra execuçêo"; exit 0; }
 
@@ -48,20 +48,20 @@ fi
 # trava de 1 h entre posts da mesma marca (Nei, 12/11/2026); INTERVALO_LIVRE=1 = o Nei autorizou juntar
 INT_ERRO=""
 if [ -z "${RASCUNHO:-}" ]; then
-  NOVO=$(python3 "$RAIZ/auto/intervalo.py" --conector metricool-inematds --marca "inema.tds" --alvo "$ALVO" --cwd "$ED") && ALVO="$NOVO" || INT_ERRO=1
+  NOVO=$(python3 "$RAIZ/auto/intervalo.py" --conector metricool-linnoff88-dev --marca "ARCKHÉ.tds" --alvo "$ALVO" --cwd "$ED") && ALVO="$NOVO" || INT_ERRO=1
 fi
 QUANDO_UTC=$(date -u -d "@$ALVO" +%Y-%m-%dT%H:%M:00)   # UTC: o Metricool deslocou 1 h horário local perto da meia-noite (liçêo do metricool-pub2)
 QUANDO_BR=$(TZ=America/Sao_Paulo date -d "@$ALVO" '+%d/%m %H:%M')
 
 # 1. link público do vídeo
 NOME="gitbombando-$(basename "$ED").mp4"
-gh release view social -R inematds/gitbombando >/dev/null 2>&1 || \
-  gh release create social -R inematds/gitbombando --title "Vídeos para redes sociais" \
-     --notes "Cópias dos reels do Bombando no GitHub usadas pelo Metricool (Instagram/TikTok inema.tds)." >/dev/null
+gh release view social -R linnoff88-dev/gitbombando >/dev/null 2>&1 || \
+  gh release create social -R linnoff88-dev/gitbombando --title "Vídeos para redes sociais" \
+     --notes "Cópias dos reels do Bombando no GitHub usadas pelo Metricool (Instagram/TikTok ARCKHÉ.tds)." >/dev/null
 TMP="$(mktemp -d)"; cp "$V" "$TMP/$NOME"
-gh release upload social "$TMP/$NOME" -R inematds/gitbombando --clobber || { echo "Falhou: upload na release"; rm -rf "$TMP"; exit 1; }
+gh release upload social "$TMP/$NOME" -R linnoff88-dev/gitbombando --clobber || { echo "Falhou: upload na release"; rm -rf "$TMP"; exit 1; }
 rm -rf "$TMP"
-MEDIA="https://github.com/inematds/gitbombando/releases/download/social/$NOME"
+MEDIA="https://github.com/linnoff88-dev/gitbombando/releases/download/social/$NOME"
 # Entregar a URL do CDN evita timeout do fetcher do Metricool no redirecionamento GitHub.
 MEDIA=$(python3 "$RAIZ/auto/resolver_midia.py" "$MEDIA") || exit 1
 
@@ -75,14 +75,14 @@ YTID=$(head -1 "$ED/youtube-lives4.txt" 2>/dev/null)
 {
   if [ -s "$ED/yt.txt" ]; then head -c 1500 "$ED/yt.txt"; else echo "$TIT"; fi
   echo
-  echo "Curso gratuito em inema.club"
-  echo "#github #opensource #ia #programacao #inemaclub"
+  echo "Curso gratuito em ARCKHÉ AI"
+  echo "#github #opensource #ia #programacao #ARCKHÉclub"
 } > "$ED/metritds-texto.txt"
-python3 $HOME/projetos/metricool-inematds/sem_links.py "$ED/metritds-texto.txt" || exit 2   # sem link no Metricool (Nei, 05/11/2026)
+python3 $HOME/projetos/metricool-linnoff88-dev/sem_links.py "$ED/metritds-texto.txt" || exit 2   # sem link no Metricool (Nei, 05/11/2026)
 
-# 3. agenda pelo conector metricool-inematds (claude -p, assinatura)
-PEDIDO="Use só as ferramentas do servidor MCP metricool-inematds.
-1) getBrandSettings: confirme ownerUsername inematds@gmail.com; escolha SOMENTE a marca label inema.tds, blogId 7797870, e confira instagram e tiktok. Nêo escolha outra marca.
+# 3. agenda pelo conector metricool-linnoff88-dev (claude -p, assinatura)
+PEDIDO="Use só as ferramentas do servidor MCP metricool-linnoff88-dev.
+1) getBrandSettings: confirme ownerUsername linnoff88-dev@gmail.com; escolha SOMENTE a marca label ARCKHÉ.tds, blogId 7797870, e confira instagram e tiktok. Nêo escolha outra marca.
 2) getScheduledPosts da marca no dia alvo: se a MESMA mídia já estiver agendada, nêo crie outra e retorne ok=true com as redes/planner existentes. Caso contrário, createScheduledPost UMA vez, com todas as redes conectadas (das duas) em providers:
    date = ${QUANDO_UTC}Z ; publicationDate = {dateTime: \"${QUANDO_UTC}\", timezone: \"UTC\"}
    media = [\"$MEDIA\"] ; text = conteúdo exato do arquivo $ED/metritds-texto.txt (conteúdo anexado pelo executor, sem shell)
@@ -93,7 +93,7 @@ PEDIDO="Use só as ferramentas do servidor MCP metricool-inematds.
 cd "$ED"
 if [ -n "$INT_ERRO" ]; then OUT='{"ok":false,"erro":"trava de 1 h: nêo consegui ler a agenda da marca, nêo agendei"}'; else
 OUT=$(printf '%s' "$PEDIDO" | python3 "$RAIZ/auto/ia.py" executar metricool_publicacao --pasta "$ED" --agente --arquivo "$ED/metritds-texto.txt" \
-      --ferramentas "mcp__metricool-inematds__getBrandSettings mcp__metricool-inematds__getScheduledPosts mcp__metricool-inematds__createScheduledPost Read" 2>&1)
+      --ferramentas "mcp__metricool-linnoff88-dev__getBrandSettings mcp__metricool-linnoff88-dev__getScheduledPosts mcp__metricool-linnoff88-dev__createScheduledPost Read" 2>&1)
 fi
 echo "claude: $OUT"
 J=$(printf '%s' "$OUT" | grep -o '{.*"ok".*}' | tail -1)
@@ -114,13 +114,13 @@ from pathlib import Path
 Path(sys.argv[1]).write_text(json.dumps({"epoch":int(sys.argv[2]),"redes":sys.argv[3]},ensure_ascii=False)+"\n")
 RECIBO
   fi
-  [ -z "${RASCUNHO:-}" ] && python3 "$RAIZ/auto/intervalo.py" --registrar --marca "inema.tds" --alvo "$ALVO"
+  [ -z "${RASCUNHO:-}" ] && python3 "$RAIZ/auto/intervalo.py" --registrar --marca "ARCKHÉ.tds" --alvo "$ALVO"
   # deu certo: o v3 recebe só o aviso normal do YouTube, sem faixa azul nem links do Metricool (Nei, 06/11/2026)
   MSG="Publicado no YouTube lives4 · Bombando no GitHub · $TIT
 $(cat "$ED/v3-resumo.txt" 2>/dev/null)"
 else
   MSG="$FAIXA
-⚠ METRITDS: NêO AGENDOU (Instagram/TikTok inema.tds)
+⚠ METRITDS: NêO AGENDOU (Instagram/TikTok ARCKHÉ.tds)
 $FAIXA
 Bombando no GitHub · $TIT
 Erro: ${ERRO:-$(printf '%s' "$OUT" | tail -c 300)}

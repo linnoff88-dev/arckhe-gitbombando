@@ -92,7 +92,7 @@ function fecho() {
     <div class="sub">${esc(f.texto)}</div>
     <div class="lista">${lista}</div>
     <div class="agenda">${f.agenda}</div>
-    <div class="club">inema.club · cursos grátis de IA</div></div></div>`;
+    <div class="club">ARCKHÉ AI · cursos grátis de IA</div></div></div>`;
 }
 
 const paginas = [{ nome: "01-capa.png", html: capa() },

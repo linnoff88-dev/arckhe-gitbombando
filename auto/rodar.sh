@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Rodada automática do "Bombando no GitHub" (reel 9:16 com o Top 10 do GitHub; lives4 + bot v3 + tópico no INEMA.TOOLS).
+# Rodada automática do "Bombando no GitHub" (reel 9:16 com o Top 10 do GitHub; lives4 + bot v3 + tópico no ARCKHÉ.TOOLS).
 # Pedido do Nei em 28/10/2026: "crie uma agenda para 4 da tarde rodar e publicar todo dia" (avatar incluso, sem aprovaçêo).
 # coleta (GitHub) → roteiro (claude -p, assinatura) → avatar (estúdio HeyGen) + cartões + capa (Codex) → render
-#   → revisor (claude -p) → YouTube lives4 + bot v3 + Telegram → metritds (Instagram/TikTok inema.tds) → git push.
+#   → revisor (claude -p) → YouTube lives4 + bot v3 + Telegram → metritds (Instagram/TikTok ARCKHÉ.tds) → git push.
 # uso: auto/rodar.sh [AAAA-MM-DD, padrêo hoje] [dia|semana|mes]
 #   Publica: dia GB_PUBLICAR_AS (11:00), semana +2 h, mês +4 h. O timer chama auto/rodar.sh sem modo = "auto": sempre o dia; no domingo também a semana; no dia 1º também o mês.
 # Teste: ED=<pasta de teste> AVATAR_DE=<mp4 já gravado> (nêo gasta avatar) SEM_YT=1 SEM_BOT=1 SEM_TG=1 SEM_METRI=1 SEM_GIT=1 GB_SEM_HISTORICO=1.
@@ -85,7 +85,7 @@ Para publicar assim mesmo: cd $RAIZ && python3 gb.py publicar $ED"
   echo "revisor: $V"; exit 1
 fi
 
-# 4. publicar: YouTube lives4, bot v3, tópico no INEMA.TOOLS
+# 4. publicar: YouTube lives4, bot v3, tópico no ARCKHÉ.TOOLS
 # gera cedo (06:30, estúdio HeyGen livre) e publica na hora marcada (Nei, 04/11/2026: "11 da manhê o vídeo")
 # semana = +2 h e mês = +4 h depois do dia, também no YouTube (Nei, 08/11/2026: "2 horas de diferença")
 if [ -n "${GB_PUBLICAR_AS:-}" ]; then
@@ -97,16 +97,16 @@ fi
 python3 "$RAIZ/gb.py" publicar "$ED" > "$ED/publicar-gb.log" 2>&1 || echo "publicar saiu com erro (ver publicar-gb.log)"
 tail -3 "$ED/publicar-gb.log"
 
-# 4b. metritds: Instagram + TikTok inema.tds pelo Metricool da conta inematds (Nei, 01/11/2026)
+# 4b. metritds: Instagram + TikTok ARCKHÉ.tds pelo Metricool da conta linnoff88-dev (Nei, 01/11/2026)
 [ "${SEM_METRI:-}" = 1 ] || bash "$RAIZ/auto/metritds.sh" "$ED" > /dev/null 2>&1 || echo "metritds falhou (ver $ED/metritds.log)"
 
-# 5. git (autor inematds); mídia fica fora pelo .gitignore
+# 5. git (autor linnoff88-dev); mídia fica fora pelo .gitignore
 if [ "${SEM_GIT:-}" != 1 ]; then
   cd "$RAIZ"
   for f in "edicoes/$DIA-$SUF"/{ficha.yaml,falas.json,revisao.json,yt.txt,telegram.md,youtube-lives4.txt,pesquisa/top10.json} historico auto/telegram-topico.txt; do
     [ -e "$f" ] && git add -- "$f"
   done
-  git -c user.name=inematds -c user.email=inematds@gmail.com commit -qm "Bombando no GitHub · $MODO $DATA_BR (rodada automática)" \
+  git -c user.name=linnoff88-dev -c user.email=linnoff88-dev@gmail.com commit -qm "Bombando no GitHub · $MODO $DATA_BR (rodada automática)" \
     && { git pull -q --rebase --autostash && git push -q && echo "push ok"; } || echo "git: nada a commitar ou falhou"
 fi
 echo "=== fim $(date '+%F %T')"

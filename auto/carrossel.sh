@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Carrossel diário do Bombando no GitHub (Nei, 04/11/2026: "2 carrosséis e 1 vídeo diário … 14h o carrossel, e um às 18h
-# com os tops de cada área"). Publicaçêo direta, sem aprovaçêo: Telegram INEMA.DEV + Instagram/TikTok inema.tech (marca FTD, lives3) + aviso no v3.
+# com os tops de cada área"). Publicaçêo direta, sem aprovaçêo: Telegram ARCKHÉ.DEV + Instagram/TikTok ARCKHÉ.tech (marca FTD, lives3) + aviso no v3.
 # dados → textos (claude -p) → prints do README + slides → portêo → revisor (claude -p) → espera a hora → publica → git.
 # uso: auto/carrossel.sh <AAAA-MM-DD> top10|area
 #   PUBLICAR_AS=HH:MM espera essa hora para publicar (o timer liga ~1h30 antes). Sem HeyGen: nêo disputa com o vídeo.
@@ -51,7 +51,7 @@ if [ "${SEM_GIT:-}" != 1 ]; then
            historico auto/telegram-topico-carrossel.txt; do
     [ -e "$f" ] && git add -- "$f"
   done
-  git -c user.name=inematds -c user.email=inematds@gmail.com commit -qm "Bombando no GitHub · $NOME · $(date -d "$DIA" +%d/%m/%Y) (rodada automática)" \
+  git -c user.name=linnoff88-dev -c user.email=linnoff88-dev@gmail.com commit -qm "Bombando no GitHub · $NOME · $(date -d "$DIA" +%d/%m/%Y) (rodada automática)" \
     && { git pull -q --rebase --autostash && git push -q && echo "push ok"; } || echo "git: nada a commitar ou falhou"
 fi
 echo "=== fim $(date '+%F %T')"
