@@ -22,8 +22,8 @@ partes:
     fala: "Em décimo, claude-mem. Ele dá memória pra sua IA: guarda o que vocês fizeram e lembra na próxima conversa. Ganhou dezesseis mil setecentas e quarenta estrelas."
   - etapa: repo
     repo: "Nutlope/hallmark"
-    desc: "Kit da Together AI que faz a IA criar sites que não parecem feitos por IA."
-    destaque: "não parecem feitos por IA"
+    desc: "Kit da Together AI que faz a IA criar sites que nêo parecem feitos por IA."
+    destaque: "nêo parecem feitos por IA"
     numero: "17.314"
     fala: "Número nove, Hallmark, da Together AI. Faz a IA criar sites bonitos, sem aquela cara de robô. Somou dezessete mil trezentas e catorze estrelas."
   - etapa: repo
@@ -97,5 +97,5 @@ cta: {a: "QUAL VOCÊ VAI TESTAR? 👇", b: "comenta o número aqui embaixo", com
 club: "aprenda a usar essas IAs de verdade"
 publicar:
   titulo: "Uma IA que desmonta qualquer programa ganhou 426.427 estrelas: o Top 10 do GitHub no mês"
-  contexto: "O Top 10 do GitHub do mês (04/11/2026), do décimo ao primeiro, explicado sem jargão. O rea, uma IA que desmonta programas por dentro, liderou com 426.427 estrelas, mais que os outros nove juntos."
+  contexto: "O Top 10 do GitHub do mês (04/11/2026), do décimo ao primeiro, explicado sem jargêo. O rea, uma IA que desmonta programas por dentro, liderou com 426.427 estrelas, mais que os outros nove juntos."
   telegram: "O que bombou no GitHub este mês: o rea, uma IA que desmonta qualquer programa para entender como funciona, ganhou 426.427 estrelas, mais que os outros nove juntos. Logo atrás, um estúdio de voz grátis que faz o que a ElevenLabs cobra. E um alerta: um conversor de jogos de PS5 para PC também subiu forte."

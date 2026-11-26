@@ -33,7 +33,7 @@
     "SUA IA FAZ SITE",
     "DO JEITO MODERNO"
    ],
-   "o_que_e": "Um pacote de habilidades do Google Chrome que ensina a sua IA de programação as boas práticas atuais para montar sites.",
+   "o_que_e": "Um pacote de habilidades do Google Chrome que ensina a sua IA de programaçêo as boas práticas atuais para montar sites.",
    "beneficios": [
     {
      "icone": "globe",
@@ -101,12 +101,12 @@
     "SUAS AÇÕES",
     "ANALISADAS TODO DIA"
    ],
-   "o_que_e": "Um sistema que usa IA para analisar ações todo dia, com cotações e notícias, e manda um painel de decisão para você.",
+   "o_que_e": "Um sistema que usa IA para analisar ações todo dia, com cotações e notícias, e manda um painel de decisêo para você.",
    "beneficios": [
     {
      "icone": "globe",
      "titulo": "Vários mercados",
-     "texto": "Bolsas da China, Hong Kong, EUA, Japão, Coreia e Taiwan."
+     "texto": "Bolsas da China, Hong Kong, EUA, Japêo, Coreia e Taiwan."
     },
     {
      "icone": "chat",
@@ -135,7 +135,7 @@
     "SUA IA MEXE",
     "NO NAVEGADOR?"
    ],
-   "o_que_e": "Uma ferramenta do Chrome que deixa a sua IA de programação abrir, controlar e investigar um navegador Chrome de verdade.",
+   "o_que_e": "Uma ferramenta do Chrome que deixa a sua IA de programaçêo abrir, controlar e investigar um navegador Chrome de verdade.",
    "beneficios": [
     {
      "icone": "chart",
@@ -174,12 +174,12 @@
     {
      "icone": "code",
      "titulo": "Herdou o Maybe Finance",
-     "texto": "Continua um app que custou quase 1 milhão de dólares para ser feito."
+     "texto": "Continua um app que custou quase 1 milhêo de dólares para ser feito."
     },
     {
      "icone": "globe",
      "titulo": "Em vários idiomas",
-     "texto": "O guia tem versão em português, espanhol, japonês e mais."
+     "texto": "O guia tem versêo em português, espanhol, japonês e mais."
     }
    ],
    "fluxo": [
@@ -203,12 +203,12 @@
     "CAÇA FALHAS",
     "NO SEU CÓDIGO"
    ],
-   "o_que_e": "Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confere se são reais e ajuda a consertar.",
+   "o_que_e": "Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confere se sêo reais e ajuda a consertar.",
    "beneficios": [
     {
      "icone": "shield",
      "titulo": "Confere e conserta",
-     "texto": "Valida cada falha encontrada e gera a correção do código."
+     "texto": "Valida cada falha encontrada e gera a correçêo do código."
     },
     {
      "icone": "link",
@@ -280,7 +280,7 @@
     },
     {
      "icone": "link",
-     "titulo": "Conexão direta",
+     "titulo": "Conexêo direta",
      "texto": "Tenta ligar as máquinas direto, com um servidor de reserva."
     }
    ],
@@ -366,7 +366,7 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 10 nomes estão",
+  "titulo_a": "Os 10 nomes estêo",
   "titulo_b": "na legenda.",
   "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"

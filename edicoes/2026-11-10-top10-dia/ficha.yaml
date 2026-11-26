@@ -56,13 +56,13 @@ partes:
     desc: "As receitas que um programador famoso usa todo dia pra IA trabalhar de verdade."
     destaque: "todo dia"
     numero: "1.223"
-    fala: "Em quarto, o Skills do Matt Pocock, que não sai do Top dez. São as receitas que ele usa todo dia pra IA programar de verdade, sem perder o controle. Mil duzentas e vinte e três estrelas."
+    fala: "Em quarto, o Skills do Matt Pocock, que nêo sai do Top dez. Sêo as receitas que ele usa todo dia pra IA programar de verdade, sem perder o controle. Mil duzentas e vinte e três estrelas."
   - etapa: repo
     repo: "anthropics/skills"
     desc: "Da Anthropic: as receitas oficiais que ensinam tarefas novas ao Claude."
     destaque: "receitas oficiais"
     numero: "1.676"
-    fala: "E agora o pódio. Em terceiro, a Anthropic de novo, e ela não sai do Top dez. O Skills traz as receitas oficiais que ensinam o Claude a fazer planilha, apresentação e muito mais. Mil seiscentas e setenta e seis estrelas."
+    fala: "E agora o pódio. Em terceiro, a Anthropic de novo, e ela nêo sai do Top dez. O Skills traz as receitas oficiais que ensinam o Claude a fazer planilha, apresentaçêo e muito mais. Mil seiscentas e setenta e seis estrelas."
   - etapa: repo
     repo: "sherlock-project/sherlock"
     desc: "Procura um nome de usuário em mais de quatrocentas redes sociais e lista onde ele existe."
@@ -76,7 +76,7 @@ partes:
     numero: "3.111"
     fala: "E o número um é da Meta. O Astryx é o kit de telas que move mais de treze mil aplicativos lá dentro. Agora é seu, de graça, e a IA já sabe usar. Três mil cento e onze estrelas."
   - etapa: comentario
-    fala: "Se a Meta te desse o kit dela, qual aplicativo você criaria? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "Se a Meta te desse o kit dela, qual aplicativo você criaria? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "onze mil setecentas e oitenta e seis": "11.786"
   "Trezentas e setenta e quatro": "374"

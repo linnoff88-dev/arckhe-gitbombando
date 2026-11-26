@@ -101,7 +101,7 @@
     "ENSINE TAREFAS",
     "NOVAS AO CLAUDE."
    ],
-   "o_que_e": "Uma coleção oficial da Anthropic de receitas: pastas com instruções e scripts que o Claude carrega para fazer tarefas sempre do mesmo jeito.",
+   "o_que_e": "Uma coleçêo oficial da Anthropic de receitas: pastas com instruções e scripts que o Claude carrega para fazer tarefas sempre do mesmo jeito.",
    "beneficios": [
     {
      "icone": "folder",
@@ -111,7 +111,7 @@
     {
      "icone": "wand",
      "titulo": "Da arte à empresa",
-     "texto": "Exemplos para design, música, testes de sites e comunicação interna."
+     "texto": "Exemplos para design, música, testes de sites e comunicaçêo interna."
     }
    ],
    "fluxo": [
@@ -135,7 +135,7 @@
     "IA QUE PROGRAMA",
     "DE VERDADE?"
    ],
-   "o_que_e": "Uma coleção de receitas pequenas que um programador experiente usa todo dia para a IA programar com método, sem você perder o controle.",
+   "o_que_e": "Uma coleçêo de receitas pequenas que um programador experiente usa todo dia para a IA programar com método, sem você perder o controle.",
    "beneficios": [
     {
      "icone": "terminal",
@@ -212,7 +212,7 @@
     },
     {
      "icone": "terminal",
-     "titulo": "Um comando por ação",
+     "titulo": "Um comando por açêo",
      "texto": "Abrir, ler, clicar: cada passo é uma linha curta no terminal."
     }
    ],
@@ -237,7 +237,7 @@
     "SEU APP DE IA",
     "JÁ COMEÇA PRONTO."
    ],
-   "o_que_e": "Uma coleção da Anthropic de projetos prontos para você usar como ponto de partida e criar o seu próprio aplicativo com o Claude.",
+   "o_que_e": "Uma coleçêo da Anthropic de projetos prontos para você usar como ponto de partida e criar o seu próprio aplicativo com o Claude.",
    "beneficios": [
     {
      "icone": "bot",
@@ -271,7 +271,7 @@
     "A IA COM HÁBITOS",
     "DE SÊNIOR."
    ],
-   "o_que_e": "Uma coleção de receitas com os hábitos de um programador sênior, para a IA seguir as mesmas etapas: planejar, construir, testar e revisar.",
+   "o_que_e": "Uma coleçêo de receitas com os hábitos de um programador sênior, para a IA seguir as mesmas etapas: planejar, construir, testar e revisar.",
    "beneficios": [
     {
      "icone": "terminal",
@@ -305,7 +305,7 @@
     "ROBÔ TREINA",
     "ANTES DE EXISTIR."
    ],
-   "o_que_e": "Um simulador de física do Google DeepMind que calcula com rapidez e precisão como robôs, corpos e objetos se movem e se tocam.",
+   "o_que_e": "Um simulador de física do Google DeepMind que calcula com rapidez e precisêo como robôs, corpos e objetos se movem e se tocam.",
    "beneficios": [
     {
      "icone": "globe",
@@ -339,7 +339,7 @@
     "CONVERSA COM IA",
     "POR UM MÊS?"
    ],
-   "o_que_e": "Um complemento que resume a conversa com a IA enquanto você trabalha, para a mesma sessão durar um mês gastando cinco vezes menos.",
+   "o_que_e": "Um complemento que resume a conversa com a IA enquanto você trabalha, para a mesma sessêo durar um mês gastando cinco vezes menos.",
    "beneficios": [
     {
      "icone": "zap",
@@ -366,7 +366,7 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 10 nomes estão",
+  "titulo_a": "Os 10 nomes estêo",
   "titulo_b": "na legenda.",
   "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"

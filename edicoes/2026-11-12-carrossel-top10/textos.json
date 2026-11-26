@@ -7,7 +7,7 @@
   "meta/astryx": {
    "gancho": [
     "AS TELAS DA META",
-    "AGORA SÃO SUAS"
+    "AGORA SêO SUAS"
    ],
    "o_que_e": "Um kit aberto de botões, menus e telas que a Meta usou em mais de treze mil apps internos, pronto para você e a IA montarem sites.",
    "beneficios": [
@@ -57,7 +57,7 @@
     "A IA PROGRAMANDO",
     "COMO UM SÊNIOR"
    ],
-   "o_que_e": "Um pacote de habilidades que faz a IA de programação seguir os hábitos de um programador sênior, da ideia ao lançamento.",
+   "o_que_e": "Um pacote de habilidades que faz a IA de programaçêo seguir os hábitos de um programador sênior, da ideia ao lançamento.",
    "beneficios": [
     {
      "icone": "terminal",
@@ -81,7 +81,7 @@
     "CLAUDE CODE",
     "SEM PAGAR?"
    ],
-   "o_que_e": "Um programa que promete usar o Claude Code e outros assistentes de programação de graça, ligando cada um a outros modelos de IA.",
+   "o_que_e": "Um programa que promete usar o Claude Code e outros assistentes de programaçêo de graça, ligando cada um a outros modelos de IA.",
    "beneficios": [
     {
      "icone": "layers",
@@ -138,7 +138,7 @@
     },
     {
      "icone": "shield",
-     "titulo": "Pede sua aprovação",
+     "titulo": "Pede sua aprovaçêo",
      "texto": "A IA espera o seu aval antes de enviar, e você assume quando quiser."
     }
    ],
@@ -177,7 +177,7 @@
     "SITES MODERNOS",
     "FEITOS PELA IA"
    ],
-   "o_que_e": "Um conjunto de habilidades do Google Chrome que ensina a IA de programação a montar sites do jeito moderno, sem truques velhos.",
+   "o_que_e": "Um conjunto de habilidades do Google Chrome que ensina a IA de programaçêo a montar sites do jeito moderno, sem truques velhos.",
    "beneficios": [
     {
      "icone": "globe",
@@ -211,7 +211,7 @@
     {
      "icone": "chat",
      "titulo": "Guia em português",
-     "texto": "A documentação tem versão em português do Brasil."
+     "texto": "A documentaçêo tem versêo em português do Brasil."
     }
    ],
    "fluxo": [
@@ -245,6 +245,6 @@
    ]
   }
  },
- "legenda_abertura": "A Meta abriu o kit de telas que usava por dentro, e ele entrou no Top 10 do GitHub de hoje. Passe o carrossel e veja os 10 projetos que mais ganharam estrelas, explicados sem complicação. Para aprender a usar IA de verdade, os cursos são grátis no ARCKHÉ AI.",
+ "legenda_abertura": "A Meta abriu o kit de telas que usava por dentro, e ele entrou no Top 10 do GitHub de hoje. Passe o carrossel e veja os 10 projetos que mais ganharam estrelas, explicados sem complicaçêo. Para aprender a usar IA de verdade, os cursos sêo grátis no ARCKHÉ AI.",
  "telegram": "Saiu o Top 10 do GitHub de hoje: da Meta abrindo o kit de telas ao Claude Code que promete ser de graça. Veja o carrossel com cada projeto explicado em português simples. Cursos grátis de IA no ARCKHÉ AI."
 }

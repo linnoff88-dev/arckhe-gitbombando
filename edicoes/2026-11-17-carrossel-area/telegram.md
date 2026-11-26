@@ -11,7 +11,7 @@ Saiu o carrossel com os 8 projetos de Claude Code, MCP e skills que mais crescem
    https://github.com/haydenschmitty/floorplan
 3. **DIYgod/pinky** · +219 ⭐ por dia — Um aplicativo que deixa a IA usar seu iPhone ou Android de verdade, enquanto você assiste no computador e aprova os passos arriscados.
    https://github.com/DIYgod/pinky
-4. **microsoft/TokenEconomizer** · +211 ⭐ por dia — Uma ferramenta da Microsoft que deixa agentes de programação mais baratos, aprendendo com as sessões anteriores em cada projeto.
+4. **microsoft/TokenEconomizer** · +211 ⭐ por dia — Uma ferramenta da Microsoft que deixa agentes de programaçêo mais baratos, aprendendo com as sessões anteriores em cada projeto.
    https://github.com/microsoft/TokenEconomizer
 5. **openfilm/openfilm** · +183 ⭐ por dia — Um editor de vídeo de código aberto que transforma agentes como o Claude Code em criadores de vídeo, e você ajusta tudo o que eles fazem.
    https://github.com/openfilm/openfilm

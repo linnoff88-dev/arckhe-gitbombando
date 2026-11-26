@@ -5,17 +5,17 @@ Saiu o Top 10 do GitHub de hoje: Google, OpenAI e Alibaba lideram com ferramenta
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/10-9.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/11-10.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-carrossel-top10/slides/12-fecho.png]]
 ---
 🔗 **Os links**
-1. **GoogleChrome/modern-web-guidance-src** · +1.225 ⭐ hoje — Um pacote de habilidades do Google Chrome que ensina a sua IA de programação as boas práticas atuais para montar sites.
+1. **GoogleChrome/modern-web-guidance-src** · +1.225 ⭐ hoje — Um pacote de habilidades do Google Chrome que ensina a sua IA de programaçêo as boas práticas atuais para montar sites.
    https://github.com/GoogleChrome/modern-web-guidance-src
 2. **alibaba/open-code-review** · +897 ⭐ hoje — Um programa de terminal da Alibaba que usa IA para revisar as mudanças no seu código e apontar erros linha por linha.
    https://github.com/alibaba/open-code-review
-3. **ZhuLinsen/daily_stock_analysis** · +867 ⭐ hoje — Um sistema que usa IA para analisar ações todo dia, com cotações e notícias, e manda um painel de decisão para você.
+3. **ZhuLinsen/daily_stock_analysis** · +867 ⭐ hoje — Um sistema que usa IA para analisar ações todo dia, com cotações e notícias, e manda um painel de decisêo para você.
    https://github.com/ZhuLinsen/daily_stock_analysis
-4. **ChromeDevTools/chrome-devtools-mcp** · +673 ⭐ hoje — Uma ferramenta do Chrome que deixa a sua IA de programação abrir, controlar e investigar um navegador Chrome de verdade.
+4. **ChromeDevTools/chrome-devtools-mcp** · +673 ⭐ hoje — Uma ferramenta do Chrome que deixa a sua IA de programaçêo abrir, controlar e investigar um navegador Chrome de verdade.
    https://github.com/ChromeDevTools/chrome-devtools-mcp
 5. **we-promise/sure** · +659 ⭐ hoje — Um aplicativo aberto de finanças pessoais, mantido pela comunidade, para organizar suas contas e seu patrimônio num só lugar.
    https://github.com/we-promise/sure
-6. **openai/codex-security** · +599 ⭐ hoje — Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confere se são reais e ajuda a consertar.
+6. **openai/codex-security** · +599 ⭐ hoje — Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confere se sêo reais e ajuda a consertar.
    https://github.com/openai/codex-security
 7. **tradermonty/claude-trading-skills** · +556 ⭐ hoje — Um conjunto de habilidades para o Claude Code que ajuda você a analisar o mercado, planejar operações e revisar seus resultados.
    https://github.com/tradermonty/claude-trading-skills

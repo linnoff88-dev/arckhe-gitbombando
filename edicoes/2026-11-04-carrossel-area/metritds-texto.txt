@@ -1,6 +1,6 @@
 Top 8 do GitHub · vídeo, imagem e áudio com IA · 04/11/2026
 
-Os 8 projetos de vídeo, imagem e áudio com IA que mais crescem no GitHub estão no carrossel. Tem editor grátis no lugar do CapCut, troca de pessoa no vídeo e IA que desmonta vídeo viral cena a cena. Passa para o lado e aprenda a usar ferramentas assim nos cursos grátis do ARCKHÉ AI.
+Os 8 projetos de vídeo, imagem e áudio com IA que mais crescem no GitHub estêo no carrossel. Tem editor grátis no lugar do CapCut, troca de pessoa no vídeo e IA que desmonta vídeo viral cena a cena. Passa para o lado e aprenda a usar ferramentas assim nos cursos grátis do ARCKHÉ AI.
 
 1. storytold/filmcraft — https://github.com/storytold/filmcraft
 2. lemomo-ai/lemo-opuscar — https://github.com/lemomo-ai/lemo-opuscar

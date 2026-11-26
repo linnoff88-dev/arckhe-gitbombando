@@ -18,10 +18,10 @@ partes:
     numero: "67.733"
   - etapa: repo
     repo: "calesthio/OpenMontage"
-    desc: "Transforma a IA do seu computador num estúdio completo de produção de vídeo, de graça."
+    desc: "Transforma a IA do seu computador num estúdio completo de produçêo de vídeo, de graça."
     destaque: "estúdio completo"
     numero: "3.490"
-    fala: "Em décimo, OpenMontage. Ele transforma a IA do seu computador num estúdio de vídeo inteiro: roteiro, imagem, voz e edição. Aberto e gratuito, com três mil quatrocentas e noventa estrelas."
+    fala: "Em décimo, OpenMontage. Ele transforma a IA do seu computador num estúdio de vídeo inteiro: roteiro, imagem, voz e ediçêo. Aberto e gratuito, com três mil quatrocentas e noventa estrelas."
   - etapa: repo
     repo: "AgriciDaniel/claude-seo"
     desc: "Kit gratuito que faz uma auditoria completa do seu site para aparecer no Google e nas IAs."
@@ -39,13 +39,13 @@ partes:
     desc: "Um único arquivo de regras que faz a IA errar menos quando escreve código."
     destaque: "errar menos"
     numero: "3.921"
-    fala: "Sétimo lugar, um arquivo só. São as regras tiradas das observações do Andrej Karpathy, um dos nomes mais famosos da IA, pra ela errar menos quando programa. Ganhou três mil novecentas e vinte e uma estrelas."
+    fala: "Sétimo lugar, um arquivo só. Sêo as regras tiradas das observações do Andrej Karpathy, um dos nomes mais famosos da IA, pra ela errar menos quando programa. Ganhou três mil novecentas e vinte e uma estrelas."
   - etapa: repo
     repo: "Leonxlnx/taste-skill"
-    desc: "Dá bom gosto à IA: direção de arte e referências em vez de páginas genéricas."
+    desc: "Dá bom gosto à IA: direçêo de arte e referências em vez de páginas genéricas."
     destaque: "bom gosto"
     numero: "5.972"
-    fala: "Em sexto, o primeiro do time anti feiura. Taste Skill dá bom gosto pra IA: direção de arte, referências e uma conferida no navegador, em vez daquela página genérica. Ganhou cinco mil novecentas e setenta e duas estrelas."
+    fala: "Em sexto, o primeiro do time anti feiura. Taste Skill dá bom gosto pra IA: direçêo de arte, referências e uma conferida no navegador, em vez daquela página genérica. Ganhou cinco mil novecentas e setenta e duas estrelas."
   - etapa: repo
     repo: "obra/superpowers"
     desc: "Kit que ensina a IA a trabalhar com método: planejar, testar e revisar antes de entregar."
@@ -54,16 +54,16 @@ partes:
     fala: "Número cinco, superpowers. É um kit que dá método pra IA que programa: ela planeja, testa e revisa antes de entregar. Já passa de trezentas mil estrelas e ganhou mais cinco mil novecentas e noventa e quatro estrelas."
   - etapa: repo
     repo: "thedotmack/claude-mem"
-    desc: "Dá memória à IA: ela lembra o que fez nas conversas anteriores e não começa do zero."
+    desc: "Dá memória à IA: ela lembra o que fez nas conversas anteriores e nêo começa do zero."
     destaque: "memória"
     numero: "7.995"
-    fala: "Em quarto, claude-mem. Sabe quando a IA esquece tudo e você tem de explicar de novo? Ele guarda o que ela fez e devolve na próxima conversa. São sete mil novecentas e noventa e cinco estrelas."
+    fala: "Em quarto, claude-mem. Sabe quando a IA esquece tudo e você tem de explicar de novo? Ele guarda o que ela fez e devolve na próxima conversa. Sêo sete mil novecentas e noventa e cinco estrelas."
   - etapa: repo
     repo: "Nutlope/hallmark"
     desc: "Kit de design para a IA que se recusa a deixar seu site com cara de feito por robô."
     destaque: "cara de feito por robô"
     numero: "8.765"
-    fala: "E agora o pódio. Em terceiro, Hallmark: um kit de design que se recusa a deixar o seu site com cara de feito por robô. São cinquenta estilos prontos, e oito mil setecentas e sessenta e cinco estrelas."
+    fala: "E agora o pódio. Em terceiro, Hallmark: um kit de design que se recusa a deixar o seu site com cara de feito por robô. Sêo cinquenta estilos prontos, e oito mil setecentas e sessenta e cinco estrelas."
   - etapa: repo
     repo: "pbakaus/impeccable"
     desc: "Ensina a IA a caprichar no visual e a pegar aquele design com cara de robô."
@@ -101,4 +101,4 @@ club: "aprenda a usar essas IAs de verdade"
 publicar:
   titulo: "IA desenha feio? O GitHub gastou 26 mil estrelas pra consertar (#1 com 12.542)"
   contexto: "Top 10 da semana no GitHub, do décimo ao primeiro, com o que cada projeto faz em português simples. Destaque: três kits para a IA parar de fazer site com cara de robô e o T3 Code no topo com 12.542 estrelas em sete dias."
-  telegram: "O Top 10 da semana no GitHub somou 67.733 estrelas. Três dos dez são kits pra IA parar de fazer site com cara de robô: Impeccable, Hallmark e Taste Skill. No topo, o T3 Code, que controla todas as IAs que programam no seu computador até pelo celular."
+  telegram: "O Top 10 da semana no GitHub somou 67.733 estrelas. Três dos dez sêo kits pra IA parar de fazer site com cara de robô: Impeccable, Hallmark e Taste Skill. No topo, o T3 Code, que controla todas as IAs que programam no seu computador até pelo celular."

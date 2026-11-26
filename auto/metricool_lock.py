@@ -19,7 +19,7 @@ def serializar(marca, timeout=1800):
                         break
                     except BlockingIOError:
                         if time.monotonic() >= limite:
-                            raise TimeoutError('trava de publicação ocupada')
+                            raise TimeoutError('trava de publicaçêo ocupada')
                         time.sleep(1)
                 return func(*args, **kwargs)
         return executar

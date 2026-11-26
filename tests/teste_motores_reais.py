@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Teste manual real de roteiro, em pasta isolada; nunca renderiza/publica ou altera o cron.
 
-API Anthropic exige --autorizar-api e o pedido explícito do usuário na sessão.
-Não testa OpenAI/OpenRouter: não foram autorizados para chamadas reais.
+API Anthropic exige --autorizar-api e o pedido explícito do usuário na sessêo.
+Nêo testa OpenAI/OpenRouter: nêo foram autorizados para chamadas reais.
 """
 import argparse
 import datetime as dt
@@ -27,7 +27,7 @@ def main():
     ap.add_argument('--modelo')
     a = ap.parse_args()
     if a.motor == 'anthropic' and not a.autorizar_api:
-        ap.error('API real exige --autorizar-api e autorização explícita do usuário')
+        ap.error('API real exige --autorizar-api e autorizaçêo explícita do usuário')
     p = a.destino.resolve()/a.motor
     p.mkdir(parents=True, exist_ok=False)
     (p/'pesquisa').mkdir()

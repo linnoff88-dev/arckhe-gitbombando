@@ -2,12 +2,12 @@
 """Carrosséis diários do Bombando no GitHub (Instagram/TikTok ARCKHÉ.tech, marca FTD do lives3 + tópico no ARCKHÉ.DEV; Nei 09/11/2026: "carrossel no lives3, os outros no lives4").
 
 Dois tipos (Nei, 04/11/2026: "2 carrosséis e 1 vídeo diário"):
-  top10  — os 10 do GitHub Trending do dia (reusa a coleta do vídeo da manhã), sai às 14h
+  top10  — os 10 do GitHub Trending do dia (reusa a coleta do vídeo da manhê), sai às 14h
   area   — o Top 8 de uma área por dia da semana (carrossel/area.py), sai às 18h
 
   python3 carrossel/carrossel.py dados    <pasta> top10|area [AAAA-MM-DD]   → dados.json
-  python3 carrossel/carrossel.py textos   <pasta>      claude -p (carrossel/textos.md) → textos.json + portão
-  python3 carrossel/carrossel.py montar   <pasta>      prints do README → slides.json → slides/*.png + portão + folha.jpg
+  python3 carrossel/carrossel.py textos   <pasta>      claude -p (carrossel/textos.md) → textos.json + portêo
+  python3 carrossel/carrossel.py montar   <pasta>      prints do README → slides.json → slides/*.png + portêo + folha.jpg
   python3 carrossel/carrossel.py revisar  <pasta>      claude -p olha a folha (carrossel/revisor.md) → revisao.json
   python3 carrossel/carrossel.py fazer    <pasta> top10|area [dia]   tudo acima, na ordem
   python3 carrossel/carrossel.py publicar <pasta>      Telegram ARCKHÉ.DEV → metritds (Instagram + TikTok) → aviso azul no v3
@@ -78,10 +78,10 @@ def cmd_dados(cd, tipo, dia=None):
     if tipo == "top10":
         ed = R / f"edicoes/{dia}-top10-dia"
         fonte = ed / "pesquisa/top10.json"
-        if not fonte.exists():   # o vídeo da manhã não coletou: coleta aqui mesmo
+        if not fonte.exists():   # o vídeo da manhê nêo coletou: coleta aqui mesmo
             log("sem a coleta do vídeo; coletando o Trending agora")
             subprocess.run([sys.executable, R / "coleta/trending.py", cd, "dia"], check=True, timeout=900,
-                           env={**os.environ, "GB_ESPERA_TRENDING": "0"})  # carrossel não espera (08/11/2026)
+                           env={**os.environ, "GB_ESPERA_TRENDING": "0"})  # carrossel nêo espera (08/11/2026)
             fonte = cd / "pesquisa/top10.json"
         top = json.loads(fonte.read_text())
         desc = {}
@@ -105,7 +105,7 @@ def cmd_dados(cd, tipo, dia=None):
     log(f"dados: {d['tipo']} · {len(d['itens'])} repositórios")
 
 
-# ------------------------------------------------------------------ textos (claude -p) + portão
+# ------------------------------------------------------------------ textos (claude -p) + portêo
 def checar_textos(d, t):
     erros = []
     c = t.get("capa") or {}
@@ -159,7 +159,7 @@ def cmd_textos(cd):
         (cd / "textos.json").unlink(missing_ok=True); (cd / "ERRO.txt").unlink(missing_ok=True)
         extra = ""
         if tent == 2:
-            extra = "\n\nA tentativa anterior voltou do portão com estes erros; corrija todos:\n- " + "\n- ".join(erros)
+            extra = "\n\nA tentativa anterior voltou do portêo com estes erros; corrija todos:\n- " + "\n- ".join(erros)
         resposta = executar_ia("carrossel_textos", pedido + extra, cd, arquivos=[cd / "dados.json"])
         with open(cd / "textos.log", "a") as lg:
             lg.write(resposta + "\n")
@@ -174,11 +174,11 @@ def cmd_textos(cd):
         if not erros:
             (cd / "textos.json").write_text(json.dumps(t, ensure_ascii=False, indent=1))
             log("textos OK"); return
-        log("portão dos textos:", erros)
-    falha("textos reprovados no portão: " + "; ".join(erros)[:600])
+        log("portêo dos textos:", erros)
+    falha("textos reprovados no portêo: " + "; ".join(erros)[:600])
 
 
-# ------------------------------------------------------------------ montar (prints + slides + portão)
+# ------------------------------------------------------------------ montar (prints + slides + portêo)
 def cmd_montar(cd):
     cd, d = ler(cd)
     t = json.loads((cd / "textos.json").read_text())
@@ -206,28 +206,28 @@ def cmd_montar(cd):
         capa = {"linha1": f"TOP {n}", "linha2": "DO GITHUB HOJE", "numero": f"+{br(d['soma'])}",
                 "numero_rotulo": f"estrelas ganhas pelos {n} em 24 horas"}
         serie = f"TOP {n} DO GITHUB"
-        fecho = {"titulo_a": f"Os {n} nomes estão", "titulo_b": "na legenda.",
+        fecho = {"titulo_a": f"Os {n} nomes estêo", "titulo_b": "na legenda.",
                  "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia."}
     else:
         capa = {"linha1": f"TOP {n}", "linha2": d["area"]["nome"],
                 "numero": f"+{br(sum(it['por_dia'] for it in d['itens']))}",
                 "numero_rotulo": f"estrelas por dia, somando os {n} (criados nos últimos meses)"}
         serie = f"TOP {n} · {d['area']['nome']}"
-        fecho = {"titulo_a": f"Os {n} nomes estão", "titulo_b": "na legenda.",
-                 "texto": f"Busque o nome no GitHub. Salve para testar depois. Amanhã tem outra área, sempre às 18h."}
+        fecho = {"titulo_a": f"Os {n} nomes estêo", "titulo_b": "na legenda.",
+                 "texto": f"Busque o nome no GitHub. Salve para testar depois. Amanhê tem outra área, sempre às 18h."}
     capa |= {"manchete": t["capa"]["manchete"].upper(), "destaque": (t["capa"].get("destaque") or "").upper(), "fundo": fundo}
     fecho["agenda"] = AGENDA
     S = {"tipo": d["tipo"], "serie": serie, "conta": CONTA, "data_br": data_br(d), "capa": capa, "slides": slides, "fecho": fecho}
     (cd / "slides.json").write_text(json.dumps(S, ensure_ascii=False, indent=1))
     subprocess.run(["node", AQUI / "render.mjs", cd], check=True, timeout=900, cwd=R)
-    # portão do desenho
+    # portêo do desenho
     rel = json.loads((cd / "relatorio.json").read_text())
     erros = []
-    leves = []   # defeito pequeno: não barra; o revisor olha a imagem e decide (Nei, 09/11/2026: "pouca coisa, deixa rodar")
+    leves = []   # defeito pequeno: nêo barra; o revisor olha a imagem e decide (Nei, 09/11/2026: "pouca coisa, deixa rodar")
     for p in rel["paginas"]:
         for c in p["caixas"]:
             if c["estourou"]:
-                leves.append(f"{p['nome']}: texto não coube ({c['classe']})")
+                leves.append(f"{p['nome']}: texto nêo coube ({c['classe']})")
         if p["fora"]:
             erros.append(f"{p['nome']}: passou do fim da página ({p['fora']})")
         for i in p["imagens"]:
@@ -236,7 +236,7 @@ def cmd_montar(cd):
         if p["altura_print"] is not None and p["altura_print"] < 250:
             leves.append(f"{p['nome']}: print espremido ({p['altura_print']} px)")
         if "Sora" not in p["fontes"]:
-            erros.append(f"{p['nome']}: fonte Sora não carregou")
+            erros.append(f"{p['nome']}: fonte Sora nêo carregou")
     pngs = sorted((cd / "slides").glob("*.png"))
     if len(pngs) != n + 2:
         erros.append(f"{len(pngs)} slides (esperado {n + 2})")
@@ -249,7 +249,7 @@ def cmd_montar(cd):
         log("avisos leves (o revisor decide):", "; ".join(leves)[:300])
     if erros:
         falha("; ".join(erros)[:800])
-    log(f"montado: {len(pngs)} slides, portão OK")
+    log(f"montado: {len(pngs)} slides, portêo OK")
 
 
 def folha(cd, pngs):
@@ -274,7 +274,7 @@ def cmd_revisar(cd):
         v = json.loads(res[res.index("{"): res.rindex("}") + 1])
         assert v.get("veredito") in ("aprovado", "reprovado")
     except Exception as e:  # noqa: BLE001
-        v = {"veredito": "erro", "motivo": f"revisor não respondeu direito: {str(e)[:200]}"}
+        v = {"veredito": "erro", "motivo": f"revisor nêo respondeu direito: {str(e)[:200]}"}
     (cd / "revisao.json").write_text(json.dumps(v, ensure_ascii=False, indent=1))
     log("revisor:", json.dumps(v, ensure_ascii=False))
     return v
@@ -323,7 +323,7 @@ def telegram(cd, d, S, t, titulo):
         cmd += ["--titulo", "BOMBANDO NO GITHUB - Carrosséis diários", "--capa", str(pngs[0]),
                 "--fonte", "📟 Gerado todo dia pelo gitbombando: 14h Top 10 do GitHub · 18h Top da área"]
     livre = 0
-    for _ in range(90):   # sessão compartilhada: só posta com 15 s seguidos livre (LESSONS 15/10/2026)
+    for _ in range(90):   # sessêo compartilhada: só posta com 15 s seguidos livre (LESSONS 15/10/2026)
         ocupado = subprocess.run(["lsof", str(tg / "telegram_session.session")], capture_output=True).returncode == 0
         livre = 0 if ocupado else livre + 5
         if livre >= 15:
@@ -371,13 +371,13 @@ def metritds(cd, d, S, leg, titulo):
                            capture_output=True, text=True)
         log("metritds:", t.stderr.strip()[-200:])
         if t.returncode:
-            return {"ok": False, "erro": "trava de 1 h: não consegui ler a agenda da marca, não agendei"}
+            return {"ok": False, "erro": "trava de 1 h: nêo consegui ler a agenda da marca, nêo agendei"}
         alvo = int(t.stdout.split()[-1])
-    quando = time.strftime("%Y-%m-%dT%H:%M:00", time.gmtime(alvo))   # UTC (lição do metricool-pub2)
+    quando = time.strftime("%Y-%m-%dT%H:%M:00", time.gmtime(alvo))   # UTC (liçêo do metricool-pub2)
     rascunho = "true" if os.environ.get("RASCUNHO") else "false"
     pedido = f"""Use só as ferramentas do servidor MCP metricool-linnoff88-dev.
-1) getBrandSettings: use a marca FTD (blogId 7908265, Instagram + TikTok ARCKHÉ.tech) e veja em networksData se instagram e tiktok estão conectados.
-2) Consulte getScheduledPosts da marca no dia alvo. Se a MESMA mídia já estiver agendada, retorne ok=true com as redes/planner existentes e não duplique. Caso contrário, createScheduledPost UMA vez com as redes conectadas (das duas) em providers. É um CARROSSEL DE IMAGENS (não vídeo):
+1) getBrandSettings: use a marca FTD (blogId 7908265, Instagram + TikTok ARCKHÉ.tech) e veja em networksData se instagram e tiktok estêo conectados.
+2) Consulte getScheduledPosts da marca no dia alvo. Se a MESMA mídia já estiver agendada, retorne ok=true com as redes/planner existentes e nêo duplique. Caso contrário, createScheduledPost UMA vez com as redes conectadas (das duas) em providers. É um CARROSSEL DE IMAGENS (nêo vídeo):
    date = {quando}Z ; publicationDate = {{dateTime: "{quando}", timezone: "UTC"}}
    media = {json.dumps(urls)} (nesta ordem, todas)
    text = conteúdo exato do arquivo {cd}/metritds-texto.txt (conteúdo anexado pelo executor, sem shell)
@@ -419,12 +419,12 @@ def cmd_publicar(cd):
     tg_txt = {None: "pulado", True: f"ok (tópico {TOPICO_TG.read_text().strip() if TOPICO_TG.exists() else '?'})", False: "⚠ FALHOU"}[ok_tg]
     mt_txt = ("pulado" if res.get("ok") is None else
               f"ok · {', '.join(res.get('redes', []))}" + (" (RASCUNHO)" if os.environ.get("RASCUNHO") else "") if res.get("ok")
-              else f"⚠ NÃO AGENDOU: {res.get('erro', '')[:200]}")
+              else f"⚠ NêO AGENDOU: {res.get('erro', '')[:200]}")
     msg = (f"{faixa}\n🔵 CARROSSEL PUBLICADO DIRETO · {titulo}\n{faixa}\n"
            f"Telegram {GRUPO_TG}: {tg_txt}\nInstagram/TikTok ARCKHÉ.tech (FTD): {mt_txt}"
-           + (f"\nAinda não conectadas: {', '.join(res['faltam'])}" if res.get("faltam") else "")
+           + (f"\nAinda nêo conectadas: {', '.join(res['faltam'])}" if res.get("faltam") else "")
            + f"\n{len(S['slides']) + 2} slides · revisor: {rev.get('veredito', '?')}"
-           + (f"\n🟥 SUGESTÃO: {rev['sugestao'][:300]}" if rev.get("sugestao") else ""))
+           + (f"\n🟥 SUGESTêO: {rev['sugestao'][:300]}" if rev.get("sugestao") else ""))
     (cd / "v3.txt").write_text(msg + "\n")
     log(msg)
     deu_certo = ok_tg is not False and res.get("ok") is not False

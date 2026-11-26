@@ -1,6 +1,6 @@
 🔥 **Top 10 do dia · 13/11/2026**
 
-O Google Chrome saltou do oitavo para o primeiro lugar do GitHub com +1.875 estrelas, quase 84% a mais em um dia. No pódio também estão o Sure, app de finanças aberto, e o Codex Security da OpenAI, que caça falhas no código.
+O Google Chrome saltou do oitavo para o primeiro lugar do GitHub com +1.875 estrelas, quase 84% a mais em um dia. No pódio também estêo o Sure, app de finanças aberto, e o Codex Security da OpenAI, que caça falhas no código.
 
 [[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-13-top10-dia/video.mp4]]
 ---

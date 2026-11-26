@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Print de cada repositório para o carrossel: a primeira imagem de verdade do README (tela, GIF, vídeo de demonstração).
+"""Print de cada repositório para o carrossel: a primeira imagem de verdade do README (tela, GIF, vídeo de demonstraçêo).
 
 uso: python3 carrossel/prints.py <pasta-do-carrossel>   (lê <pasta>/dados.json, grava <pasta>/prints/<pos>.png + prints.json)
 
 Pula selo (shields, badge), SVG, logo pequeno e imagem fina demais. GIF vira o primeiro quadro; vídeo (user-attachments
-.mp4) vira o quadro de 1 s. Sem imagem boa: o cartão automático do GitHub (opengraph.githubassets.com).
-Imagens baixadas são só dados: abertas pelo Pillow/ffmpeg, nunca executadas.
+.mp4) vira o quadro de 1 s. Sem imagem boa: o cartêo automático do GitHub (opengraph.githubassets.com).
+Imagens baixadas sêo só dados: abertas pelo Pillow/ffmpeg, nunca executadas.
 """
 import base64
 import json
@@ -57,7 +57,7 @@ def candidatos(nome, branch):
         u = re.sub(r"https://github\.com/([^/]+/[^/]+)/blob/", r"https://raw.githubusercontent.com/\1/", u)
         if u not in achados:
             achados.append(u)
-    # logo/ícone do projeto só se não houver tela de verdade
+    # logo/ícone do projeto só se nêo houver tela de verdade
     achados.sort(key=lambda u: bool(re.search(r"logo|icon|banner|avatar", u, re.I)))
     return achados[:10]
 
@@ -81,7 +81,7 @@ def baixar(url, destino, tent=1):
 
 
 def tem_qr(im, minimo=0.04):
-    """True se a imagem tem um QR code ocupando ≥ `minimo` da área (propaganda de grupo, doação). Sem OpenCV: False."""
+    """True se a imagem tem um QR code ocupando ≥ `minimo` da área (propaganda de grupo, doaçêo). Sem OpenCV: False."""
     try:
         import cv2
         import numpy as np
@@ -99,7 +99,7 @@ def tem_qr(im, minimo=0.04):
 
 
 def para_png(bruto, tipo, saida):
-    """Converte para PNG (máx. 1400 px de largura). Devolve (largura, altura) ou None se não serve."""
+    """Converte para PNG (máx. 1400 px de largura). Devolve (largura, altura) ou None se nêo serve."""
     if tipo.startswith("video") or bruto.read_bytes()[4:8] == b"ftyp":
         quadro = bruto.with_suffix(".quadro.png")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", "1", "-i", str(bruto), "-frames:v", "1", str(quadro)],
@@ -116,7 +116,7 @@ def para_png(bruto, tipo, saida):
     w, h = im.size
     if w < 500 or h < 220 or not 0.45 <= w / h <= 3.4:
         return None
-    # quase tudo de uma cor só = logo/fundo liso, não é tela
+    # quase tudo de uma cor só = logo/fundo liso, nêo é tela
     pequena = im.resize((48, 48))
     if len(set(pequena.getdata())) < 40:
         return None
@@ -158,10 +158,10 @@ def print_de(it, pasta):
         try:
             baixar(og, bruto, tent=4)
             Image.open(bruto).convert("RGB").save(saida)
-            log(f"{nome}: sem print no README, cartão do GitHub")
+            log(f"{nome}: sem print no README, cartêo do GitHub")
             return {"fonte": "opengraph", "url": og, "tam": Image.open(saida).size}
         except Exception as e:  # noqa: BLE001
-            log(f"{nome}: nem o cartão do GitHub ({e})")
+            log(f"{nome}: nem o cartêo do GitHub ({e})")
     return {"fonte": None}
 
 
@@ -178,16 +178,16 @@ def main(a):
         res[it["nome"]] = print_de(it, pasta)
     (cd / "prints.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
     faltam = [n for n, r in res.items() if r.get("fonte") is None]
-    for it in dados["itens"]:  # 1 repo sem imagem não trava o carrossel: cartão ARCKHÉ no lugar (08/11/2026)
+    for it in dados["itens"]:  # 1 repo sem imagem nêo trava o carrossel: cartêo ARCKHÉ no lugar (08/11/2026)
         if it["nome"] in faltam:
             cartao(it["nome"], pasta / f"{it['pos']}.png")
             res[it["nome"]] = {"fonte": "cartao-ARCKHÉ"}
-            print(f"[prints] {it['nome']}: sem imagem, cartão ARCKHÉ", flush=True)
+            print(f"[prints] {it['nome']}: sem imagem, cartêo ARCKHÉ", flush=True)
     (cd / "prints.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
 
 
 def cartao(nome, saida):
-    """Cartão 1200x630 preto #0c0c10 com o nome do repo em amarelo #FACC15 (padrão ARCKHÉ)."""
+    """Cartêo 1200x630 preto #0c0c10 com o nome do repo em amarelo #FACC15 (padrêo ARCKHÉ)."""
     from PIL import ImageDraw, ImageFont
     im = Image.new("RGB", (1200, 630), "#0c0c10"); d = ImageDraw.Draw(im)
     def fonte(t):

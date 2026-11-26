@@ -8,7 +8,7 @@ gancho:
     - {nome: "github.com/trending", trecho: "GoogleChrome/modern-web-guidance-src · 1,875 stars today"}
     - {nome: "github.com/GoogleChrome/modern-web-guidance-src", trecho: "Keep your coding agent up to date with the latest web best practices"}
 abertura:
-  cena: "sala de servidores escura à noite, cabos pelo chão, só a luz amarela explodindo do centro"
+  cena: "sala de servidores escura à noite, cabos pelo chêo, só a luz amarela explodindo do centro"
 partes:
   - etapa: gancho
     fala: "O time do Google Chrome quase dobrou de tamanho em um dia. Quase oitenta e quatro por cento a mais de estrelas. E ontem ele era só o oitavo."
@@ -56,7 +56,7 @@ partes:
     desc: "Uma IA que analisa ações todo dia com notícias e gráficos e te manda o resumo."
     destaque: "analisa ações todo dia"
     numero: "272"
-    fala: "Em quarto, o analista de bolsa que não sai do Top dez. Uma IA lê notícias e gráficos das ações todo dia e te manda o resumo. Não é conselho de investimento, cuidado. Duzentas e setenta e duas estrelas."
+    fala: "Em quarto, o analista de bolsa que nêo sai do Top dez. Uma IA lê notícias e gráficos das ações todo dia e te manda o resumo. Nêo é conselho de investimento, cuidado. Duzentas e setenta e duas estrelas."
   - etapa: repo
     repo: "openai/codex-security"
     desc: "Da OpenAI: uma IA que caça falhas de segurança no código e ainda ajuda a consertar."
@@ -68,7 +68,7 @@ partes:
     desc: "Um aplicativo de finanças pessoais aberto e grátis pra organizar todo o seu dinheiro."
     destaque: "aberto e grátis"
     numero: "944"
-    fala: "Em segundo, mais uma vez, o Sure, que não sai do Top dez. É o aplicativo de finanças aberto e gratuito pra você ver pra onde vai cada centavo, sem assinatura. Novecentas e quarenta e quatro estrelas."
+    fala: "Em segundo, mais uma vez, o Sure, que nêo sai do Top dez. É o aplicativo de finanças aberto e gratuito pra você ver pra onde vai cada centavo, sem assinatura. Novecentas e quarenta e quatro estrelas."
   - etapa: repo
     repo: "GoogleChrome/modern-web-guidance-src"
     desc: "Do Google Chrome: ensina a sua IA a montar sites do jeito moderno, sem truques velhos."
@@ -76,7 +76,7 @@ partes:
     numero: "1.875"
     fala: "E o número um é do Google. Ontem era oitavo. Hoje, ninguém segura. O Modern Web Guidance ensina a sua IA a fazer sites do jeito certo de hoje. Mil oitocentas e setenta e cinco estrelas."
   - etapa: comentario
-    fala: "E você, deixaria uma IA caçar falhas no seu código ou cuidar do seu dinheiro? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "E você, deixaria uma IA caçar falhas no seu código ou cuidar do seu dinheiro? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "oitenta e quatro por cento": "84%"
   "quatro mil setecentas e vinte e cinco": "4.725"
@@ -96,4 +96,4 @@ club: "aprenda a usar essas IAs de verdade"
 publicar:
   titulo: "Google dispara no GitHub: +1.875 estrelas em um dia e OpenAI no pódio"
   contexto: "Top 10 do GitHub de 13/11/2026, do décimo ao primeiro, com os projetos que mais ganharam estrelas no dia. O Modern Web Guidance, do Google Chrome, saltou do oitavo para o primeiro com 1.875 estrelas, quase 84% a mais em 24 horas."
-  telegram: "O Google Chrome saltou do oitavo para o primeiro lugar do GitHub com +1.875 estrelas, quase 84% a mais em um dia. No pódio também estão o Sure, app de finanças aberto, e o Codex Security da OpenAI, que caça falhas no código."
+  telegram: "O Google Chrome saltou do oitavo para o primeiro lugar do GitHub com +1.875 estrelas, quase 84% a mais em um dia. No pódio também estêo o Sure, app de finanças aberto, e o Codex Security da OpenAI, que caça falhas no código."

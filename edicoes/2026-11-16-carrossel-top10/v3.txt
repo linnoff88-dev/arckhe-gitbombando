@@ -4,4 +4,4 @@
 Telegram ARCKHÉ.DEV: ok (tópico 7597)
 Instagram/TikTok ARCKHÉ.tech (FTD): ok · instagram, tiktok
 12 slides · revisor: aprovado
-🟥 SUGESTÃO: O selo de estrelas cobre parte do logo no cartão do GitHub (slides 3, 4, 6, 7, 9, 10 e 11): vale afastar o selo ou recuar o print. O print do ag-ui (slide 8) é quase uma tela vazia e o do open-code-review (slide 5) é uma tabela escura e miúda. Na capa, a quebra deixa o 'A' sozinho no fim da linha an
+🟥 SUGESTêO: O selo de estrelas cobre parte do logo no cartêo do GitHub (slides 3, 4, 6, 7, 9, 10 e 11): vale afastar o selo ou recuar o print. O print do ag-ui (slide 8) é quase uma tela vazia e o do open-code-review (slide 5) é uma tabela escura e miúda. Na capa, a quebra deixa o 'A' sozinho no fim da linha an

@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
 # Rodada automática do "Bombando no GitHub" (reel 9:16 com o Top 10 do GitHub; lives4 + bot v3 + tópico no INEMA.TOOLS).
-# Pedido do Nei em 28/10/2026: "crie uma agenda para 4 da tarde rodar e publicar todo dia" (avatar incluso, sem aprovação).
+# Pedido do Nei em 28/10/2026: "crie uma agenda para 4 da tarde rodar e publicar todo dia" (avatar incluso, sem aprovaçêo).
 # coleta (GitHub) → roteiro (claude -p, assinatura) → avatar (estúdio HeyGen) + cartões + capa (Codex) → render
 #   → revisor (claude -p) → YouTube lives4 + bot v3 + Telegram → metritds (Instagram/TikTok inema.tds) → git push.
-# uso: auto/rodar.sh [AAAA-MM-DD, padrão hoje] [dia|semana|mes]
+# uso: auto/rodar.sh [AAAA-MM-DD, padrêo hoje] [dia|semana|mes]
 #   Publica: dia GB_PUBLICAR_AS (11:00), semana +2 h, mês +4 h. O timer chama auto/rodar.sh sem modo = "auto": sempre o dia; no domingo também a semana; no dia 1º também o mês.
-# Teste: ED=<pasta de teste> AVATAR_DE=<mp4 já gravado> (não gasta avatar) SEM_YT=1 SEM_BOT=1 SEM_TG=1 SEM_METRI=1 SEM_GIT=1 GB_SEM_HISTORICO=1.
+# Teste: ED=<pasta de teste> AVATAR_DE=<mp4 já gravado> (nêo gasta avatar) SEM_YT=1 SEM_BOT=1 SEM_TG=1 SEM_METRI=1 SEM_GIT=1 GB_SEM_HISTORICO=1.
 # Pular: linha "AAAA-MM-DD" (tudo) ou "AAAA-MM-DD semana" em auto/pular.txt.
 set -uo pipefail
 RAIZ="$(cd "$(dirname "$0")/.." && pwd)"
@@ -32,7 +32,7 @@ grep -qx "$DIA $MODO" "$RAIZ/auto/pular.txt" 2>/dev/null && { echo "pulado (auto
 [ -s "$ED/youtube-lives4.txt" ] && [ -z "${FORCAR:-}" ] && { echo "já publicado hoje ($(cat "$ED/youtube-lives4.txt")); FORCAR=1 refaz"; exit 0; }
 # vídeo já feito e revisado nesta pasta: retoma sem refazer roteiro nem avatar
 [ -s "$ED/video.mp4" ] && [ -s "$ED/revisao.json" ] && REUSAR=1
-# avatar já enviado ao estúdio (máquina caiu no meio): mantém coleta e roteiro, senão a fala não bate com a ficha (04/11/2026)
+# avatar já enviado ao estúdio (máquina caiu no meio): mantém coleta e roteiro, senêo a fala nêo bate com a ficha (04/11/2026)
 [ -s "$ED/ficha.yaml" ] && [ -s "$ED/avatar/video_id.txt" ] && REUSAR=1
 BOT="$RAIZ/bin/enviar_bot_v3.mjs"
 DATA_BR=$(date -d "$DIA" +%d/%m/%Y)
@@ -43,7 +43,7 @@ $1" || echo "falhou o envio do aviso"
   echo "AVISO: $1"; exit "${2:-1}"
 }
 
-python3 "$RAIZ/auto/ia.py" validar >/dev/null || avisar "configuração de IA inválida (auto/ia.yaml)"
+python3 "$RAIZ/auto/ia.py" validar >/dev/null || avisar "configuraçêo de IA inválida (auto/ia.yaml)"
 
 # 1. coleta (só GitHub)
 if [ -s "$ED/pesquisa/top10.json" ] && [ "${REUSAR:-}" = 1 ]; then echo "reusando a coleta"
@@ -62,14 +62,14 @@ else
                -e "s|{N}|$N|g" -e "s|{N2}|$((N + 2))|g" -e "s|{N3}|$((N + 3))|g" "$RAIZ/auto/roteiro.md")
   printf '%s' "$PROMPT" | python3 "$RAIZ/auto/roteiro.py" "$ED" "$PREV" > "$ED/claude.log" 2>&1 \
     || avisar "roteirista falhou: $(tail -c 500 "$ED/claude.log")"
-  [ -f "$ED/ERRO.txt" ] && avisar "o roteiro não saiu: $(head -c 400 "$ED/ERRO.txt")"
-  python3 "$RAIZ/gb.py" checar "$ED" > "$ED/checar.log" 2>&1 || avisar "roteiro reprovado no portão: $(tail -c 500 "$ED/checar.log")"
+  [ -f "$ED/ERRO.txt" ] && avisar "o roteiro nêo saiu: $(head -c 400 "$ED/ERRO.txt")"
+  python3 "$RAIZ/gb.py" checar "$ED" > "$ED/checar.log" 2>&1 || avisar "roteiro reprovado no portêo: $(tail -c 500 "$ED/checar.log")"
 fi
 
 # 3. avatar autorizado em pé (Nei, 28/10/2026: "rodar e publicar todo dia"), imagens, cena, render e revisor
 [ -f "$ED/avatar/APROVADO_HEYGEN" ] || echo "Rodada diária autorizada pelo Nei em 28/10/2026 (gitbombando: rodar e publicar todo dia às 16h)." > "$ED/avatar/APROVADO_HEYGEN"
 if [ -n "${AVATAR_DE:-}" ] && [ ! -s "$ED/avatar/avatar.mp4" ]; then
-  [ -s "$AVATAR_DE" ] || { echo "AVATAR_DE não existe: $AVATAR_DE (nada foi gravado no HeyGen)" | tee /dev/stderr; exit 2; }
+  [ -s "$AVATAR_DE" ] || { echo "AVATAR_DE nêo existe: $AVATAR_DE (nada foi gravado no HeyGen)" | tee /dev/stderr; exit 2; }
   cp "$AVATAR_DE" "$ED/avatar/avatar.mp4"
 fi
 V=$(python3 -c "import json;print(json.load(open('$ED/revisao.json'))['veredito'])" 2>/dev/null)
@@ -79,14 +79,14 @@ V=$(python3 -c "import json;print(json.load(open('$ED/revisao.json'))['veredito'
 if [ "$V" = erro ]; then python3 "$RAIZ/gb.py" revisar "$ED" >> "$ED/fazer.log" 2>&1; V=$(python3 -c "import json;print(json.load(open('$ED/revisao.json'))['veredito'])"); fi
 if [ "$V" != aprovado ]; then
   rm -f "$ED/video.mp4.envio-v3.json"
-  [ "${SEM_BOT:-}" = 1 ] || node "$BOT" "$ED/video.mp4" "Falhou: Bombando no GitHub ($MODO) · $DATA_BR — revisor $V, NÃO publiquei
+  [ "${SEM_BOT:-}" = 1 ] || node "$BOT" "$ED/video.mp4" "Falhou: Bombando no GitHub ($MODO) · $DATA_BR — revisor $V, NêO publiquei
 $(python3 -c "import json;print(json.load(open('$ED/revisao.json')).get('motivo',''))")
 Para publicar assim mesmo: cd $RAIZ && python3 gb.py publicar $ED"
   echo "revisor: $V"; exit 1
 fi
 
 # 4. publicar: YouTube lives4, bot v3, tópico no INEMA.TOOLS
-# gera cedo (06:30, estúdio HeyGen livre) e publica na hora marcada (Nei, 04/11/2026: "11 da manhã o vídeo")
+# gera cedo (06:30, estúdio HeyGen livre) e publica na hora marcada (Nei, 04/11/2026: "11 da manhê o vídeo")
 # semana = +2 h e mês = +4 h depois do dia, também no YouTube (Nei, 08/11/2026: "2 horas de diferença")
 if [ -n "${GB_PUBLICAR_AS:-}" ]; then
   case "$MODO" in semana) DESLOC=2 ;; mes) DESLOC=4 ;; *) DESLOC=0 ;; esac

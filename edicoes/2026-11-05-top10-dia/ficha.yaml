@@ -41,16 +41,16 @@ partes:
     fala: "Sétimo, o Floci. Sabe a nuvem da Amazon, que cobra por tudo? Ele imita ela no seu computador, de graça e sem cadastro. Mil e noventa estrelas."
   - etapa: repo
     repo: "thedotmack/claude-mem"
-    desc: "Dá memória à sua IA: ela lembra do que vocês fizeram ontem e não começa do zero."
+    desc: "Dá memória à sua IA: ela lembra do que vocês fizeram ontem e nêo começa do zero."
     destaque: "memória"
     numero: "1.172"
-    fala: "Em sexto, o Claude Mem, que simplesmente não sai do Top dez. Sua IA para de esquecer tudo a cada conversa e lembra do que vocês fizeram ontem. Mil cento e setenta e duas estrelas."
+    fala: "Em sexto, o Claude Mem, que simplesmente nêo sai do Top dez. Sua IA para de esquecer tudo a cada conversa e lembra do que vocês fizeram ontem. Mil cento e setenta e duas estrelas."
   - etapa: repo
     repo: "mattpocock/skills"
-    desc: "As receitas de um programador veterano para a IA trabalhar com capricho, não no chute."
-    destaque: "não no chute"
+    desc: "As receitas de um programador veterano para a IA trabalhar com capricho, nêo no chute."
+    destaque: "nêo no chute"
     numero: "1.379"
-    fala: "Quinto, outro fixo do Top dez: o Skills. São as receitas de um programador veterano pra IA trabalhar com capricho, e não no chute. Mil trezentas e setenta e nove estrelas."
+    fala: "Quinto, outro fixo do Top dez: o Skills. Sêo as receitas de um programador veterano pra IA trabalhar com capricho, e nêo no chute. Mil trezentas e setenta e nove estrelas."
   - etapa: repo
     repo: "JiaFeiMiao-K-Cat/DiscImageStudio"
     desc: "Desenha uma imagem visível na face de CDs, DVDs e Blu-ray usando um gravador comum."
@@ -59,16 +59,16 @@ partes:
     fala: "Número quatro, o mais curioso da lista. O Disc Image Studio usa o gravador comum pra desenhar uma foto de verdade na face de um CD ou DVD. Mil setecentas e setenta e oito estrelas."
   - etapa: repo
     repo: "D4Vinci/Scrapling"
-    desc: "Robô que puxa informação de qualquer site, até dos que bloqueiam. Respeite as regras."
+    desc: "Robô que puxa informaçêo de qualquer site, até dos que bloqueiam. Respeite as regras."
     destaque: "qualquer site"
     numero: "2.005"
-    fala: "Agora o pódio. Em terceiro, o Scrapling, um robô que puxa informação de qualquer site, até dos que tentam bloquear. É polêmico, então cuidado. Duas mil e cinco estrelas."
+    fala: "Agora o pódio. Em terceiro, o Scrapling, um robô que puxa informaçêo de qualquer site, até dos que tentam bloquear. É polêmico, entêo cuidado. Duas mil e cinco estrelas."
   - etapa: repo
     repo: "NVIDIA/auto-ontology"
     desc: "Da NVIDIA: um mapa dos dados da empresa para a IA acertar os números de verdade."
     destaque: "acertar os números"
     numero: "2.050"
-    fala: "Em segundo, a NVIDIA. O Auto Ontology ensina a IA onde estão os dados da empresa, pra ela parar de inventar números. Cresceu metade num dia só. Duas mil e cinquenta estrelas."
+    fala: "Em segundo, a NVIDIA. O Auto Ontology ensina a IA onde estêo os dados da empresa, pra ela parar de inventar números. Cresceu metade num dia só. Duas mil e cinquenta estrelas."
   - etapa: repo
     repo: "vercel-labs/agent-desktop"
     desc: "Da Vercel: a IA abre, clica e digita nos programas do seu computador, sozinha."
@@ -76,7 +76,7 @@ partes:
     numero: "2.470"
     fala: "E o número um, de novo, é da Vercel. O Agent Desktop. A IA abre seus programas, clica e digita sozinha. Duas mil quatrocentas e setenta estrelas."
   - etapa: comentario
-    fala: "Você teria coragem de soltar uma IA no seu computador? Responde aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "Você teria coragem de soltar uma IA no seu computador? Responde aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "treze mil e novecentas": "13.900"
   "Quinhentas e trinta e uma": "531"
@@ -96,4 +96,4 @@ club: "aprenda a usar essas IAs de verdade"
 publicar:
   titulo: "IA que usa seu PC sozinha ganha +2.470 estrelas e é #1 no GitHub de novo"
   contexto: "Top 10 do GitHub de 05/11/2026, do décimo ao primeiro, com os projetos que mais ganharam estrelas no dia. Pelo segundo dia seguido o Agent Desktop, da Vercel, lidera com 2.470 estrelas, seguido do Auto Ontology, da NVIDIA."
-  telegram: "Pelo segundo dia seguido, o Agent Desktop da Vercel lidera o GitHub: uma IA que abre programas, clica e digita no seu computador sozinha (+2.470 estrelas). A NVIDIA vem em segundo com o Auto Ontology, que ajuda a IA a acertar os números da empresa. E o Claude Mem e o Skills não saem do Top 10."
+  telegram: "Pelo segundo dia seguido, o Agent Desktop da Vercel lidera o GitHub: uma IA que abre programas, clica e digita no seu computador sozinha (+2.470 estrelas). A NVIDIA vem em segundo com o Auto Ontology, que ajuda a IA a acertar os números da empresa. E o Claude Mem e o Skills nêo saem do Top 10."

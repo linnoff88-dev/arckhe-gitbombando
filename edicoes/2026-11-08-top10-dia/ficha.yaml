@@ -8,7 +8,7 @@ gancho:
     - {nome: "github.com/sherlock-project/sherlock", trecho: "Hunt down social media accounts by username across 400+ social networks"}
     - {nome: "github.com/trending", trecho: "sherlock-project/sherlock · 1,766 stars today"}
 abertura:
-  cena: "sala de investigação escura à noite, parede cheia de fotos ligadas por fios, só a luz amarela vindo do centro"
+  cena: "sala de investigaçêo escura à noite, parede cheia de fotos ligadas por fios, só a luz amarela vindo do centro"
 partes:
   - etapa: gancho
     fala: "Só com o seu nome de usuário, um programa encontra as suas contas em mais de quatrocentas redes sociais. E hoje ele disparou no GitHub."
@@ -38,7 +38,7 @@ partes:
     desc: "Da Anthropic, criadora do Claude: as receitas oficiais que ensinam tarefas novas à IA."
     destaque: "receitas oficiais"
     numero: "390"
-    fala: "Sétimo, a Anthropic, a empresa do Claude. O Skills dela traz as receitas oficiais que ensinam a IA a fazer tarefas novas, como montar planilha e apresentação. Trezentas e noventa estrelas."
+    fala: "Sétimo, a Anthropic, a empresa do Claude. O Skills dela traz as receitas oficiais que ensinam a IA a fazer tarefas novas, como montar planilha e apresentaçêo. Trezentas e noventa estrelas."
   - etapa: repo
     repo: "google/skills"
     desc: "Do Google: ensina a sua IA a usar os produtos e a nuvem do Google sem você explicar."
@@ -47,16 +47,16 @@ partes:
     fala: "E logo acima vem o Google com a resposta. O Google Skills ensina a sua IA a usar os produtos e a nuvem do Google sem você explicar nada. Quatrocentas e quarenta e três estrelas."
   - etapa: repo
     repo: "mattpocock/skills"
-    desc: "As receitas de um programador veterano para a IA trabalhar com capricho, não no chute."
-    destaque: "não no chute"
+    desc: "As receitas de um programador veterano para a IA trabalhar com capricho, nêo no chute."
+    destaque: "nêo no chute"
     numero: "1.100"
-    fala: "Número cinco, e esse não sai do Top dez. O Skills de um programador sozinho bate o Google e a Anthropic: receitas pra IA trabalhar com capricho, não no chute. Mil e cem estrelas."
+    fala: "Número cinco, e esse nêo sai do Top dez. O Skills de um programador sozinho bate o Google e a Anthropic: receitas pra IA trabalhar com capricho, nêo no chute. Mil e cem estrelas."
   - etapa: repo
     repo: "zed-industries/zed"
-    desc: "Editor de programação super rápido, feito pra várias pessoas e a IA trabalharem juntas."
+    desc: "Editor de programaçêo super rápido, feito pra várias pessoas e a IA trabalharem juntas."
     destaque: "super rápido"
     numero: "1.114"
-    fala: "Em quarto, o Zed, dos criadores do Atom. É um editor de programação super rápido, onde você, seus colegas e a IA mexem no mesmo código ao mesmo tempo. Mil cento e catorze estrelas."
+    fala: "Em quarto, o Zed, dos criadores do Atom. É um editor de programaçêo super rápido, onde você, seus colegas e a IA mexem no mesmo código ao mesmo tempo. Mil cento e catorze estrelas."
   - etapa: repo
     repo: "sherlock-project/sherlock"
     desc: "Procura um nome de usuário em mais de quatrocentas redes sociais e lista onde ele existe."
@@ -68,7 +68,7 @@ partes:
     desc: "Um time de robôs de IA num app de conversa, com um computador próprio pra trabalhar."
     destaque: "computador próprio"
     numero: "1.955"
-    fala: "Em segundo, o OpenMausBot, que não sai do Top dez. É um time de robôs de IA dentro de um app de conversa, cada um com um computador só dele. E é de graça. Mil novecentas e cinquenta e cinco estrelas."
+    fala: "Em segundo, o OpenMausBot, que nêo sai do Top dez. É um time de robôs de IA dentro de um app de conversa, cada um com um computador só dele. E é de graça. Mil novecentas e cinquenta e cinco estrelas."
   - etapa: repo
     repo: "cloudflare/security-audit-skill"
     desc: "Da Cloudflare: a sua IA vira um auditor que caça falhas de segurança antes dos hackers."
@@ -76,7 +76,7 @@ partes:
     numero: "2.085"
     fala: "E o número um, pelo segundo dia seguido, é da Cloudflare. O Security Audit faz a sua IA caçar falhas antes dos hackers. Duas mil e oitenta e cinco estrelas."
   - etapa: comentario
-    fala: "Você já procurou o seu próprio apelido na internet? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "Você já procurou o seu próprio apelido na internet? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "nove mil setecentas e dezesseis": "9.716"
   "Cento e noventa e uma": "191"

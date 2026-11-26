@@ -1,6 +1,6 @@
 🔥 **Top 10 do dia · 06/11/2026**
 
-A NVIDIA tomou o topo do GitHub: o Auto Ontology, que ajuda a IA a parar de inventar números da empresa, ganhou +2.679 estrelas e cresceu quase 50% num dia. O Agent Desktop, da Vercel, caiu para segundo depois de dois dias liderando. E o Skills, o Scrapling e o Floci não saem do Top 10.
+A NVIDIA tomou o topo do GitHub: o Auto Ontology, que ajuda a IA a parar de inventar números da empresa, ganhou +2.679 estrelas e cresceu quase 50% num dia. O Agent Desktop, da Vercel, caiu para segundo depois de dois dias liderando. E o Skills, o Scrapling e o Floci nêo saem do Top 10.
 
 [[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-top10-dia/video.mp4]]
 ---
@@ -9,9 +9,9 @@ A NVIDIA tomou o topo do GitHub: o Auto Ontology, que ajuda a IA a parar de inve
    https://github.com/NVIDIA/auto-ontology
 2. **vercel-labs/agent-desktop** · +2.173 ⭐ — Da Vercel: a IA abre, clica e digita nos programas do seu computador, sozinha.
    https://github.com/vercel-labs/agent-desktop
-3. **mattpocock/skills** · +2.071 ⭐ — As receitas de um programador veterano para a IA trabalhar com capricho, não no chute.
+3. **mattpocock/skills** · +2.071 ⭐ — As receitas de um programador veterano para a IA trabalhar com capricho, nêo no chute.
    https://github.com/mattpocock/skills
-4. **D4Vinci/Scrapling** · +1.655 ⭐ — Robô que puxa informação de qualquer site, até dos que bloqueiam. Respeite as regras.
+4. **D4Vinci/Scrapling** · +1.655 ⭐ — Robô que puxa informaçêo de qualquer site, até dos que bloqueiam. Respeite as regras.
    https://github.com/D4Vinci/Scrapling
 5. **JiaFeiMiao-K-Cat/DiscImageStudio** · +984 ⭐ — Desenha uma imagem visível na face de CDs, DVDs e Blu-ray usando um gravador comum.
    https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio

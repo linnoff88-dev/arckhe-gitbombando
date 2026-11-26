@@ -1,6 +1,6 @@
 Top 10 do GitHub · 06/11/2026
 
-Hoje o GitHub encheu de ferramentas que dão mais mãos para a IA: ela usa os programas do seu computador, vira uma equipe de programação e puxa dados de qualquer site. Passa o carrossel e veja o Top 10 do dia. Cursos grátis de IA no ARCKHÉ AI.
+Hoje o GitHub encheu de ferramentas que dêo mais mêos para a IA: ela usa os programas do seu computador, vira uma equipe de programaçêo e puxa dados de qualquer site. Passa o carrossel e veja o Top 10 do dia. Cursos grátis de IA no ARCKHÉ AI.
 
 1. NVIDIA/auto-ontology — https://github.com/NVIDIA/auto-ontology
 2. vercel-labs/agent-desktop — https://github.com/vercel-labs/agent-desktop

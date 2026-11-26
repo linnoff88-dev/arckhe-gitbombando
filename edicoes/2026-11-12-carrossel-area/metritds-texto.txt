@@ -1,6 +1,6 @@
 Top 8 do GitHub · segurança digital · 12/11/2026
 
-O som de um avião passando pode revelar onde você gravou um vídeo, e dois dos projetos que mais crescem em segurança digital no GitHub mostram isso: um ataca, o outro protege. Arraste o carrossel e veja os 8. Aprenda IA de graça no ARCKHÉ AI, direto na internet.
+O som de um aviêo passando pode revelar onde você gravou um vídeo, e dois dos projetos que mais crescem em segurança digital no GitHub mostram isso: um ataca, o outro protege. Arraste o carrossel e veja os 8. Aprenda IA de graça no ARCKHÉ AI, direto na internet.
 
 1. N1nEmAn/sapper-v2
 2. Oldcircle/geo-sleuth

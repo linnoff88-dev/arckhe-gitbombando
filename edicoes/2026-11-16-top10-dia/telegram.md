@@ -1,6 +1,6 @@
 🔥 **Top 10 do dia · 16/11/2026**
 
-Virada no GitHub: o Univer, kit aberto pra montar seu próprio escritório com IA, ganhou 1.878 estrelas e tirou o Google do primeiro lugar. No pódio ainda estão o Modern Web Guidance, do Google, e o LoopForge, da Tencent, que cresceu 90% num dia.
+Virada no GitHub: o Univer, kit aberto pra montar seu próprio escritório com IA, ganhou 1.878 estrelas e tirou o Google do primeiro lugar. No pódio ainda estêo o Modern Web Guidance, do Google, e o LoopForge, da Tencent, que cresceu 90% num dia.
 
 [[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-16-top10-dia/video.mp4]]
 ---
@@ -9,7 +9,7 @@ Virada no GitHub: o Univer, kit aberto pra montar seu próprio escritório com I
    https://github.com/dream-num/univer
 2. **GoogleChrome/modern-web-guidance-src** · +1.200 ⭐ — Do Google Chrome: ensina a sua IA a montar sites do jeito moderno, sem truques velhos.
    https://github.com/GoogleChrome/modern-web-guidance-src
-3. **Tencent/LoopForge** · +1.016 ⭐ — Da Tencent: um chefe de equipe que coloca várias IAs pra programar com a sua aprovação.
+3. **Tencent/LoopForge** · +1.016 ⭐ — Da Tencent: um chefe de equipe que coloca várias IAs pra programar com a sua aprovaçêo.
    https://github.com/Tencent/LoopForge
 4. **alibaba/open-code-review** · +946 ⭐ — Da Alibaba: o revisor de código com IA que já achou milhões de erros lá dentro.
    https://github.com/alibaba/open-code-review

@@ -1,11 +1,11 @@
 {
  "tipo": "area",
- "serie": "TOP 6 · AUTOMAÇÃO",
+ "serie": "TOP 6 · AUTOMAÇêO",
  "conta": "@ARCKHÉ.tech",
  "data_br": "13/11/2026",
  "capa": {
   "linha1": "TOP 6",
-  "linha2": "AUTOMAÇÃO",
+  "linha2": "AUTOMAÇêO",
   "numero": "+2.089",
   "numero_rotulo": "estrelas por dia, somando os 6 (criados nos últimos meses)",
   "manchete": "AGENTES QUE TRABALHAM POR VOCÊ",
@@ -63,7 +63,7 @@
     "SEU AGENTE TRABALHA",
     "SEM VOCÊ OLHAR"
    ],
-   "o_que_e": "Uma ferramenta que deixa agentes de terminal, como Claude Code e Codex, trabalhando sozinhos e só chama você quando precisa de uma decisão.",
+   "o_que_e": "Uma ferramenta que deixa agentes de terminal, como Claude Code e Codex, trabalhando sozinhos e só chama você quando precisa de uma decisêo.",
    "beneficios": [
     {
      "icone": "cpu",
@@ -73,7 +73,7 @@
     {
      "icone": "chat",
      "titulo": "Avisa onde você está",
-     "texto": "Manda a pergunta para Slack, Discord ou notificação no computador."
+     "texto": "Manda a pergunta para Slack, Discord ou notificaçêo no computador."
     }
    ],
    "fluxo": [
@@ -101,7 +101,7 @@
    "beneficios": [
     {
      "icone": "shield",
-     "titulo": "Aprovação humana",
+     "titulo": "Aprovaçêo humana",
      "texto": "Ações sensíveis esperam uma pessoa aprovar dentro da própria conversa."
     },
     {
@@ -226,9 +226,9 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 6 nomes estão",
+  "titulo_a": "Os 6 nomes estêo",
   "titulo_b": "na legenda.",
-  "texto": "Busque o nome no GitHub. Salve para testar depois. Amanhã tem outra área, sempre às 18h.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois. Amanhê tem outra área, sempre às 18h.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"
  }
 }

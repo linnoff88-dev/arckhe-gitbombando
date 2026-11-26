@@ -1,4 +1,4 @@
-A Meta não larga o topo do GitHub: +2.842 estrelas em um dia com o Astryx
+A Meta nêo larga o topo do GitHub: +2.842 estrelas em um dia com o Astryx
 
 #1 meta/astryx — https://github.com/meta/astryx
 #2 we-promise/sure — https://github.com/we-promise/sure

@@ -106,12 +106,12 @@
     {
      "icone": "chart",
      "titulo": "Vários mercados",
-     "texto": "Ações da China, Hong Kong, EUA, Japão, Coreia, Taiwan e fundos de índice."
+     "texto": "Ações da China, Hong Kong, EUA, Japêo, Coreia, Taiwan e fundos de índice."
     },
     {
      "icone": "chat",
      "titulo": "Aviso no Telegram",
-     "texto": "Manda o painel de decisão por Telegram, Discord, Slack ou e-mail."
+     "texto": "Manda o painel de decisêo por Telegram, Discord, Slack ou e-mail."
     }
    ],
    "fluxo": [
@@ -213,7 +213,7 @@
     {
      "icone": "download",
      "titulo": "Instala pela loja",
-     "texto": "Entra pelo HACS ou pela loja do Home Assistant, em todo tipo de instalação."
+     "texto": "Entra pelo HACS ou pela loja do Home Assistant, em todo tipo de instalaçêo."
     }
    ],
    "fluxo": [
@@ -305,12 +305,12 @@
     "APRENDA ALGORITMOS",
     "LENDO O CÓDIGO"
    ],
-   "o_que_e": "Uma coleção aberta com os algoritmos clássicos da programação, como busca e ordenação, todos escritos em Java para estudar.",
+   "o_que_e": "Uma coleçêo aberta com os algoritmos clássicos da programaçêo, como busca e ordenaçêo, todos escritos em Java para estudar.",
    "beneficios": [
     {
      "icone": "brain",
      "titulo": "Feito para estudar",
-     "texto": "O próprio projeto avisa: o foco é aprender, não a velocidade máxima."
+     "texto": "O próprio projeto avisa: o foco é aprender, nêo a velocidade máxima."
     },
     {
      "icone": "globe",
@@ -339,12 +339,12 @@
     "FALHAS NO CÓDIGO?",
     "A IA ACHA E CORRIGE"
    ],
-   "o_que_e": "Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confere se são reais e ajuda você a corrigir.",
+   "o_que_e": "Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confere se sêo reais e ajuda você a corrigir.",
    "beneficios": [
     {
      "icone": "shield",
      "titulo": "Confere e corrige",
-     "texto": "Valida cada falha achada, gera a correção e confirma se ficou certa."
+     "texto": "Valida cada falha achada, gera a correçêo e confirma se ficou certa."
     },
     {
      "icone": "link",
@@ -366,7 +366,7 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 10 nomes estão",
+  "titulo_a": "Os 10 nomes estêo",
   "titulo_b": "na legenda.",
   "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"

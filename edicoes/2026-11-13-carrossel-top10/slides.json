@@ -33,7 +33,7 @@
     "SUA IA FAZ SITES",
     "DO JEITO MODERNO?"
    ],
-   "o_que_e": "Um conjunto de habilidades do Google Chrome que ensina a sua IA de programação a montar sites com as práticas atuais, sem truques velhos.",
+   "o_que_e": "Um conjunto de habilidades do Google Chrome que ensina a sua IA de programaçêo a montar sites com as práticas atuais, sem truques velhos.",
    "beneficios": [
     {
      "icone": "globe",
@@ -101,7 +101,7 @@
     "FALHAS NO CÓDIGO?",
     "A IA CAÇA E CONSERTA"
    ],
-   "o_que_e": "Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confirma se são reais e ajuda a gerar a correção.",
+   "o_que_e": "Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confirma se sêo reais e ajuda a gerar a correçêo.",
    "beneficios": [
     {
      "icone": "search",
@@ -117,7 +117,7 @@
    "fluxo": [
     "ESCANEIA",
     "CONFIRMA",
-    "GERA A CORREÇÃO"
+    "GERA A CORREÇêO"
    ],
    "print": "prints/3.png",
    "print_fonte": "opengraph",
@@ -140,12 +140,12 @@
     {
      "icone": "chart",
      "titulo": "Vários mercados",
-     "texto": "Cobre bolsas da China, Hong Kong, EUA, Japão, Coreia e Taiwan, e ETFs."
+     "texto": "Cobre bolsas da China, Hong Kong, EUA, Japêo, Coreia e Taiwan, e ETFs."
     },
     {
      "icone": "chat",
      "titulo": "Aviso no Telegram",
-     "texto": "Envia o painel de decisão no Telegram, Discord, Slack ou e-mail."
+     "texto": "Envia o painel de decisêo no Telegram, Discord, Slack ou e-mail."
     }
    ],
    "fluxo": [
@@ -174,12 +174,12 @@
     {
      "icone": "cpu",
      "titulo": "IA na placa de vídeo",
-     "texto": "Aumenta a resolução, tira ruído e cria quadros extras na hora."
+     "texto": "Aumenta a resoluçêo, tira ruído e cria quadros extras na hora."
     },
     {
      "icone": "video",
      "titulo": "PS5, Xbox e PC",
-     "texto": "Funciona com placa de captura e transmissão de jogos dos consoles."
+     "texto": "Funciona com placa de captura e transmissêo de jogos dos consoles."
     }
    ],
    "fluxo": [
@@ -200,7 +200,7 @@
    "repo": "open-code-review",
    "url": "https://github.com/alibaba/open-code-review",
    "gancho": [
-    "REVISÃO DE CÓDIGO",
+    "REVISêO DE CÓDIGO",
     "IGUAL À DA ALIBABA"
    ],
    "o_que_e": "Um revisor de código com IA criado dentro da Alibaba, usado por dezenas de milhares de programadores e agora aberto para todos.",
@@ -271,7 +271,7 @@
     "REVISE O PLANO",
     "ANTES DA IA AGIR"
    ],
-   "o_que_e": "Um painel no navegador onde você anota e corrige os planos e o código da sua IA de programação e manda o retorno com um clique.",
+   "o_que_e": "Um painel no navegador onde você anota e corrige os planos e o código da sua IA de programaçêo e manda o retorno com um clique.",
    "beneficios": [
     {
      "icone": "bot",
@@ -366,7 +366,7 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 10 nomes estão",
+  "titulo_a": "Os 10 nomes estêo",
   "titulo_b": "na legenda.",
   "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"

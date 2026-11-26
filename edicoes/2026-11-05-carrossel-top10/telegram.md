@@ -13,13 +13,13 @@ Saiu o Top 10 do dia no GitHub: IA que mexe no seu computador, memória para o C
    https://github.com/D4Vinci/Scrapling
 4. **JiaFeiMiao-K-Cat/DiscImageStudio** · +1.778 ⭐ hoje — Um programa que transforma uma foto em dados que, gravados num CD, DVD ou Blu-ray, deixam a imagem visível na face do disco.
    https://github.com/JiaFeiMiao-K-Cat/DiscImageStudio
-5. **mattpocock/skills** · +1.379 ⭐ hoje — Um pacote de habilidades que um programador veterano usa todo dia para a IA programar com método, e não no chute.
+5. **mattpocock/skills** · +1.379 ⭐ hoje — Um pacote de habilidades que um programador veterano usa todo dia para a IA programar com método, e nêo no chute.
    https://github.com/mattpocock/skills
-6. **thedotmack/claude-mem** · +1.172 ⭐ hoje — Um complemento que guarda o que a sua IA fez em cada sessão, resume tudo e devolve esse contexto na próxima conversa.
+6. **thedotmack/claude-mem** · +1.172 ⭐ hoje — Um complemento que guarda o que a sua IA fez em cada sessêo, resume tudo e devolve esse contexto na próxima conversa.
    https://github.com/thedotmack/claude-mem
 7. **floci-io/floci** · +1.090 ⭐ hoje — Uma cópia gratuita dos serviços de nuvem da Amazon que roda no seu computador, para testar sem conta e sem pagar.
    https://github.com/floci-io/floci
-8. **github/spec-kit** · +808 ⭐ hoje — Um kit do GitHub que faz a IA de programação escrever a especificação e o plano antes de mexer no código.
+8. **github/spec-kit** · +808 ⭐ hoje — Um kit do GitHub que faz a IA de programaçêo escrever a especificaçêo e o plano antes de mexer no código.
    https://github.com/github/spec-kit
 9. **harry0703/MoneyPrinterTurbo** · +617 ⭐ hoje — Uma ferramenta que cria um vídeo curto a partir de um tema: escreve o roteiro, escolhe as imagens e põe legenda e música.
    https://github.com/harry0703/MoneyPrinterTurbo

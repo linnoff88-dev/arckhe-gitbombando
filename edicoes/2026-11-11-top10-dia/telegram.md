@@ -21,7 +21,7 @@ O Astryx da Meta segue no topo do GitHub com +2.842 estrelas. Em segundo, o Sure
    https://github.com/shadcn/improve
 8. **GoogleChrome/modern-web-guidance-src** · +133 ⭐ — Do Google Chrome: ensina a IA a montar sites do jeito moderno, sem vícios antigos.
    https://github.com/GoogleChrome/modern-web-guidance-src
-9. **TheAlgorithms/Java** · +39 ⭐ — Uma biblioteca gigante com as receitas clássicas da programação, todas em Java.
+9. **TheAlgorithms/Java** · +39 ⭐ — Uma biblioteca gigante com as receitas clássicas da programaçêo, todas em Java.
    https://github.com/TheAlgorithms/Java
 10. **openai/codex-security** · +20 ⭐ — Da OpenAI: um vigia que caça falhas de segurança no seu código e ajuda a corrigir.
    https://github.com/openai/codex-security

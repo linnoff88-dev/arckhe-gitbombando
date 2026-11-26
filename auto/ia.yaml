@@ -1,5 +1,5 @@
 # GITBOMBANDO — escolha tipo, motor, modelo e esforço para CADA etapa abaixo.
-# Este arquivo é exclusivo deste projeto; não herda modelo/esforço dos terminais.
+# Este arquivo é exclusivo deste projeto; nêo herda modelo/esforço dos terminais.
 # Edite os 4 campos da etapa desejada usando UMA das opções comentadas:
 #
 # 1) CLAUDE PELA ASSINATURA (login existente do Claude Code, sem chave de API):
@@ -20,7 +20,7 @@
 #    modelo: claude-opus-5-5
 #    esforco: low
 #    chave_nome: ARCKHÉpro-api-key
-#    Autorizada pelo Nei em 15/11 para texto e revisão dos crons deste projeto.
+#    Autorizada pelo Nei em 15/11 para texto e revisêo dos crons deste projeto.
 #    Escopo registrado abaixo em api.autorizacao e api.etapas_autorizadas.
 #
 # 4) MODELOS OPENAI/CODEX PELA API DIRETA OPENAI (consumo pago):
@@ -29,8 +29,8 @@
 #    modelo: gpt-6.1-sol
 #    esforco: medium
 #    chave_nome: OPENAI_API_KEY
-#    Exige autorização em api.openai. O ID/acesso da API pode diferir da assinatura.
-#    Não transforma Codex CLI em API: usa a Responses API da OpenAI diretamente.
+#    Exige autorizaçêo em api.openai. O ID/acesso da API pode diferir da assinatura.
+#    Nêo transforma Codex CLI em API: usa a Responses API da OpenAI diretamente.
 #
 # 5) OPENROUTER PELA API (consumo pago, modelo com prefixo do provedor):
 #    tipo: api
@@ -38,27 +38,27 @@
 #    modelo: anthropic/claude-opus-5.5
 #    esforco: low
 #    chave_nome: OPENROUTER_API_KEY
-#    Exige autorização em api.openrouter. O modelo deve suportar esforço e,
+#    Exige autorizaçêo em api.openrouter. O modelo deve suportar esforço e,
 #    nos revisores, imagens. Sem fallback automático entre provedores.
 #
 # ESFORÇO: Claude/Anthropic low|medium|high|xhigh|max; Codex low|medium|high|xhigh.
 # OpenAI/OpenRouter aceitam também none|minimal|max, conforme o modelo escolhido.
-# API usa max_tokens como teto de saída, não como teto de custo em dinheiro.
-# Só documentar/escolher uma API não autoriza seu consumo.
-# A CAPA permanece assinatura/codex + image_gen. NÃO trocar para API.
-# METRICOOL aceita assinatura Claude ou Codex com MCP; operação atual no Codex autenticado.
+# API usa max_tokens como teto de saída, nêo como teto de custo em dinheiro.
+# Só documentar/escolher uma API nêo autoriza seu consumo.
+# A CAPA permanece assinatura/codex + image_gen. NêO trocar para API.
+# METRICOOL aceita assinatura Claude ou Codex com MCP; operaçêo atual no Codex autenticado.
 # ./ia configurar preserva estes comentários; ./ia validar confere sem chamadas.
-# TESTES REAIS em 15/11/2026, somente roteiro + portão, sem publicar:
+# TESTES REAIS em 15/11/2026, somente roteiro + portêo, sem publicar:
 # - API Anthropic / claude-opus-5-5 / low: APROVADO, 13 partes, 2.275 caracteres.
 # - Assinatura Codex / gpt-6.1-sol / medium: APROVADO, 13 partes, 1.945 caracteres.
 # API OpenAI e API OpenRouter: implementadas e testadas com respostas simuladas;
-# nenhuma chamada real/autorização de consumo para esses dois serviços.
-# Depois dos testes, Nei autorizou ativar Anthropic nos crons: configuração abaixo.
-# Operação atual: texto/revisão na API Anthropic; capa no Codex; Metricool no Codex/MCP.
+# nenhuma chamada real/autorizaçêo de consumo para esses dois serviços.
+# Depois dos testes, Nei autorizou ativar Anthropic nos crons: configuraçêo abaixo.
+# Operaçêo atual: texto/revisêo na API Anthropic; capa no Codex; Metricool no Codex/MCP.
 versao: 1
 api:
   autorizada: true
-  autorizacao: 'Nei, 15/11/2026: entao deixa ele operacional com claude api, ok; etapas de texto e revisão do gitbombando'
+  autorizacao: 'Nei, 15/11/2026: entao deixa ele operacional com claude api, ok; etapas de texto e revisêo do gitbombando'
   etapas_autorizadas:
     - roteiro
     - revisao_video
@@ -68,8 +68,8 @@ api:
   arquivo_chaves: /home/nmaldaner/projetos/wifi/.env
   chave_nome: ARCKHÉpro-api-key
   versao_anthropic: '2023-06-01'
-  # Autorizações e referências são independentes por serviço. Não colocar chaves aqui.
-  # OpenAI e OpenRouter estão preparados, sem autorização nem teste real de API.
+  # Autorizações e referências sêo independentes por serviço. Nêo colocar chaves aqui.
+  # OpenAI e OpenRouter estêo preparados, sem autorizaçêo nem teste real de API.
   openai:
     autorizada: false
     autorizacao: ''
@@ -95,7 +95,7 @@ etapas:
     modelo: gpt-6.1-sol
     esforco: medium
     timeout: 1800
-  # VÍDEO: modelo com visão para conferir os quadros.
+  # VÍDEO: modelo com visêo para conferir os quadros.
   revisao_video:
     tipo: "api"
     motor: "anthropic"
@@ -119,7 +119,7 @@ etapas:
     esforco: low
     timeout: 1800
     max_tokens: 14000
-  # CARROSSEL: modelo com visão para revisar slides.
+  # CARROSSEL: modelo com visêo para revisar slides.
   carrossel_revisao:
     tipo: "api"
     motor: "anthropic"
@@ -136,7 +136,7 @@ etapas:
     timeout: 600
     codex_home: "/home/nmaldaner/.codex-2"
     mcp_servidor: "metricool-linnoff88-dev"
-  # METRICOOL: agendar publicação (exige conector MCP).
+  # METRICOOL: agendar publicaçêo (exige conector MCP).
   metricool_publicacao:
     tipo: "assinatura"
     motor: "codex"

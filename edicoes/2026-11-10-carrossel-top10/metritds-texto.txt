@@ -1,6 +1,6 @@
 Top 10 do GitHub · 10/11/2026
 
-Hoje o GitHub foi tomado por receitas prontas para a IA: Anthropic, Meta e Google DeepMind no Top 10 do dia. Passa o carrossel e veja o que cada projeto faz por você. Para aprender a usar tudo isso, os cursos grátis de IA estão no ARCKHÉ AI.
+Hoje o GitHub foi tomado por receitas prontas para a IA: Anthropic, Meta e Google DeepMind no Top 10 do dia. Passa o carrossel e veja o que cada projeto faz por você. Para aprender a usar tudo isso, os cursos grátis de IA estêo no ARCKHÉ AI.
 
 1. meta/astryx
 2. sherlock-project/sherlock

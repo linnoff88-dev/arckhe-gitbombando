@@ -1,7 +1,7 @@
 modo: dia
 gancho:
   tipo: noticia
-  manchete: "META NÃO SAI DO TOPO: +2.842"
+  manchete: "META NêO SAI DO TOPO: +2.842"
   destaque: "+2.842"
   objeto: "um troféu dourado gigante com o pedestal rachando, cercado de peças de telas de aplicativo pegando fogo"
   fontes:
@@ -11,7 +11,7 @@ abertura:
   cena: "pódio escuro numa arena vazia à noite, telões apagados ao fundo, só a luz amarela vindo do centro"
 partes:
   - etapa: gancho
-    fala: "A Meta deu de graça o kit dos aplicativos dela, e o GitHub não larga. Mais um dia no topo, com quase três mil estrelas."
+    fala: "A Meta deu de graça o kit dos aplicativos dela, e o GitHub nêo larga. Mais um dia no topo, com quase três mil estrelas."
   - etapa: panorama
     fala: "Os dez que mais cresceram hoje somaram sete mil quinhentas e quarenta e seis estrelas. Tem Meta, Google e OpenAI no meio. Vou do décimo ao primeiro."
     numero: "7.546"
@@ -23,16 +23,16 @@ partes:
     fala: "Abrindo em décimo, a OpenAI. O Codex Security é um vigia que procura buracos de segurança no seu programa antes do invasor achar. Entrou com vinte estrelas."
   - etapa: repo
     repo: "TheAlgorithms/Java"
-    desc: "Uma biblioteca gigante com as receitas clássicas da programação, todas em Java."
+    desc: "Uma biblioteca gigante com as receitas clássicas da programaçêo, todas em Java."
     destaque: "receitas clássicas"
     numero: "39"
-    fala: "Nono lugar, um veterano de dez anos. O The Algorithms junta as receitas clássicas da programação num lugar só, ótimo pra quem está aprendendo. Trinta e nove estrelas."
+    fala: "Nono lugar, um veterano de dez anos. O The Algorithms junta as receitas clássicas da programaçêo num lugar só, ótimo pra quem está aprendendo. Trinta e nove estrelas."
   - etapa: repo
     repo: "GoogleChrome/modern-web-guidance-src"
     desc: "Do Google Chrome: ensina a IA a montar sites do jeito moderno, sem vícios antigos."
     destaque: "jeito moderno"
     numero: "133"
-    fala: "Em oitavo, o time do Google Chrome. O Modern Web Guidance ensina a IA a criar sites do jeito certo de hoje, e não com truques velhos. Cento e trinta e três estrelas."
+    fala: "Em oitavo, o time do Google Chrome. O Modern Web Guidance ensina a IA a criar sites do jeito certo de hoje, e nêo com truques velhos. Cento e trinta e três estrelas."
   - etapa: repo
     repo: "shadcn/improve"
     desc: "A IA cara pensa e faz o plano; a IA barata executa. Você paga menos pelo mesmo trabalho."
@@ -50,7 +50,7 @@ partes:
     desc: "Dá um navegador pra IA abrir sites, ler a página e clicar sozinha por você."
     destaque: "clicar sozinha"
     numero: "712"
-    fala: "Quinto, o Agent Browser, da Vercel, que não sai do Top dez. Ele dá um navegador pra IA abrir sites, ler e clicar sozinha no seu lugar. Setecentas e doze estrelas."
+    fala: "Quinto, o Agent Browser, da Vercel, que nêo sai do Top dez. Ele dá um navegador pra IA abrir sites, ler e clicar sozinha no seu lugar. Setecentas e doze estrelas."
   - etapa: repo
     repo: "addyosmani/agent-skills"
     desc: "Os hábitos de um programador sênior empacotados pra IA seguir sempre, passo a passo."
@@ -62,7 +62,7 @@ partes:
     desc: "Um analista de ações com IA que lê notícias e cotações e te avisa todo dia, de graça."
     destaque: "todo dia, de graça"
     numero: "960"
-    fala: "E agora o pódio. Terceiro, um projeto chinês: uma IA que lê notícias e cotações da bolsa e te manda a análise todo dia, de graça. Mas cuidado, não é conselho de investimento. Novecentas e sessenta estrelas."
+    fala: "E agora o pódio. Terceiro, um projeto chinês: uma IA que lê notícias e cotações da bolsa e te manda a análise todo dia, de graça. Mas cuidado, nêo é conselho de investimento. Novecentas e sessenta estrelas."
   - etapa: repo
     repo: "we-promise/sure"
     desc: "Um aplicativo de finanças pessoais aberto e grátis pra organizar todo o seu dinheiro."
@@ -76,7 +76,7 @@ partes:
     numero: "2.842"
     fala: "E o número um, de novo, é da Meta. O Astryx monta as telas de mais de treze mil aplicativos dela, e agora é seu. Ninguém tira ele do trono. Duas mil oitocentas e quarenta e duas estrelas."
   - etapa: comentario
-    fala: "E você, organizaria o seu dinheiro com o Sure ou deixaria a IA analisar a bolsa? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "E você, organizaria o seu dinheiro com o Sure ou deixaria a IA analisar a bolsa? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "sete mil quinhentas e quarenta e seis": "7.546"
   "vinte": "20"
@@ -94,6 +94,6 @@ cores: {bombando: "#FACC15", Meta: "#FACC15", Google: "#FACC15", OpenAI: "#FACC1
 cta: {a: "QUAL VOCÊ VAI TESTAR? 👇", b: "comenta o número aqui embaixo", comentario: "vou testar o #1 🚀"}
 club: "aprenda a usar essas IAs de verdade"
 publicar:
-  titulo: "A Meta não larga o topo do GitHub: +2.842 estrelas em um dia com o Astryx"
+  titulo: "A Meta nêo larga o topo do GitHub: +2.842 estrelas em um dia com o Astryx"
   contexto: "Top 10 do GitHub de 11/11/2026, do décimo ao primeiro, com os projetos que mais ganharam estrelas no dia. O Astryx da Meta, kit de telas de mais de 13 mil apps internos, segue em primeiro com 2.842 estrelas."
   telegram: "O Astryx da Meta segue no topo do GitHub com +2.842 estrelas. Em segundo, o Sure, app de finanças pessoais aberto e gratuito, e no pódio ainda uma IA que analisa a bolsa todo dia. Google, OpenAI e Vercel também aparecem."

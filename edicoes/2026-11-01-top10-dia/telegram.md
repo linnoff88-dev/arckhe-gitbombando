@@ -19,7 +19,7 @@ O T3 Code, que deixa você comandar as IAs do seu computador pelo celular, lider
    https://github.com/milind-soni/OpenMausBot
 7. **lightpanda-io/browser** · +827 ⭐ — Navegador feito do zero para robôs de IA navegarem na internet, bem mais leve e rápido.
    https://github.com/lightpanda-io/browser
-8. **togg53192-cmd/jailbreaks** · +730 ⭐ — Coleção de comandos para tirar as travas de segurança das IAs. Polêmico: cuidado.
+8. **togg53192-cmd/jailbreaks** · +730 ⭐ — Coleçêo de comandos para tirar as travas de segurança das IAs. Polêmico: cuidado.
    https://github.com/togg53192-cmd/jailbreaks
 9. **shiyu-coder/Kronos** · +611 ⭐ — IA aberta treinada com dados de dezenas de bolsas para ler os gráficos do mercado financeiro.
    https://github.com/shiyu-coder/Kronos

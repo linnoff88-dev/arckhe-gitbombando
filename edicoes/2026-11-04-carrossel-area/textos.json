@@ -14,12 +14,12 @@
     {
      "icone": "video",
      "titulo": "Cor, som e títulos",
-     "texto": "Edição, correção de cor, efeitos, áudio e títulos num programa só."
+     "texto": "Ediçêo, correçêo de cor, efeitos, áudio e títulos num programa só."
     },
     {
      "icone": "bot",
      "titulo": "IA no comando",
-     "texto": "Cada ação do editor pode ser feita por um assistente de IA, com precisão."
+     "texto": "Cada açêo do editor pode ser feita por um assistente de IA, com precisêo."
     }
    ],
    "fluxo": [
@@ -86,12 +86,12 @@
     {
      "icone": "wand",
      "titulo": "Legenda e voz sozinhas",
-     "texto": "Legendas automáticas, voz gerada a partir de texto, remoção de fundo e efeitos."
+     "texto": "Legendas automáticas, voz gerada a partir de texto, remoçêo de fundo e efeitos."
     },
     {
      "icone": "globe",
      "titulo": "Mac, Windows, Linux",
-     "texto": "Roda em macOS, Windows, Linux e Android, com exportação em 4K."
+     "texto": "Roda em macOS, Windows, Linux e Android, com exportaçêo em 4K."
     }
    ],
    "fluxo": [
@@ -129,7 +129,7 @@
     "VÍDEO PROMO",
     "DO SEU PRODUTO"
    ],
-   "o_que_e": "Uma habilidade para Claude Code e Codex que cria vídeos de divulgação do seu produto, desenhados em código a partir das suas telas.",
+   "o_que_e": "Uma habilidade para Claude Code e Codex que cria vídeos de divulgaçêo do seu produto, desenhados em código a partir das suas telas.",
    "beneficios": [
     {
      "icone": "layers",
@@ -177,12 +177,12 @@
     "IMAGEM COM TEXTO",
     "ESCRITO CERTO"
    ],
-   "o_que_e": "Um modelo de IA aberto que cria imagens a partir de texto, com letras bem escritas na imagem e controle da organização da peça.",
+   "o_que_e": "Um modelo de IA aberto que cria imagens a partir de texto, com letras bem escritas na imagem e controle da organizaçêo da peça.",
    "beneficios": [
     {
      "icone": "image",
      "titulo": "Texto legível na arte",
-     "texto": "Gera imagens com textos bem desenhados e organiza a posição de cada elemento."
+     "texto": "Gera imagens com textos bem desenhados e organiza a posiçêo de cada elemento."
     },
     {
      "icone": "cpu",
@@ -197,6 +197,6 @@
    ]
   }
  },
- "legenda_abertura": "Os 8 projetos de vídeo, imagem e áudio com IA que mais crescem no GitHub estão no carrossel. Tem editor grátis no lugar do CapCut, troca de pessoa no vídeo e IA que desmonta vídeo viral cena a cena. Passa para o lado e aprenda a usar ferramentas assim nos cursos grátis do ARCKHÉ AI.",
+ "legenda_abertura": "Os 8 projetos de vídeo, imagem e áudio com IA que mais crescem no GitHub estêo no carrossel. Tem editor grátis no lugar do CapCut, troca de pessoa no vídeo e IA que desmonta vídeo viral cena a cena. Passa para o lado e aprenda a usar ferramentas assim nos cursos grátis do ARCKHÉ AI.",
  "telegram": "Saiu o carrossel com os 8 repositórios de vídeo, imagem e áudio com IA que mais crescem no GitHub. Tem editor de vídeo aberto, clonagem de vídeo viral e modelo de imagem que escreve texto certo. Veja o carrossel e os cursos grátis no ARCKHÉ AI."
 }

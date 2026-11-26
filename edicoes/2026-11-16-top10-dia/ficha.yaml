@@ -11,7 +11,7 @@ gancho:
   - nome: github.com/trending
     trecho: GoogleChrome/modern-web-guidance-src · 1,200 stars today
 abertura:
-  cena: sala de servidores escura à noite, fumaça baixa no chão, só a luz amarela
+  cena: sala de servidores escura à noite, fumaça baixa no chêo, só a luz amarela
     explodindo do centro
 partes:
 - etapa: gancho
@@ -43,7 +43,7 @@ partes:
     agir.
   destaque: antes dela agir
   numero: '689'
-  fala: Em oitavo, o Plannotator, que não sai do Top dez. A IA mostra o plano, você
+  fala: Em oitavo, o Plannotator, que nêo sai do Top dez. A IA mostra o plano, você
     anota, corrige e devolve com um clique. Quem manda é você. Seiscentas e oitenta
     e nove estrelas.
 - etapa: repo
@@ -60,7 +60,7 @@ partes:
     verdade.'
   destaque: navegador de verdade
   numero: '837'
-  fala: Em sexto, o Google de novo, que não sai do Top dez. O Chrome DevTools para
+  fala: Em sexto, o Google de novo, que nêo sai do Top dez. O Chrome DevTools para
     agentes deixa a sua IA abrir o navegador e achar o erro do site sozinha. Oitocentas
     e trinta e sete estrelas.
 - etapa: repo
@@ -69,8 +69,8 @@ partes:
     risco.
   destaque: analisar a bolsa
   numero: '841'
-  fala: Quinto, a IA analista de bolsa, que também não sai do Top dez. Ela organiza
-    sua análise e seu risco. Mas não é conselho de investimento, cuidado. Oitocentas
+  fala: Quinto, a IA analista de bolsa, que também nêo sai do Top dez. Ela organiza
+    sua análise e seu risco. Mas nêo é conselho de investimento, cuidado. Oitocentas
     e quarenta e uma estrelas.
 - etapa: repo
   repo: alibaba/open-code-review
@@ -83,11 +83,11 @@ partes:
 - etapa: repo
   repo: Tencent/LoopForge
   desc: 'Da Tencent: um chefe de equipe que coloca várias IAs pra programar com a
-    sua aprovação.'
-  destaque: com a sua aprovação
+    sua aprovaçêo.'
+  destaque: com a sua aprovaçêo
   numero: '1.016'
   fala: E agora o pódio. Terceiro, a gigante chinesa Tencent. O LoopForge põe várias
-    inteligências artificiais pra programar em equipe, mas só entrega com a sua aprovação.
+    inteligências artificiais pra programar em equipe, mas só entrega com a sua aprovaçêo.
     Cresceu noventa por cento num dia. Mil e dezesseis estrelas.
 - etapa: repo
   repo: GoogleChrome/modern-web-guidance-src
@@ -95,7 +95,7 @@ partes:
     velhos.'
   destaque: jeito moderno
   numero: '1.200'
-  fala: Em segundo, o ex-campeão. O Modern Web Guidance, do Google, ensina a sua IA
+  fala: Em segundo, o ex-campeêo. O Modern Web Guidance, do Google, ensina a sua IA
     a fazer sites do jeito certo de hoje. Foram três dias no topo. Hoje caiu. Mil
     e duzentas estrelas.
 - etapa: repo
@@ -104,7 +104,7 @@ partes:
   destaque: escritório com IA
   numero: '1.878'
   fala: E o número um derrubou o Google. Ontem era oitavo. O Univer é um kit aberto
-    pra montar o seu próprio escritório, com planilha, texto e apresentação, e a IA
+    pra montar o seu próprio escritório, com planilha, texto e apresentaçêo, e a IA
     trabalhando junto. Mil oitocentas e setenta e oito estrelas.
 - etapa: comentario
   fala: Qual desses você vai testar primeiro? Conta aqui nos comentários. Tá tudo
@@ -146,5 +146,5 @@ publicar:
     de três dias.
   telegram: 'Virada no GitHub: o Univer, kit aberto pra montar seu próprio escritório
     com IA, ganhou 1.878 estrelas e tirou o Google do primeiro lugar. No pódio ainda
-    estão o Modern Web Guidance, do Google, e o LoopForge, da Tencent, que cresceu
+    estêo o Modern Web Guidance, do Google, e o LoopForge, da Tencent, que cresceu
     90% num dia.'

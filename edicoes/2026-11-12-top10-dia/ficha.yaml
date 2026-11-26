@@ -11,7 +11,7 @@ abertura:
   cena: "vitrine de joalheria escura à noite, vidro trincado, só a luz amarela vindo do centro"
 partes:
   - etapa: gancho
-    fala: "Tem gente destravando os mostradores de luxo da Hermès em qualquer Apple Watch. O projeto cresceu quarenta e um por cento num dia. E nem foi o campeão."
+    fala: "Tem gente destravando os mostradores de luxo da Hermès em qualquer Apple Watch. O projeto cresceu quarenta e um por cento num dia. E nem foi o campeêo."
   - etapa: panorama
     fala: "Os dez que mais cresceram hoje somaram seis mil quinhentas e sessenta e três estrelas. Tem Meta, Google e o time do Chrome no meio. Vou do décimo ao primeiro."
     numero: "6.563"
@@ -44,7 +44,7 @@ partes:
     desc: "Colegas de trabalho de IA, cada um com o próprio computador, e tudo que fazem fica anotado."
     destaque: "próprio computador"
     numero: "291"
-    fala: "Em sexto, o OpenBot. São colegas de trabalho de IA: cada um ganha um computador, navega, mexe em arquivos, e cada passo fica registrado. Duzentas e noventa e uma estrelas."
+    fala: "Em sexto, o OpenBot. Sêo colegas de trabalho de IA: cada um ganha um computador, navega, mexe em arquivos, e cada passo fica registrado. Duzentas e noventa e uma estrelas."
   - etapa: repo
     repo: "pookjw/HermesEnabler"
     desc: "Libera os mostradores exclusivos da Hermès em qualquer Apple Watch, sem pagar o modelo de luxo."
@@ -53,16 +53,16 @@ partes:
     fala: "Quinto, o tal do relógio. O Hermes Enabler libera os mostradores exclusivos da Hermès em qualquer Apple Watch. Isso é polêmico, cuidado com a garantia. Trezentas e noventa estrelas."
   - etapa: repo
     repo: "Alishahryar1/free-claude-code"
-    desc: "Promete usar o Claude Code e outros assistentes de programação de graça, pelo terminal."
+    desc: "Promete usar o Claude Code e outros assistentes de programaçêo de graça, pelo terminal."
     destaque: "de graça"
     numero: "636"
-    fala: "Em quarto, uma promessa ousada. O Free Claude Code diz que você usa o Claude Code e outros assistentes de programação de graça. Mas cuidado, confira as regras de cada serviço. Seiscentas e trinta e seis estrelas."
+    fala: "Em quarto, uma promessa ousada. O Free Claude Code diz que você usa o Claude Code e outros assistentes de programaçêo de graça. Mas cuidado, confira as regras de cada serviço. Seiscentas e trinta e seis estrelas."
   - etapa: repo
     repo: "addyosmani/agent-skills"
     desc: "Os hábitos de um programador sênior empacotados pra IA seguir sempre, passo a passo."
     destaque: "programador sênior"
     numero: "787"
-    fala: "E agora o pódio. Terceiro, o Agent Skills, de um engenheiro do Google, que não sai do Top dez. Ele faz a IA trabalhar como um programador experiente. Setecentas e oitenta e sete estrelas."
+    fala: "E agora o pódio. Terceiro, o Agent Skills, de um engenheiro do Google, que nêo sai do Top dez. Ele faz a IA trabalhar como um programador experiente. Setecentas e oitenta e sete estrelas."
   - etapa: repo
     repo: "we-promise/sure"
     desc: "Um aplicativo de finanças pessoais aberto e grátis pra organizar todo o seu dinheiro."
@@ -74,9 +74,9 @@ partes:
     desc: "Da Meta: o kit de telas usado em treze mil apps internos, agora aberto e pronto pra IA."
     destaque: "treze mil apps"
     numero: "2.776"
-    fala: "E o número um não muda. É da Meta. O Astryx monta as telas de mais de treze mil aplicativos dela, e não sai do Top dez. Ninguém derruba. Duas mil setecentas e setenta e seis estrelas."
+    fala: "E o número um nêo muda. É da Meta. O Astryx monta as telas de mais de treze mil aplicativos dela, e nêo sai do Top dez. Ninguém derruba. Duas mil setecentas e setenta e seis estrelas."
   - etapa: comentario
-    fala: "E você, rodaria uma IA no seu computador ou destravaria o relógio de luxo? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "E você, rodaria uma IA no seu computador ou destravaria o relógio de luxo? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "quarenta e um por cento": "41%"
   "seis mil quinhentas e sessenta e três": "6.563"

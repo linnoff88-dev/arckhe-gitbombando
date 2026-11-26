@@ -31,7 +31,7 @@
     "GRAVA LENDO,",
     "A IA PROPÕE O CORTE"
    ],
-   "o_que_e": "Um sistema de edição para YouTube: um teleprompter acompanha sua voz na gravação e agentes de IA sugerem os cortes num texto que você revisa.",
+   "o_que_e": "Um sistema de ediçêo para YouTube: um teleprompter acompanha sua voz na gravaçêo e agentes de IA sugerem os cortes num texto que você revisa.",
    "beneficios": [
     {
      "icone": "mic",
@@ -41,7 +41,7 @@
     {
      "icone": "video",
      "titulo": "Cortes que você lê",
-     "texto": "Os agentes propõem os cortes em arquivos de texto que você ajusta à mão."
+     "texto": "Os agentes propõem os cortes em arquivos de texto que você ajusta à mêo."
     }
    ],
    "fluxo": [
@@ -65,7 +65,7 @@
     "PEDE À IA,",
     "SAI O VÍDEO"
    ],
-   "o_que_e": "Um motor que transforma o pedido feito à sua IA em vídeo, animação, 3D ou jogo, renderizado na placa de vídeo do seu computador.",
+   "o_que_e": "Um motor que transforma o pedido feito à sua IA em vídeo, animaçêo, 3D ou jogo, renderizado na placa de vídeo do seu computador.",
    "beneficios": [
     {
      "icone": "cpu",
@@ -75,7 +75,7 @@
     {
      "icone": "bot",
      "titulo": "Já fala com Claude Code",
-     "texto": "A instalação ensina o Claude Code a escrever, renderizar e conferir."
+     "texto": "A instalaçêo ensina o Claude Code a escrever, renderizar e conferir."
     }
    ],
    "fluxo": [
@@ -133,7 +133,7 @@
     "ESCOLHE O ESTILO,",
     "A IA ANIMA"
    ],
-   "o_que_e": "Uma coleção de 341 estilos de animação, com imagens de referência, que ensina o Claude Code e o Codex a animar vídeos com código.",
+   "o_que_e": "Uma coleçêo de 341 estilos de animaçêo, com imagens de referência, que ensina o Claude Code e o Codex a animar vídeos com código.",
    "beneficios": [
     {
      "icone": "search",
@@ -143,7 +143,7 @@
     {
      "icone": "video",
      "titulo": "Sai em MP4",
-     "texto": "Uma ferramenta grava a animação quadro a quadro e salva em MP4."
+     "texto": "Uma ferramenta grava a animaçêo quadro a quadro e salva em MP4."
     }
    ],
    "fluxo": [
@@ -167,7 +167,7 @@
     "SEU AGENTE",
     "EDITA O VÍDEO"
    ],
-   "o_que_e": "Um editor de vídeo para agentes de programação: o Claude Code, o Cursor ou o Codex corta, legenda e ajusta seu vídeo no seu computador.",
+   "o_que_e": "Um editor de vídeo para agentes de programaçêo: o Claude Code, o Cursor ou o Codex corta, legenda e ajusta seu vídeo no seu computador.",
    "beneficios": [
     {
      "icone": "lock",
@@ -201,7 +201,7 @@
     "UM ROTEIRO",
     "VIRA DESENHO"
    ],
-   "o_que_e": "Uma ferramenta que transforma um roteiro em vídeo animado de bonecos de palito, com narração, legendas e efeitos sonoros.",
+   "o_que_e": "Uma ferramenta que transforma um roteiro em vídeo animado de bonecos de palito, com narraçêo, legendas e efeitos sonoros.",
    "beneficios": [
     {
      "icone": "layers",
@@ -239,13 +239,13 @@
    "beneficios": [
     {
      "icone": "layers",
-     "titulo": "Edição em várias faixas",
+     "titulo": "Ediçêo em várias faixas",
      "texto": "Junta modelos, materiais, legenda e trilha numa linha do tempo."
     },
     {
      "icone": "mic",
      "titulo": "Narra e grava a tela",
-     "texto": "Faz narração com a voz do sistema e grava a tela no Windows e no Mac."
+     "texto": "Faz narraçêo com a voz do sistema e grava a tela no Windows e no Mac."
     }
    ],
    "fluxo": [
@@ -269,11 +269,11 @@
     "DÁ UM TEMA,",
     "GANHA UM VÍDEO"
    ],
-   "o_que_e": "Uma habilidade para Claude Code e Codex que transforma qualquer tema num vídeo explicativo narrado, com legendas e animação feita em código.",
+   "o_que_e": "Uma habilidade para Claude Code e Codex que transforma qualquer tema num vídeo explicativo narrado, com legendas e animaçêo feita em código.",
    "beneficios": [
     {
      "icone": "mic",
-     "titulo": "Narração e legenda",
+     "titulo": "Narraçêo e legenda",
      "texto": "Gera a voz em inglês ou chinês, a legenda e uma barra de capítulos."
     },
     {
@@ -296,9 +296,9 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 8 nomes estão",
+  "titulo_a": "Os 8 nomes estêo",
   "titulo_b": "na legenda.",
-  "texto": "Busque o nome no GitHub. Salve para testar depois. Amanhã tem outra área, sempre às 18h.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois. Amanhê tem outra área, sempre às 18h.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"
  }
 }

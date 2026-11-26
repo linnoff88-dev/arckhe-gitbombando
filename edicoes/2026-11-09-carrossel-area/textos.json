@@ -19,7 +19,7 @@
     {
      "icone": "layers",
      "titulo": "Tudo é complemento",
-     "texto": "Cada função entra como uma peça separada que dá para trocar."
+     "texto": "Cada funçêo entra como uma peça separada que dá para trocar."
     }
    ],
    "fluxo": [
@@ -105,11 +105,11 @@
     "SEU AGENTE SOZINHO",
     "ATÉ O FIM"
    ],
-   "o_que_e": "Um programa que deixa agentes de terminal, como Claude Code e Codex, pegando tarefas sozinhos e só te chama quando precisa de uma decisão.",
+   "o_que_e": "Um programa que deixa agentes de terminal, como Claude Code e Codex, pegando tarefas sozinhos e só te chama quando precisa de uma decisêo.",
    "beneficios": [
     {
      "icone": "chat",
-     "titulo": "Cartão para decidir",
+     "titulo": "Cartêo para decidir",
      "texto": "Manda a dúvida para Slack, Discord ou aviso na área de trabalho."
     },
     {
@@ -139,7 +139,7 @@
     {
      "icone": "shield",
      "titulo": "Dá para desfazer",
-     "texto": "Não precisa de root e guarda backup para voltar como era."
+     "texto": "Nêo precisa de root e guarda backup para voltar como era."
     }
    ],
    "fluxo": [
@@ -181,7 +181,7 @@
    "beneficios": [
     {
      "icone": "search",
-     "titulo": "Revisão com olhar novo",
+     "titulo": "Revisêo com olhar novo",
      "texto": "Revisores leem o rascunho sem a conversa e acham pontos cegos."
     },
     {

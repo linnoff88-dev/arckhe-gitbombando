@@ -1,5 +1,5 @@
 {
-  "escopo": "geração e portão real do roteiro, sem publicação; produção preservada",
+  "escopo": "geraçêo e portêo real do roteiro, sem publicaçêo; produçêo preservada",
   "autorizacao": "Nei: quero que testes se ele funciona com a api do claude e se funciona com assinatura do codex",
   "testes": [
     {
@@ -72,6 +72,6 @@
       ]
     }
   ],
-  "openai_api": "somente simulado; sem autorização de rede",
-  "openrouter_api": "somente simulado; sem autorização de rede"
+  "openai_api": "somente simulado; sem autorizaçêo de rede",
+  "openrouter_api": "somente simulado; sem autorizaçêo de rede"
 }

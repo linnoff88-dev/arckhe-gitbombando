@@ -16,23 +16,23 @@
  },
  {
   "id": "f4",
-  "fala": "Número nove, agent-skills. São as manias boas de um programador sênior empacotadas pra IA: planejar, testar e revisar sempre. Já passa de cem mil estrelas e somou três mil seiscentas e setenta estrelas.",
-  "legenda": "Número nove, agent-skills. São as manias boas de um programador sênior empacotadas pra IA: planejar, testar e revisar sempre. Já passa de 100 mil estrelas e somou 3.670 estrelas."
+  "fala": "Número nove, agent-skills. Sêo as manias boas de um programador sênior empacotadas pra IA: planejar, testar e revisar sempre. Já passa de cem mil estrelas e somou três mil seiscentas e setenta estrelas.",
+  "legenda": "Número nove, agent-skills. Sêo as manias boas de um programador sênior empacotadas pra IA: planejar, testar e revisar sempre. Já passa de 100 mil estrelas e somou 3.670 estrelas."
  },
  {
   "id": "f5",
-  "fala": "Em oitavo, Sure. Um app de finanças pessoais que custou quase um milhão de dólares, foi abandonado e a comunidade ressuscitou de graça. Ganhou quatro mil quatrocentas e oitenta e três estrelas.",
-  "legenda": "Em oitavo, Sure. Um app de finanças pessoais que custou quase US$ 1 milhão, foi abandonado e a comunidade ressuscitou de graça. Ganhou 4.483 estrelas."
+  "fala": "Em oitavo, Sure. Um app de finanças pessoais que custou quase um milhêo de dólares, foi abandonado e a comunidade ressuscitou de graça. Ganhou quatro mil quatrocentas e oitenta e três estrelas.",
+  "legenda": "Em oitavo, Sure. Um app de finanças pessoais que custou quase US$ 1 milhêo, foi abandonado e a comunidade ressuscitou de graça. Ganhou 4.483 estrelas."
  },
  {
   "id": "f6",
-  "fala": "Sétimo lugar, um analista de ações com IA. Ele lê o mercado e as notícias e te manda um resumo todo dia. Mas cuidado: não é conselho de investimento. Foram quatro mil quinhentas e vinte e seis estrelas.",
-  "legenda": "Sétimo lugar, um analista de ações com IA. Ele lê o mercado e as notícias e te manda um resumo todo dia. Mas cuidado: não é conselho de investimento. Foram 4.526 estrelas."
+  "fala": "Sétimo lugar, um analista de ações com IA. Ele lê o mercado e as notícias e te manda um resumo todo dia. Mas cuidado: nêo é conselho de investimento. Foram quatro mil quinhentas e vinte e seis estrelas.",
+  "legenda": "Sétimo lugar, um analista de ações com IA. Ele lê o mercado e as notícias e te manda um resumo todo dia. Mas cuidado: nêo é conselho de investimento. Foram 4.526 estrelas."
  },
  {
   "id": "f7",
-  "fala": "Em sexto, agent-browser, da Vercel. Ele entrega um navegador na mão da IA: ela abre sites, clica e preenche formulários sozinha. Somou quatro mil seiscentas e uma estrelas.",
-  "legenda": "Em sexto, agent-browser, da Vercel. Ele entrega um navegador na mão da IA: ela abre sites, clica e preenche formulários sozinha. Somou 4.601 estrelas."
+  "fala": "Em sexto, agent-browser, da Vercel. Ele entrega um navegador na mêo da IA: ela abre sites, clica e preenche formulários sozinha. Somou quatro mil seiscentas e uma estrelas.",
+  "legenda": "Em sexto, agent-browser, da Vercel. Ele entrega um navegador na mêo da IA: ela abre sites, clica e preenche formulários sozinha. Somou 4.601 estrelas."
  },
  {
   "id": "f8",
@@ -41,8 +41,8 @@
  },
  {
   "id": "f9",
-  "fala": "Em quarto, skills, da Anthropic, a dona do Claude. São as receitas oficiais que ensinam a IA a fazer documento, planilha e apresentação. Já tem quase duzentas mil estrelas e ganhou seis mil duzentas e vinte estrelas.",
-  "legenda": "Em quarto, skills, da Anthropic, a dona do Claude. São as receitas oficiais que ensinam a IA a fazer documento, planilha e apresentação. Já tem quase 200 mil estrelas e ganhou 6.220 estrelas."
+  "fala": "Em quarto, skills, da Anthropic, a dona do Claude. Sêo as receitas oficiais que ensinam a IA a fazer documento, planilha e apresentaçêo. Já tem quase duzentas mil estrelas e ganhou seis mil duzentas e vinte estrelas.",
+  "legenda": "Em quarto, skills, da Anthropic, a dona do Claude. Sêo as receitas oficiais que ensinam a IA a fazer documento, planilha e apresentaçêo. Já tem quase 200 mil estrelas e ganhou 6.220 estrelas."
  },
  {
   "id": "f10",
@@ -51,8 +51,8 @@
  },
  {
   "id": "f11",
-  "fala": "Em segundo, Sherlock. Você digita um nome de usuário e ele caça essa pessoa em mais de quatrocentas redes sociais. Isso é polêmico, cuidado: pode virar ferramenta de perseguição. Foram doze mil quatrocentas e uma estrelas.",
-  "legenda": "Em segundo, Sherlock. Você digita um nome de usuário e ele caça essa pessoa em mais de 400 redes sociais. Isso é polêmico, cuidado: pode virar ferramenta de perseguição. Foram 12.401 estrelas."
+  "fala": "Em segundo, Sherlock. Você digita um nome de usuário e ele caça essa pessoa em mais de quatrocentas redes sociais. Isso é polêmico, cuidado: pode virar ferramenta de perseguiçêo. Foram doze mil quatrocentas e uma estrelas.",
+  "legenda": "Em segundo, Sherlock. Você digita um nome de usuário e ele caça essa pessoa em mais de 400 redes sociais. Isso é polêmico, cuidado: pode virar ferramenta de perseguiçêo. Foram 12.401 estrelas."
  },
  {
   "id": "f12",

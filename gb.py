@@ -3,8 +3,8 @@
 Motor de telejornal copiado do r7ex (que veio do eventosextremospub); roda sozinho pelo timer (auto/rodar.sh).
 
   python3 gb.py coletar <pasta> [dia|semana|mes]   Top 10 → pesquisa/top10.json (coleta/trending.py)
-  python3 gb.py checar <pasta>            portão do roteiro (ficha.yaml escrita pelo claude -p a partir de auto/roteiro.md)
-  python3 gb.py imagens <pasta>           Codex desenha a capa (manchete); cartões dos 10 projetos + ranking; imagem padrão do ARCKHÉ AI
+  python3 gb.py checar <pasta>            portêo do roteiro (ficha.yaml escrita pelo claude -p a partir de auto/roteiro.md)
+  python3 gb.py imagens <pasta>           Codex desenha a capa (manchete); cartões dos 10 projetos + ranking; imagem padrêo do ARCKHÉ AI
   python3 gb.py avatar <pasta>            avatar no estúdio do HeyGen (precisa de avatar/APROVADO_HEYGEN)
   python3 gb.py cena <pasta>              tempos das palavras + ritmo + cena.js
   python3 gb.py render <pasta>            vídeo → <pasta>/video.mp4 (tela :99)
@@ -41,7 +41,7 @@ def nome(d):   # 09/11/2026: Top N (5 a 10) — o Trending às vezes traz menos 
     return f"Top {len(d['top10'])} {NOME_P[d['modo']]}"
 PROIBIDO = re.compile(r"\b(tu|teu|tua|teus|tuas|contigo|segue o canal|se inscreve|inscreva-se|mort[eoa]s?|morreu|óbitos?)\b", re.I)
 ESTILO = ("Estilo foto cARCKHÉtográfica realista de impacto, como pôster de filme: UM único objeto ou assunto principal, grande, "
-          "na metade de CIMA do quadro, numa AÇÃO ou estado dramático; luz dramática de cARCKHÉ (foco forte ou contraluz com "
+          "na metade de CIMA do quadro, numa AÇêO ou estado dramático; luz dramática de cARCKHÉ (foco forte ou contraluz com "
           "recorte), sombras profundas, contraste alto; luz do assunto amarela (#FACC15) ou, se houver perigo, vermelha (#ff2a1f); "
           "fundo liso e escuro (#0c0c10), a metade de baixo escura e vazia. Sem logotipo de empresa, sem marca d'água, sem pessoas "
           "reconhecíveis (rostos de lado, na sombra ou de costas).")
@@ -84,14 +84,14 @@ def repos(d):
     return {x["nome"]: x for x in d["top10"]}
 
 
-# ------------------------------------------------------------------ portão do roteiro
+# ------------------------------------------------------------------ portêo do roteiro
 def cmd_checar(pasta):
     p, f, d = ler(pasta)
     modo = d["modo"]; erros = []
     P = f.get("partes") or []
     N = len(d["top10"])
     if len(P) != N + 3:
-        erros.append(f"são {len(P)} partes; o formato é {N + 3} (gancho, panorama, os {N} projetos do #{N} ao #1, comentário)")
+        erros.append(f"sêo {len(P)} partes; o formato é {N + 3} (gancho, panorama, os {N} projetos do #{N} ao #1, comentário)")
     else:
         if P[0].get("etapa") != "gancho" or P[1].get("etapa") != "panorama" or P[-1].get("etapa") != "comentario":
             erros.append(f"ordem: parte 1 = gancho, 2 = panorama, 3–{N + 2} = repo, {N + 3} = comentario")
@@ -107,17 +107,17 @@ def cmd_checar(pasta):
             if not 25 <= len(desc) <= 115:
                 erros.append(f"parte {i}: desc com {len(desc)} letras (25–115: o que o projeto faz, em português simples)")
             if x.get("destaque") and x["destaque"] not in desc:
-                erros.append(f"parte {i}: destaque '{x['destaque']}' não está na desc")
+                erros.append(f"parte {i}: destaque '{x['destaque']}' nêo está na desc")
             if len(x["fala"]) > 270:
                 erros.append(f"parte {i}: fala com {len(x['fala'])} caracteres (máx. 270 por projeto)")
             num = x.get("numero")
             if num and CENA.n(num) not in CENA.n(legenda(f, x["fala"])):
-                erros.append(f"parte {i}: numero '{num}' não aparece na legenda da fala (use 'trocas' para o algarismo)")
+                erros.append(f"parte {i}: numero '{num}' nêo aparece na legenda da fala (use 'trocas' para o algarismo)")
             if x.get("repo") in rp and num and " " in str(num).strip():
                 erros.append(f"parte {i}: numero '{num}' tem de ser UMA palavra da legenda (ex.: '2.371')")
     tot = fala_total(f) if P else ""
     if not 1300 <= len(tot) <= 2500:
-        erros.append(f"fala total com {len(tot)} caracteres (1.300–2.500 ≈ 1 min 30 a 2 min 30 com o cartão final)")
+        erros.append(f"fala total com {len(tot)} caracteres (1.300–2.500 ≈ 1 min 30 a 2 min 30 com o cartêo final)")
     g = f.get("gancho") or {}
     man = str(g.get("manchete") or "")
     if not man or len(man.split()) > 6 or man != man.upper():
@@ -127,7 +127,7 @@ def cmd_checar(pasta):
     if not g.get("objeto"):
         erros.append("gancho.objeto (objeto-metáfora com dano/ameaça no centro da capa)")
     if P and CENA.n(man) and CENA.n(man) in CENA.n(legenda(f, P[0]["fala"])):
-        erros.append("a manchete não pode ser igual a um pedaço da fala (a tela grita mais que a voz)")
+        erros.append("a manchete nêo pode ser igual a um pedaço da fala (a tela grita mais que a voz)")
     if re.match(r"^\W*(os|as|top)?\s*(dez|10)\b", man, re.I) or re.match(r"^\W*(voc[eê] sabia|eu fiz)", P[0]["fala"] if P else "", re.I):
         erros.append("gancho de lista ('10 projetos…'), 'você sabia' ou 'eu fiz' é proibido: abra com o fato mais forte (número do #1, o projeto mais estranho)")
     if not (f.get("abertura") or {}).get("cena"):
@@ -182,8 +182,8 @@ def ficha_motor(p, f, d):
                 pn["grafico"] = {"rotulos": cv["rotulos"], "series": [{"nome": f"estrelas por {cv['unidade']}", "cor": "#FACC15", "v": cv["v"]}],
                                  "dur": 1.6, "marcar": list(range(0, len(cv["v"]), max(1, len(cv["v"]) // 6)))}
             elif cv and len(cv["v"]) >= DIAS_CURVA.get(modo, 3):
-                # total por dia só quando os retratos cobrem TODOS os dias do período; senão o gráfico (28/10–04/11, com
-                # buraco) contradizia o "+N na semana" do cartão (revisor, semana 04/11/2026) → cai no "antes × agora"
+                # total por dia só quando os retratos cobrem TODOS os dias do período; senêo o gráfico (28/10–04/11, com
+                # buraco) contradizia o "+N na semana" do cartêo (revisor, semana 04/11/2026) → cai no "antes × agora"
                 pn["grafico"] = {"rotulos": cv["rotulos"], "series": [{"nome": "estrelas no total", "cor": "#FACC15", "v": cv["v"]}], "dur": 1.6}
             elif cr.get("antes"):
                 pn["grafico"] = {"rotulos": [ANTES[modo], "AGORA"], "dur": 1.4,
@@ -216,11 +216,11 @@ def cmd_imagens(pasta):
                 tarefas.append(ex.submit(cartao.cartao_repo, it, modo, x["desc"], prints / f"r{it['pos']}.png", x.get("destaque")))
         for t in tarefas:
             t.result()
-    # fecho: imagem padrão do ARCKHÉ AI (Nei, 14/11/2026), no lugar do print do site (pequeno e escuro no celular)
+    # fecho: imagem padrêo do ARCKHÉ AI (Nei, 14/11/2026), no lugar do print do site (pequeno e escuro no celular)
     pecas.print_card(R / "assets/ARCKHÉ-hero.webp", prints / "p13-c.png", brilho=1.0)
     g, a = f["gancho"], f["abertura"]
     if not (capa / "abertura.png").exists():
-        pedido = (f"Gere 1 imagem com a ferramenta de geração de imagem (image_gen) e salve nesta pasta como abertura.png, em PNG, "
+        pedido = (f"Gere 1 imagem com a ferramenta de geraçêo de imagem (image_gen) e salve nesta pasta como abertura.png, em PNG, "
                   f"formato RETRATO 9:16 (o maior tamanho vertical disponível). {ESTILO}\n\n"
                   f"abertura.png — capa de impacto (é a capa do vídeo: tem de funcionar parada, num relance): {a['cena']}. "
                   f"No centro da cena, grande e nítido, o objeto-metáfora: {g['objeto']}. "
@@ -231,7 +231,7 @@ def cmd_imagens(pasta):
                   f"\"{g['destaque']}\", em amarelo #FACC15, em 1 a 2 linhas. "
                   "Os dois blocos ficam na METADE DE CIMA, entre 6% e 42% da altura (a manchete termina ACIMA de 42%), com margem de 7% nas laterais (nada encosta na borda); "
                   "a metade de baixo sem texto (ali entra o rosto). Contraste alto: letra legível em tamanho de miniatura. "
-                  "Confira a grafia exata, com acentos; nenhuma outra palavra na imagem além desses dois blocos.\n\nNão mexa em nenhum outro arquivo. "
+                  "Confira a grafia exata, com acentos; nenhuma outra palavra na imagem além desses dois blocos.\n\nNêo mexa em nenhum outro arquivo. "
                   "Ao final, liste o arquivo salvo.\n")
         (capa / "pedido.txt").write_text(pedido)
         log("Codex: capa…")
@@ -245,7 +245,7 @@ def cmd_imagens(pasta):
             if (capa / "abertura.png").exists():
                 break
         if not (capa / "abertura.png").exists():
-            falha("o Codex não gerou capa/abertura.png (capa/codex.log)")
+            falha("o Codex nêo gerou capa/abertura.png (capa/codex.log)")
     pecas.vertical(capa / "abertura.png")
     pecas.abertura(capa / "abertura.png")
     log(f"imagens OK (capa, ranking, {len(d['top10'])} cartões, imagem do ARCKHÉ AI)")
@@ -268,7 +268,7 @@ def avatar_enviar(p, f):
         falha("estúdio: " + s[s.index("ERRO:"):][:200])
     m = re.search(r"create-v4/([0-9a-f]{32})", s)
     if not m:
-        falha("estúdio não devolveu o id (avatar/studio.log)")
+        falha("estúdio nêo devolveu o id (avatar/studio.log)")
     (av / "video_id.txt").write_text(m.group(1))
     log("avatar enviado ao estúdio:", m.group(1))
 
@@ -292,10 +292,10 @@ def cmd_avatar(pasta):
     dd, sem = RT.retempo(p)
     log(f"avatar {dd:.1f} s · fala × roteiro {sem:.0%}")
     if sem < 0.88:
-        falha(f"o avatar não fala o roteiro ({sem:.0%} < 88%)")
+        falha(f"o avatar nêo fala o roteiro ({sem:.0%} < 88%)")
 
 
-# ------------------------------------------------------------------ cena, render, revisão
+# ------------------------------------------------------------------ cena, render, revisêo
 def cmd_cena(pasta):
     p, f, d = ler(pasta)
     M = ficha_motor(p, f, d)
@@ -309,7 +309,7 @@ def cmd_cena(pasta):
     r = RITMO.aplicar(p, M)
     if r:
         log(f"ritmo: {r['wpm_heygen']:.0f} → {r['wpm']:.0f} palavras/min · {r['duracao']:.1f} s")
-    # o comentário da parte 13 usa a imagem padrão do ARCKHÉ AI (prints/p13-c.png), como no r7ex
+    # o comentário da parte 13 usa a imagem padrêo do ARCKHÉ AI (prints/p13-c.png), como no r7ex
     dur, nt, npn, nl = CENA.montar(p, M, fl)
     log(f"cena.js ok: {dur} s · {nt} telas · {npn} painéis · {nl} blocos de legenda")
 
@@ -329,7 +329,7 @@ def cmd_render(pasta):
     dd = duracao(p / "video.mp4")
     log(f"vídeo {p / 'video.mp4'} · {dd:.1f} s")
     if dd >= 178:
-        falha(f"{dd:.0f} s: reel não pode chegar a 3 min")
+        falha(f"{dd:.0f} s: reel nêo pode chegar a 3 min")
 
 
 def duracao(v):
@@ -362,7 +362,7 @@ def cmd_revisar(pasta):
         v = json.loads(res[res.index("{"): res.rindex("}") + 1])
         assert v.get("veredito") in ("aprovado", "reprovado")
     except Exception as e:  # noqa: BLE001
-        v = {"veredito": "erro", "motivo": f"revisor não respondeu direito: {str(e)[:200]}"}
+        v = {"veredito": "erro", "motivo": f"revisor nêo respondeu direito: {str(e)[:200]}"}
     (p / "revisao.json").write_text(json.dumps(v, ensure_ascii=False, indent=1))
     log("revisor:", json.dumps(v, ensure_ascii=False))
     return v
@@ -377,7 +377,7 @@ def cmd_fazer(pasta):
     return cmd_revisar(pasta)
 
 
-# ------------------------------------------------------------------ publicação
+# ------------------------------------------------------------------ publicaçêo
 def cmd_publicar(pasta):
     p, f, d = ler(pasta)
     v = p / "video.mp4"; pub = f["publicar"]; modo = d["modo"]
@@ -388,7 +388,7 @@ def cmd_publicar(pasta):
         N = len(d["top10"])
         ctx = (f"Short '{nome(d)}' do GitHub ({data_br}) do ARCKHÉ com Nei Maldaner: os {N} projetos que mais ganharam estrelas "
                f"{PERIODO[modo].lower()} no GitHub Trending, do #{N} ao #1. {pub.get('contexto', '')} Fonte: github.com/trending. "
-               f"Links dos {N} projetos na descrição. Curso gratuito em https://ARCKHÉ AI.")
+               f"Links dos {N} projetos na descriçêo. Curso gratuito em https://ARCKHÉ AI.")
         links = "\n".join(f"#{x['pos']} {x['nome']} — https://github.com/{x['nome']}" for x in sorted(d["top10"], key=lambda x: x["pos"]))
         (p / "yt.txt").write_text(pub["titulo"] + "\n\n" + links + "\n")
         with open(p / "publicar.log", "w") as lg:
@@ -399,12 +399,12 @@ def cmd_publicar(pasta):
             url = f"https://www.youtube.com/shorts/{m[-1]}"
             (p / f"youtube-{CANAL}.txt").write_text(m[-1] + "\n")
     st = f"publicado no {CANAL}: {url}" if url else ("(sem YouTube nesta rodada)" if os.environ.get("SEM_YT") else
-                                                    f"⚠ NÃO publicou no {CANAL} (ver publicar.log)")
+                                                    f"⚠ NêO publicou no {CANAL} (ver publicar.log)")
     rev = json.loads((p / "revisao.json").read_text()) if (p / "revisao.json").exists() else {}
     sug = rev.get("sugestoes") or []
     leg = (f"Bombando no GitHub · {nome(d)} · {data_br} · {duracao(v):.0f}s\n{st}\n" +
-           (("🟥 SUGESTÃO: " + " | ".join(sug)[:500] + "\n") if sug else "") + pub["titulo"])
-    (p / "v3-resumo.txt").write_text(leg + "\n")   # vai dentro da mensagem azul do metritds (Nei, 01/11/2026: publicação direta = só a azul no v3)
+           (("🟥 SUGESTêO: " + " | ".join(sug)[:500] + "\n") if sug else "") + pub["titulo"])
+    (p / "v3-resumo.txt").write_text(leg + "\n")   # vai dentro da mensagem azul do metritds (Nei, 01/11/2026: publicaçêo direta = só a azul no v3)
     if not os.environ.get("SEM_BOT") and os.environ.get("GB_V3_VIDEO"):
         Path(str(v) + ".envio-v3.json").unlink(missing_ok=True)
         subprocess.run(["node", R / "bin/enviar_bot_v3.mjs", v, leg], timeout=900)
@@ -438,9 +438,9 @@ def telegram(p, f, d, url):
         cmd += ["--titulo", "BOMBANDO NO GITHUB - Top 10 diário", "--capa", str(p / "capa/abertura-desce.png"),
                 "--fonte", "📟 Gerado todo dia às 16h pelo gitbombando (github.com/trending)"]
     if (p / "telegram.log").exists() and "mensagens publicadas" in (p / "telegram.log").read_text():
-        log("Telegram: esta edição já foi postada (telegram.log)"); return
+        log("Telegram: esta ediçêo já foi postada (telegram.log)"); return
     import time
-    for _ in range(60):   # a sessão é compartilhada (sync diário e outras publicações): espera ficar livre, até 10 min
+    for _ in range(60):   # a sessêo é compartilhada (sync diário e outras publicações): espera ficar livre, até 10 min
         if subprocess.run(["lsof", str(tg / "telegram_session.session")], capture_output=True).returncode:
             break
         time.sleep(10)
@@ -457,7 +457,7 @@ def telegram(p, f, d, url):
         if tid:
             arq_top.write_text(f"{tid}\n"); log("tópico do ARCKHÉ.TOOLS criado:", tid)
         else:
-            log("⚠ não achei o id do tópico novo em logs/postagens.jsonl")
+            log("⚠ nêo achei o id do tópico novo em logs/postagens.jsonl")
 
 
 def main(a):

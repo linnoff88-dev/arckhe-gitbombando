@@ -11,19 +11,19 @@ Saiu o Top 10 do GitHub de hoje: os 10 projetos que mais ganharam estrelas, um p
    https://github.com/meta/astryx
 3. **milind-soni/OpenMausBot** · +1.589 ⭐ hoje — Um app de chat de código aberto em que cada contato é um robô de IA, com Claude ou Codex rodando no seu computador por baixo.
    https://github.com/milind-soni/OpenMausBot
-4. **anthropics/skills** · +1.052 ⭐ hoje — Uma coleção oficial da Anthropic de skills: pastas com instruções e scripts que o Claude carrega para fazer tarefas sempre do mesmo jeito.
+4. **anthropics/skills** · +1.052 ⭐ hoje — Uma coleçêo oficial da Anthropic de skills: pastas com instruções e scripts que o Claude carrega para fazer tarefas sempre do mesmo jeito.
    https://github.com/anthropics/skills
 5. **vercel-labs/agent-browser** · +914 ⭐ hoje — Um programa de terminal que dá um navegador para o agente de IA: ele abre páginas, lê o conteúdo e clica, um comando por vez.
    https://github.com/vercel-labs/agent-browser
 6. **google-deepmind/mujoco** · +579 ⭐ hoje — Um simulador de física do Google DeepMind que imita corpos articulados, como robôs e braços, batendo e se movendo no ambiente.
    https://github.com/google-deepmind/mujoco
-7. **anthropics/claude-quickstarts** · +560 ⭐ hoje — Uma coleção oficial da Anthropic de projetos prontos para você começar um app com o Claude, como atendimento ao cliente e analista financeiro.
+7. **anthropics/claude-quickstarts** · +560 ⭐ hoje — Uma coleçêo oficial da Anthropic de projetos prontos para você começar um app com o Claude, como atendimento ao cliente e analista financeiro.
    https://github.com/anthropics/claude-quickstarts
-8. **ZhuLinsen/daily_stock_analysis** · +505 ⭐ hoje — Um sistema que usa um modelo de IA para analisar as ações que você escolhe, junta cotações e notícias e manda um painel de decisão todo dia.
+8. **ZhuLinsen/daily_stock_analysis** · +505 ⭐ hoje — Um sistema que usa um modelo de IA para analisar as ações que você escolhe, junta cotações e notícias e manda um painel de decisêo todo dia.
    https://github.com/ZhuLinsen/daily_stock_analysis
-9. **ruvnet/RuView** · +245 ⭐ hoje — Um sistema que usa o sinal comum do Wi-Fi para perceber pessoas, respiração, batimentos e movimento num cômodo, sem nenhuma câmera.
+9. **ruvnet/RuView** · +245 ⭐ hoje — Um sistema que usa o sinal comum do Wi-Fi para perceber pessoas, respiraçêo, batimentos e movimento num cômodo, sem nenhuma câmera.
    https://github.com/ruvnet/RuView
-10. **garrytan/gbrain** · +215 ⭐ hoje — Uma memória para o agente de IA que você já usa: guarda fatos com a fonte, aceita correção e vale para vários agentes ao mesmo tempo.
+10. **garrytan/gbrain** · +215 ⭐ hoje — Uma memória para o agente de IA que você já usa: guarda fatos com a fonte, aceita correçêo e vale para vários agentes ao mesmo tempo.
    https://github.com/garrytan/gbrain
 
 Qual desses você vai testar primeiro? 👇

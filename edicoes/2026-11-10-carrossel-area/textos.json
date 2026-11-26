@@ -33,7 +33,7 @@
     "O AGENTE TRABALHA",
     "E VOCÊ SÓ DECIDE"
    ],
-   "o_que_e": "Um programa que deixa seu agente de terminal trabalhando sozinho em segundo plano e só chama você quando precisa de uma decisão.",
+   "o_que_e": "Um programa que deixa seu agente de terminal trabalhando sozinho em segundo plano e só chama você quando precisa de uma decisêo.",
    "beneficios": [
     {
      "icone": "cpu",
@@ -43,7 +43,7 @@
     {
      "icone": "chat",
      "titulo": "Chama só quando precisa",
-     "texto": "Manda um cartão no Slack, no Discord ou na área de trabalho."
+     "texto": "Manda um cartêo no Slack, no Discord ou na área de trabalho."
     }
    ],
    "fluxo": [
@@ -55,9 +55,9 @@
   "patch-gg/pixelfx": {
    "gancho": [
     "FOGO, MAGIA,",
-    "EXPLOSÃO EM PIXEL"
+    "EXPLOSêO EM PIXEL"
    ],
-   "o_que_e": "Uma coleção de efeitos de pixel art feitos em código, como fogo, explosão e magia, com uma skill do Claude Code para criar novos.",
+   "o_que_e": "Uma coleçêo de efeitos de pixel art feitos em código, como fogo, explosêo e magia, com uma skill do Claude Code para criar novos.",
    "beneficios": [
     {
      "icone": "image",
@@ -105,7 +105,7 @@
     "FILME FEITO",
     "SÓ COM CÓDIGO"
    ],
-   "o_que_e": "Uma caixa de estilos de filme para o Claude Code: cada estilo traz uma instrução pronta e um curta feito só em código.",
+   "o_que_e": "Uma caixa de estilos de filme para o Claude Code: cada estilo traz uma instruçêo pronta e um curta feito só em código.",
    "beneficios": [
     {
      "icone": "layers",

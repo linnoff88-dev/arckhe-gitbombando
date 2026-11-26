@@ -21,7 +21,7 @@ O que bombou no GitHub este mês: o rea, uma IA que desmonta qualquer programa p
    https://github.com/pingdotgg/t3code
 8. **NationalSecurityAgency/ghidra** · +17.325 ⭐ — Ferramenta da agência de segurança dos EUA que abre programas por dentro.
    https://github.com/NationalSecurityAgency/ghidra
-9. **Nutlope/hallmark** · +17.314 ⭐ — Kit da Together AI que faz a IA criar sites que não parecem feitos por IA.
+9. **Nutlope/hallmark** · +17.314 ⭐ — Kit da Together AI que faz a IA criar sites que nêo parecem feitos por IA.
    https://github.com/Nutlope/hallmark
 10. **thedotmack/claude-mem** · +16.740 ⭐ — Dá memória à sua IA: ela lembra do que vocês fizeram nas conversas anteriores.
    https://github.com/thedotmack/claude-mem

@@ -37,19 +37,19 @@ partes:
     desc: "Imita a nuvem da Amazon no seu computador, de graça e sem precisar de conta."
     destaque: "de graça"
     numero: "1.082"
-    fala: "Sétimo, o Floci. Ele imita a nuvem da Amazon dentro do seu computador, de graça, sem conta e sem cartão. Mil e oitenta e duas estrelas."
+    fala: "Sétimo, o Floci. Ele imita a nuvem da Amazon dentro do seu computador, de graça, sem conta e sem cartêo. Mil e oitenta e duas estrelas."
   - etapa: repo
     repo: "thedotmack/claude-mem"
     desc: "Memória para a IA lembrar o que você fez nas conversas anteriores, sem repetir tudo."
     destaque: "lembrar"
     numero: "1.165"
-    fala: "Em sexto, ele de novo: o Claude Mem, que não sai do Top dez. Ele dá memória pra sua IA lembrar tudo o que vocês já fizeram. Mil cento e sessenta e cinco estrelas."
+    fala: "Em sexto, ele de novo: o Claude Mem, que nêo sai do Top dez. Ele dá memória pra sua IA lembrar tudo o que vocês já fizeram. Mil cento e sessenta e cinco estrelas."
   - etapa: repo
     repo: "mattpocock/skills"
     desc: "As habilidades que um programador experiente usa todo dia para a IA trabalhar direito."
     destaque: "todo dia"
     numero: "1.376"
-    fala: "Quinto lugar, outro que não sai do Top dez. O Skills reúne as receitas que um programador experiente usa todo dia pra IA trabalhar direito. Mil trezentas e setenta e seis estrelas."
+    fala: "Quinto lugar, outro que nêo sai do Top dez. O Skills reúne as receitas que um programador experiente usa todo dia pra IA trabalhar direito. Mil trezentas e setenta e seis estrelas."
   - etapa: repo
     repo: "JiaFeiMiao-K-Cat/DiscImageStudio"
     desc: "Grava desenhos que você vê a olho nu na superfície de CDs e DVDs, com um gravador comum."
@@ -75,7 +75,7 @@ partes:
     numero: "2.463"
     fala: "E o primeiro lugar é da Vercel. O Agent Desktop deixa a IA usar os programas do seu computador sozinha, clicando e digitando. Duas mil quatrocentas e sessenta e três estrelas."
   - etapa: comentario
-    fala: "E aí, você deixaria uma IA mexer no seu computador? Comenta aqui embaixo. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "E aí, você deixaria uma IA mexer no seu computador? Comenta aqui embaixo. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "treze mil oitocentas e oitenta e seis": "13.886"
   "Quinhentas e vinte e quatro": "524"
@@ -93,5 +93,5 @@ cta: {a: "VOCÊ DEIXARIA? 👇", b: "comenta aqui embaixo", comentario: "deixari
 club: "aprenda a usar essas IAs de verdade"
 publicar:
   titulo: "IA que mexe no seu PC sozinha: Agent Desktop da Vercel leva 2.463 estrelas no GitHub"
-  contexto: "O Top 10 do GitHub de 04/11/2026, do décimo ao primeiro, explicado sem jargão. Vercel e NVIDIA dominam o pódio: o Agent Desktop, IA que usa os programas do seu computador, levou 2.463 estrelas, e o Auto Ontology da NVIDIA cresceu 82% num dia."
+  contexto: "O Top 10 do GitHub de 04/11/2026, do décimo ao primeiro, explicado sem jargêo. Vercel e NVIDIA dominam o pódio: o Agent Desktop, IA que usa os programas do seu computador, levou 2.463 estrelas, e o Auto Ontology da NVIDIA cresceu 82% num dia."
   telegram: "Vercel e NVIDIA tomaram o topo do GitHub hoje. O Agent Desktop, da Vercel, faz a IA usar os programas do seu computador sozinha e levou 2.463 estrelas. A NVIDIA veio logo atrás, com uma ferramenta pra IA parar de errar os números da empresa."

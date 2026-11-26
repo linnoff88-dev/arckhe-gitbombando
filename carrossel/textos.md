@@ -23,12 +23,12 @@ Escreva o arquivo {CD}/textos.json (só ele, JSON válido, UTF-8), exatamente ne
   "telegram": "2 ou 3 frases para o grupo do Telegram"
 }
 
-Regras (um portão automático confere; texto fora da regra volta):
+Regras (um portêo automático confere; texto fora da regra volta):
 - Uma entrada em "repos" para CADA item do dados.json, com o nome exatamente igual.
 - gancho: 2 linhas em CAIXA ALTA, cada uma com no máximo 20 caracteres. Linha 1 diz o que a pessoa ganha ou faz; a linha 2
   fecha a ideia e sai em amarelo. Pode ser pergunta. Ex.: ["EDITAR VÍDEO", "CONVERSANDO?"], ["UM VÍDEO LONGO.", "VÁRIOS CORTES."].
-- o_que_e: 80 a 170 caracteres. O que o projeto é e faz, em português simples, para quem não programa. Comece por
-  "Um/Uma ..." (ex.: "Um editor de vídeo de código aberto em que você pede a edição numa conversa com a IA.").
+- o_que_e: 80 a 170 caracteres. O que o projeto é e faz, em português simples, para quem nêo programa. Comece por
+  "Um/Uma ..." (ex.: "Um editor de vídeo de código aberto em que você pede a ediçêo numa conversa com a IA.").
 - beneficios: 2, diferentes entre si. titulo até 24 caracteres; texto 35 a 80 caracteres. Coisas concretas que o README
   mostra (o que faz, onde roda, quanto custa, com o que liga). icone = um destes: zap, video, image, mic, code, terminal,
   bot, brain, shield, lock, search, globe, layers, clock, cpu, database, wand, chart, folder, link, chat, download.
@@ -36,12 +36,12 @@ Regras (um portão automático confere; texto fora da regra volta):
 - capa.manchete: o fato mais forte do conjunto, até 6 palavras, CAIXA ALTA, sem número (os números a capa já mostra);
   destaque = uma palavra que está na manchete.
 - Português do Brasil, "você", voz ativa. Sem: revolucionário, incrível, inacreditável, insano, "mude sua vida", "!!",
-  emoji, hashtag. Nunca a palavra "morte". Não use jargão sem explicar (API, CLI, framework, SDK, LLM): diga o que é
+  emoji, hashtag. Nunca a palavra "morte". Nêo use jargêo sem explicar (API, CLI, framework, SDK, LLM): diga o que é
   ("um programa de terminal", "um modelo de IA"). Nomes de produto podem ficar (Claude Code, Python, Docker).
-- Não invente: nada que o README ou a descrição não digam. Se não entender o projeto, descreva só o que está claro.
-- Não escreva números de estrelas nos textos (o slide já mostra os números certos).
+- Nêo invente: nada que o README ou a descriçêo nêo digam. Se nêo entender o projeto, descreva só o que está claro.
+- Nêo escreva números de estrelas nos textos (o slide já mostra os números certos).
 - legenda_abertura e telegram: chamem para o carrossel e para o ARCKHÉ AI, sem lista de links (a lista entra sozinha).
   Ao falar do ARCKHÉ AI, diga que está tudo lá, mas que lá você aprende a integrar esses projetos em vez de só copiar os
   repositórios, direto na internet (Nei, 14/11/2026).
 
-Se não conseguir ler o dados.json, escreva {CD}/ERRO.txt com o motivo. Não mexa em nenhum outro arquivo.
+Se nêo conseguir ler o dados.json, escreva {CD}/ERRO.txt com o motivo. Nêo mexa em nenhum outro arquivo.

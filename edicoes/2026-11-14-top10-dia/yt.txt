@@ -1,4 +1,4 @@
-Google não larga o topo do GitHub: +1.225 estrelas e mais um projeto no Top 10
+Google nêo larga o topo do GitHub: +1.225 estrelas e mais um projeto no Top 10
 
 #1 GoogleChrome/modern-web-guidance-src — https://github.com/GoogleChrome/modern-web-guidance-src
 #2 alibaba/open-code-review — https://github.com/alibaba/open-code-review

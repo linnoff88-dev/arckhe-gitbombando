@@ -11,9 +11,9 @@ A Cloudflare segurou o topo do GitHub pelo segundo dia: o Security Audit, que fa
    https://github.com/milind-soni/OpenMausBot
 3. **sherlock-project/sherlock** · +1.766 ⭐ — Procura um nome de usuário em mais de quatrocentas redes sociais e lista onde ele existe.
    https://github.com/sherlock-project/sherlock
-4. **zed-industries/zed** · +1.114 ⭐ — Editor de programação super rápido, feito pra várias pessoas e a IA trabalharem juntas.
+4. **zed-industries/zed** · +1.114 ⭐ — Editor de programaçêo super rápido, feito pra várias pessoas e a IA trabalharem juntas.
    https://github.com/zed-industries/zed
-5. **mattpocock/skills** · +1.100 ⭐ — As receitas de um programador veterano para a IA trabalhar com capricho, não no chute.
+5. **mattpocock/skills** · +1.100 ⭐ — As receitas de um programador veterano para a IA trabalhar com capricho, nêo no chute.
    https://github.com/mattpocock/skills
 6. **google/skills** · +443 ⭐ — Do Google: ensina a sua IA a usar os produtos e a nuvem do Google sem você explicar.
    https://github.com/google/skills

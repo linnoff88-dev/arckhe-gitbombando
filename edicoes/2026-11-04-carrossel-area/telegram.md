@@ -15,11 +15,11 @@ Saiu o carrossel com os 8 repositórios de vídeo, imagem e áudio com IA que ma
    https://github.com/jub0t/Concat
 5. **D3voz/openjutsu** · +180 ⭐ por dia — Um app que troca a pessoa de um vídeo pelo personagem de uma foto, mantendo a câmera, os cortes, o movimento e o som originais.
    https://github.com/D3voz/openjutsu
-6. **Vincentwei1021/video-shotcraft** · +157 ⭐ por dia — Uma habilidade para Claude Code e Codex que cria vídeos de divulgação do seu produto, desenhados em código a partir das suas telas.
+6. **Vincentwei1021/video-shotcraft** · +157 ⭐ por dia — Uma habilidade para Claude Code e Codex que cria vídeos de divulgaçêo do seu produto, desenhados em código a partir das suas telas.
    https://github.com/Vincentwei1021/video-shotcraft
 7. **JuneYaooo/rea-video** · +146 ⭐ por dia — Uma ferramenta que desmonta qualquer vídeo cena a cena e mostra como foram feitos imagem, textos, cortes e som, com um plano para refazer.
    https://github.com/JuneYaooo/rea-video
-8. **OpenMOSS/MOSS-Image** · +134 ⭐ por dia — Um modelo de IA aberto que cria imagens a partir de texto, com letras bem escritas na imagem e controle da organização da peça.
+8. **OpenMOSS/MOSS-Image** · +134 ⭐ por dia — Um modelo de IA aberto que cria imagens a partir de texto, com letras bem escritas na imagem e controle da organizaçêo da peça.
    https://github.com/OpenMOSS/MOSS-Image
 
 Qual desses você vai testar primeiro? 👇

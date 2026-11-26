@@ -33,7 +33,7 @@
     "SUA IA FAZ SITE",
     "DO JEITO MODERNO"
    ],
-   "o_que_e": "Um conjunto de instruções do Google Chrome que ensina a sua IA de programação a montar sites com práticas atuais, sem truques velhos.",
+   "o_que_e": "Um conjunto de instruções do Google Chrome que ensina a sua IA de programaçêo a montar sites com práticas atuais, sem truques velhos.",
    "beneficios": [
     {
      "icone": "globe",
@@ -57,7 +57,7 @@
     "VÁRIAS IAS",
     "COM SEU AVAL"
    ],
-   "o_que_e": "Um espaço de trabalho da Tencent, instalado no seu servidor, em que você pede pelo chat e várias IAs programam, mas só seguem com a sua aprovação.",
+   "o_que_e": "Um espaço de trabalho da Tencent, instalado no seu servidor, em que você pede pelo chat e várias IAs programam, mas só seguem com a sua aprovaçêo.",
    "beneficios": [
     {
      "icone": "bot",
@@ -67,7 +67,7 @@
     {
      "icone": "shield",
      "titulo": "Você aprova cada etapa",
-     "texto": "Roda em caixas isoladas no Docker, com pontos de revisão humana."
+     "texto": "Roda em caixas isoladas no Docker, com pontos de revisêo humana."
     }
    ],
    "fluxo": [
@@ -96,7 +96,7 @@
    ],
    "fluxo": [
     "LIGA O MODELO",
-    "RODA A REVISÃO",
+    "RODA A REVISêO",
     "LÊ OS ALERTAS"
    ]
   },
@@ -115,13 +115,13 @@
     {
      "icone": "shield",
      "titulo": "Foco no processo",
-     "texto": "Ajuda a planejar e revisar decisões; não é recomendação de compra."
+     "texto": "Ajuda a planejar e revisar decisões; nêo é recomendaçêo de compra."
     }
    ],
    "fluxo": [
     "INSTALA SKILLS",
     "PEDE ANÁLISE",
-    "PLANEJA A AÇÃO"
+    "PLANEJA A AÇêO"
    ]
   },
   "ChromeDevTools/chrome-devtools-mcp": {
@@ -129,7 +129,7 @@
     "SUA IA NO",
     "NAVEGADOR REAL"
    ],
-   "o_que_e": "Uma ferramenta do Google Chrome que deixa a sua IA de programação abrir, controlar e investigar um navegador Chrome de verdade.",
+   "o_que_e": "Uma ferramenta do Google Chrome que deixa a sua IA de programaçêo abrir, controlar e investigar um navegador Chrome de verdade.",
    "beneficios": [
     {
      "icone": "search",
@@ -157,7 +157,7 @@
    "beneficios": [
     {
      "icone": "link",
-     "titulo": "Padrão aberto",
+     "titulo": "Padrêo aberto",
      "texto": "Define cerca de 16 tipos de evento entre a IA e a tela do usuário."
     },
     {
@@ -201,7 +201,7 @@
     "SUA IA DESENHA",
     "TELAS DE APP?"
    ],
-   "o_que_e": "Uma coleção de habilidades do Google Stitch que faz a sua IA de programação desenhar e montar telas de aplicativo e site.",
+   "o_que_e": "Uma coleçêo de habilidades do Google Stitch que faz a sua IA de programaçêo desenhar e montar telas de aplicativo e site.",
    "beneficios": [
     {
      "icone": "image",
@@ -246,5 +246,5 @@
   }
  },
  "legenda_abertura": "Google, Nvidia, Alibaba e Tencent dominaram o GitHub hoje com ferramentas que ensinam a sua IA a programar melhor. Passa o carrossel para ver os 10 projetos que mais cresceram no dia. E no ARCKHÉ AI está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
- "telegram": "Saiu o Top 10 do GitHub de hoje: Google, Nvidia, Alibaba e Tencent puxando a fila com ferramentas para IAs de programação. Confere o carrossel no @ARCKHÉ.tech. No ARCKHÉ AI está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+ "telegram": "Saiu o Top 10 do GitHub de hoje: Google, Nvidia, Alibaba e Tencent puxando a fila com ferramentas para IAs de programaçêo. Confere o carrossel no @ARCKHÉ.tech. No ARCKHÉ AI está tudo lá, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
 }

@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "O Google não larga o primeiro lugar do GitHub. É o segundo dia seguido no topo. E hoje ele tem mais um projeto colado no pódio.",
-  "legenda": "O Google não larga o primeiro lugar do GitHub. É o segundo dia seguido no topo. E hoje ele tem mais um projeto colado no pódio."
+  "fala": "O Google nêo larga o primeiro lugar do GitHub. É o segundo dia seguido no topo. E hoje ele tem mais um projeto colado no pódio.",
+  "legenda": "O Google nêo larga o primeiro lugar do GitHub. É o segundo dia seguido no topo. E hoje ele tem mais um projeto colado no pódio."
  },
  {
   "id": "f2",
@@ -26,18 +26,18 @@
  },
  {
   "id": "f6",
-  "fala": "Sétimo, a IA que vira seu analista de bolsa. O Claude Trading Skills ensina o Claude a ler o mercado, montar gráficos e testar estratégias. Só não é conselho de investimento, cuidado. Quinhentas e cinquenta e seis estrelas.",
-  "legenda": "Sétimo, a IA que vira seu analista de bolsa. O Claude Trading Skills ensina o Claude a ler o mercado, montar gráficos e testar estratégias. Só não é conselho de investimento, cuidado. 556 estrelas."
+  "fala": "Sétimo, a IA que vira seu analista de bolsa. O Claude Trading Skills ensina o Claude a ler o mercado, montar gráficos e testar estratégias. Só nêo é conselho de investimento, cuidado. Quinhentas e cinquenta e seis estrelas.",
+  "legenda": "Sétimo, a IA que vira seu analista de bolsa. O Claude Trading Skills ensina o Claude a ler o mercado, montar gráficos e testar estratégias. Só nêo é conselho de investimento, cuidado. 556 estrelas."
  },
  {
   "id": "f7",
-  "fala": "Em sexto, a OpenAI, que não sai do Top dez. O Codex Security caça as brechas que um hacker usaria no seu código e ajuda a fechar. Quinhentas e noventa e nove estrelas.",
-  "legenda": "Em sexto, a OpenAI, que não sai do Top dez. O Codex Security caça as brechas que um hacker usaria no seu código e ajuda a fechar. 599 estrelas."
+  "fala": "Em sexto, a OpenAI, que nêo sai do Top dez. O Codex Security caça as brechas que um hacker usaria no seu código e ajuda a fechar. Quinhentas e noventa e nove estrelas.",
+  "legenda": "Em sexto, a OpenAI, que nêo sai do Top dez. O Codex Security caça as brechas que um hacker usaria no seu código e ajuda a fechar. 599 estrelas."
  },
  {
   "id": "f8",
-  "fala": "Quinto, o Sure, outro que não sai do Top dez. É o aplicativo de finanças aberto e gratuito pra você ver pra onde vai cada centavo, sem pagar assinatura. Seiscentas e cinquenta e nove estrelas.",
-  "legenda": "Quinto, o Sure, outro que não sai do Top dez. É o aplicativo de finanças aberto e gratuito pra você ver pra onde vai cada centavo, sem pagar assinatura. 659 estrelas."
+  "fala": "Quinto, o Sure, outro que nêo sai do Top dez. É o aplicativo de finanças aberto e gratuito pra você ver pra onde vai cada centavo, sem pagar assinatura. Seiscentas e cinquenta e nove estrelas.",
+  "legenda": "Quinto, o Sure, outro que nêo sai do Top dez. É o aplicativo de finanças aberto e gratuito pra você ver pra onde vai cada centavo, sem pagar assinatura. 659 estrelas."
  },
  {
   "id": "f9",
@@ -46,8 +46,8 @@
  },
  {
   "id": "f10",
-  "fala": "E agora o pódio. Terceiro, o analista de ações que não sai do Top dez. Uma IA lê notícias e gráficos todo dia e te manda o resumo de graça. Oitocentas e sessenta e sete estrelas.",
-  "legenda": "E agora o pódio. Terceiro, o analista de ações que não sai do Top dez. Uma IA lê notícias e gráficos todo dia e te manda o resumo de graça. 867 estrelas."
+  "fala": "E agora o pódio. Terceiro, o analista de ações que nêo sai do Top dez. Uma IA lê notícias e gráficos todo dia e te manda o resumo de graça. Oitocentas e sessenta e sete estrelas.",
+  "legenda": "E agora o pódio. Terceiro, o analista de ações que nêo sai do Top dez. Uma IA lê notícias e gráficos todo dia e te manda o resumo de graça. 867 estrelas."
  },
  {
   "id": "f11",
@@ -56,12 +56,12 @@
  },
  {
   "id": "f12",
-  "fala": "E o número um, de novo, é do Google. Ninguém derruba. O Modern Web Guidance, que não sai do Top dez, ensina a sua IA a fazer sites do jeito certo de hoje. Mil duzentas e vinte e cinco estrelas.",
-  "legenda": "E o número um, de novo, é do Google. Ninguém derruba. O Modern Web Guidance, que não sai do Top dez, ensina a sua IA a fazer sites do jeito certo de hoje. 1.225 estrelas."
+  "fala": "E o número um, de novo, é do Google. Ninguém derruba. O Modern Web Guidance, que nêo sai do Top dez, ensina a sua IA a fazer sites do jeito certo de hoje. Mil duzentas e vinte e cinco estrelas.",
+  "legenda": "E o número um, de novo, é do Google. Ninguém derruba. O Modern Web Guidance, que nêo sai do Top dez, ensina a sua IA a fazer sites do jeito certo de hoje. 1.225 estrelas."
  },
  {
   "id": "f13",
-  "fala": "E você, deixaria uma IA mexer no seu navegador ou nas suas ações? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais.",
-  "legenda": "E você, deixaria uma IA mexer no seu navegador ou nas suas ações? Conta aqui nos comentários. Tá tudo no ARCKHÉ AI, e amanhã tem mais."
+  "fala": "E você, deixaria uma IA mexer no seu navegador ou nas suas ações? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais.",
+  "legenda": "E você, deixaria uma IA mexer no seu navegador ou nas suas ações? Conta aqui nos comentários. Tá tudo no ARCKHÉ AI, e amanhê tem mais."
  }
 ]

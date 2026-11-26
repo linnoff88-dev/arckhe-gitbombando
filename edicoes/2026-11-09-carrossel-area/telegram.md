@@ -13,7 +13,7 @@ Saiu o carrossel com os agentes de IA que mais crescem no GitHub, do celular que
    https://github.com/ccch1mneyyy/dsh-Go
 4. **wangzan101/Mika** · +725 ⭐ por dia — Um assistente de IA para Android que abre apps, toca, digita e navega na web por você até terminar a tarefa.
    https://github.com/wangzan101/Mika
-5. **KKKKhazix/agent-autoloop** · +692 ⭐ por dia — Um programa que deixa agentes de terminal, como Claude Code e Codex, pegando tarefas sozinhos e só te chama quando precisa de uma decisão.
+5. **KKKKhazix/agent-autoloop** · +692 ⭐ por dia — Um programa que deixa agentes de terminal, como Claude Code e Codex, pegando tarefas sozinhos e só te chama quando precisa de uma decisêo.
    https://github.com/KKKKhazix/agent-autoloop
 6. **rddmwmddr/android-ad-cleaner** · +445 ⭐ por dia — Uma ferramenta que desliga anúncios, notícias em alta e avisos de marketing do sistema de celulares Android chineses, sem root.
    https://github.com/rddmwmddr/android-ad-cleaner

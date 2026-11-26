@@ -1,6 +1,6 @@
 Top 10 do GitHub · 14/11/2026
 
-Google, OpenAI e Alibaba colocaram ferramentas novas para a sua IA programar melhor, e elas dominaram o GitHub hoje. Arrasta para o lado e veja o que cada um dos 10 projetos faz. Quer aprender a usar IA de graça? Os cursos estão no ARCKHÉ AI, direto na internet.
+Google, OpenAI e Alibaba colocaram ferramentas novas para a sua IA programar melhor, e elas dominaram o GitHub hoje. Arrasta para o lado e veja o que cada um dos 10 projetos faz. Quer aprender a usar IA de graça? Os cursos estêo no ARCKHÉ AI, direto na internet.
 
 1. GoogleChrome/modern-web-guidance-src
 2. alibaba/open-code-review

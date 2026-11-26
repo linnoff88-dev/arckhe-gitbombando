@@ -21,7 +21,7 @@ O Sherlock, que acha suas contas em mais de 400 redes só pelo apelido, disparou
    https://github.com/anthropics/claude-quickstarts
 8. **ZhuLinsen/daily_stock_analysis** · +505 ⭐ — Uma IA que analisa ações todo dia, junta notícias e manda o resumo pra você, de graça.
    https://github.com/ZhuLinsen/daily_stock_analysis
-9. **ruvnet/RuView** · +245 ⭐ — Usa o sinal do WiFi pra perceber pessoas, respiração e batimentos, sem câmera nenhuma.
+9. **ruvnet/RuView** · +245 ⭐ — Usa o sinal do WiFi pra perceber pessoas, respiraçêo e batimentos, sem câmera nenhuma.
    https://github.com/ruvnet/RuView
 10. **garrytan/gbrain** · +215 ⭐ — Uma memória pra sua IA guardar fatos com a fonte, que você controla e corrige.
    https://github.com/garrytan/gbrain

@@ -1,8 +1,8 @@
 [
  {
   "id": "f1",
-  "fala": "Hoje o GitHub escolheu um professor. E ele não é gente. Ganhou mais de duas mil estrelas em um único dia.",
-  "legenda": "Hoje o GitHub escolheu um professor. E ele não é gente. Ganhou mais de duas mil estrelas em um único dia."
+  "fala": "Hoje o GitHub escolheu um professor. E ele nêo é gente. Ganhou mais de duas mil estrelas em um único dia.",
+  "legenda": "Hoje o GitHub escolheu um professor. E ele nêo é gente. Ganhou mais de duas mil estrelas em um único dia."
  },
  {
   "id": "f2",
@@ -36,18 +36,18 @@
  },
  {
   "id": "f8",
-  "fala": "Número cinco, e aqui é polêmico. Jailbreaks é uma coleção de textos feitos pra burlar as travas de segurança das IAs. Mil quatrocentas e setenta e sete estrelas. Cuidado: isso pode violar regras e te dar dor de cabeça.",
-  "legenda": "Número cinco, e aqui é polêmico. Jailbreaks é uma coleção de textos feitos pra burlar as travas de segurança das IAs. 1.477 estrelas. Cuidado: isso pode violar regras e te dar dor de cabeça."
+  "fala": "Número cinco, e aqui é polêmico. Jailbreaks é uma coleçêo de textos feitos pra burlar as travas de segurança das IAs. Mil quatrocentas e setenta e sete estrelas. Cuidado: isso pode violar regras e te dar dor de cabeça.",
+  "legenda": "Número cinco, e aqui é polêmico. Jailbreaks é uma coleçêo de textos feitos pra burlar as travas de segurança das IAs. 1.477 estrelas. Cuidado: isso pode violar regras e te dar dor de cabeça."
  },
  {
   "id": "f9",
-  "fala": "Em quarto, LinkSwift. Uma extensão de navegador que pega o link direto pra baixar arquivos de nove serviços chineses de nuvem, sem a enrolação do site. Mil seiscentas e dezesseis estrelas.",
-  "legenda": "Em quarto, LinkSwift. Uma extensão de navegador que pega o link direto pra baixar arquivos de nove serviços chineses de nuvem, sem a enrolação do site. 1.616 estrelas."
+  "fala": "Em quarto, LinkSwift. Uma extensêo de navegador que pega o link direto pra baixar arquivos de nove serviços chineses de nuvem, sem a enrolaçêo do site. Mil seiscentas e dezesseis estrelas.",
+  "legenda": "Em quarto, LinkSwift. Uma extensêo de navegador que pega o link direto pra baixar arquivos de nove serviços chineses de nuvem, sem a enrolaçêo do site. 1.616 estrelas."
  },
  {
   "id": "f10",
-  "fala": "E agora o pódio. Bronze pro Hallmark, da Together AI. Ele obriga a IA a criar sites que não parecem feitos por IA, com cinquenta estilos prontos. Duas mil cento e dez estrelas.",
-  "legenda": "E agora o pódio. Bronze pro Hallmark, da Together AI. Ele obriga a IA a criar sites que não parecem feitos por IA, com cinquenta estilos prontos. 2.110 estrelas."
+  "fala": "E agora o pódio. Bronze pro Hallmark, da Together AI. Ele obriga a IA a criar sites que nêo parecem feitos por IA, com cinquenta estilos prontos. Duas mil cento e dez estrelas.",
+  "legenda": "E agora o pódio. Bronze pro Hallmark, da Together AI. Ele obriga a IA a criar sites que nêo parecem feitos por IA, com cinquenta estilos prontos. 2.110 estrelas."
  },
  {
   "id": "f11",
@@ -61,7 +61,7 @@
  },
  {
   "id": "f13",
-  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais.",
-  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no ARCKHÉ AI, e amanhã tem mais."
+  "fala": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais.",
+  "legenda": "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no ARCKHÉ AI, e amanhê tem mais."
  }
 ]

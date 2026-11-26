@@ -1,6 +1,6 @@
-Top 6 do GitHub · automação e produtividade · 13/11/2026
+Top 6 do GitHub · automaçêo e produtividade · 13/11/2026
 
-Agentes de IA que mexem no celular, conversam com sua equipe e trabalham enquanto você faz outra coisa: esses são os projetos de automação que mais crescem no GitHub. Arrasta o carrossel para ver os seis. E no ARCKHÉ AI está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.
+Agentes de IA que mexem no celular, conversam com sua equipe e trabalham enquanto você faz outra coisa: esses sêo os projetos de automaçêo que mais crescem no GitHub. Arrasta o carrossel para ver os seis. E no ARCKHÉ AI está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.
 
 1. wangzan101/Mika
 2. KKKKhazix/agent-autoloop

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Salva roteiro e devolve erros do portão ao modelo; no máximo duas tentativas."""
+"""Salva roteiro e devolve erros do portêo ao modelo; no máximo duas tentativas."""
 import json
 from pathlib import Path
 import subprocess
@@ -26,10 +26,10 @@ def gerar(pasta, anterior, pedido):
                 return
             erro = r.stdout + r.stderr
         except yaml.YAMLError:
-            erro = 'Resposta não é YAML válido'
+            erro = 'Resposta nêo é YAML válido'
         except ValueError as e:
             erro = str(e)
-        extra = '\n\nCorrija o roteiro anterior abaixo segundo o portão.\n' + texto + '\nErros:\n' + erro[-5000:]
+        extra = '\n\nCorrija o roteiro anterior abaixo segundo o portêo.\n' + texto + '\nErros:\n' + erro[-5000:]
     raise ValueError('Roteiro reprovado após duas tentativas: ' + erro[-1000:])
 
 

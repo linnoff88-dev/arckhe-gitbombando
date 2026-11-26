@@ -1,4 +1,4 @@
-"""Teste de contratos reais do fluxo, sem rede, geração de mídia ou publicação."""
+"""Teste de contratos reais do fluxo, sem rede, geraçêo de mídia ou publicaçêo."""
 import copy
 import importlib.util
 import io
@@ -113,7 +113,7 @@ class ContratosIA(unittest.TestCase):
 
     def test_api_texto_visao_esforco_e_alias_da_chave(self):
         keyfile = self.p/'secrets.env'; keyfile.write_text('nome-com-hifen="chave-simulada"\n')
-        self.cfg['api'].update(autorizada=True, autorizacao='Autorização FICTÍCIA só para teste sem rede',
+        self.cfg['api'].update(autorizada=True, autorizacao='Autorizaçêo FICTÍCIA só para teste sem rede',
                               arquivo_chaves=str(keyfile), chave_nome='nome-com-hifen')
         self.cfg['etapas']['revisao_video'].update(tipo='api', motor='anthropic', esforco='high')
         self.salvar()
@@ -320,7 +320,7 @@ class ContratosIA(unittest.TestCase):
         t = {'capa': {'manchete': 'SEU TRABALHO MAIS LEVE', 'destaque': 'LEVE'},
              'repos': {'teste/projeto': {'gancho': ['ORGANIZE TAREFAS', 'EM UM LUGAR'],
               'o_que_e': 'Um organizador de tarefas que ajuda você a acompanhar o trabalho diário em um único lugar.',
-              'beneficios': [{'icone': 'zap', 'titulo': 'Organização', 'texto': 'Reúna as tarefas do dia para acompanhar o andamento.'},
+              'beneficios': [{'icone': 'zap', 'titulo': 'Organizaçêo', 'texto': 'Reúna as tarefas do dia para acompanhar o andamento.'},
                              {'icone': 'clock', 'titulo': 'Planejamento', 'texto': 'Defina a próxima tarefa e acompanhe suas entregas.'}],
               'fluxo': ['ABRA O PROJETO', 'CRIE A TAREFA', 'ACOMPANHE']}},
              'legenda_abertura': 'Veja os projetos do dia.', 'telegram': 'Aprenda no ARCKHÉ AI.'}

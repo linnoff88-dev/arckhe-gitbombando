@@ -1,6 +1,6 @@
 Top 10 do GitHub · 04/11/2026
 
-A IA já enxerga e usa os programas do seu computador, e esse foi o projeto que mais cresceu hoje no GitHub. Arrasta o carrossel para ver os 10 projetos do dia e o que cada um faz. Para aprender a usar ferramentas assim, os cursos são grátis no ARCKHÉ AI.
+A IA já enxerga e usa os programas do seu computador, e esse foi o projeto que mais cresceu hoje no GitHub. Arrasta o carrossel para ver os 10 projetos do dia e o que cada um faz. Para aprender a usar ferramentas assim, os cursos sêo grátis no ARCKHÉ AI.
 
 1. vercel-labs/agent-desktop — https://github.com/vercel-labs/agent-desktop
 2. NVIDIA/auto-ontology — https://github.com/NVIDIA/auto-ontology

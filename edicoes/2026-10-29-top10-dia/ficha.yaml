@@ -19,7 +19,7 @@ partes:
     desc: "Memória para a IA lembrar o que você fez nas conversas anteriores, sem repetir tudo."
     destaque: "lembrar"
     numero: "459"
-    fala: "Em décimo, Claude Mem. Ele dá memória pra sua IA: ela lembra o que vocês fizeram ontem e você não precisa explicar tudo de novo. Passa de cem mil estrelas e ganhou quatrocentas e cinquenta e nove hoje."
+    fala: "Em décimo, Claude Mem. Ele dá memória pra sua IA: ela lembra o que vocês fizeram ontem e você nêo precisa explicar tudo de novo. Passa de cem mil estrelas e ganhou quatrocentas e cinquenta e nove hoje."
   - etapa: repo
     repo: "Donchitos/Claude-Code-Game-Studios"
     desc: "Transforma a IA num estúdio inteiro de games, com dezenas de agentes em equipe."
@@ -58,16 +58,16 @@ partes:
     fala: "Em quarto, a estreia do dia. OpenMausBot é um app de chat onde você monta o seu próprio time de robôs de IA, com um computador virtual pra eles usarem. Mil cento e noventa estrelas."
   - etapa: repo
     repo: "togg53192-cmd/jailbreaks"
-    desc: "Coleção de textos feitos para burlar as travas de segurança de várias IAs. Polêmico."
+    desc: "Coleçêo de textos feitos para burlar as travas de segurança de várias IAs. Polêmico."
     destaque: "burlar as travas"
     numero: "1.610"
-    fala: "E agora o pódio. O bronze é polêmico: Jailbreaks, uma coleção de textos pra burlar as travas de segurança das IAs. Mil seiscentas e dez estrelas. Cuidado, isso pode violar regras e te dar dor de cabeça."
+    fala: "E agora o pódio. O bronze é polêmico: Jailbreaks, uma coleçêo de textos pra burlar as travas de segurança das IAs. Mil seiscentas e dez estrelas. Cuidado, isso pode violar regras e te dar dor de cabeça."
   - etapa: repo
     repo: "HKUDS/DeepTutor"
     desc: "Professor particular de IA que monta aulas sob medida e acompanha você a vida toda."
     destaque: "sob medida"
     numero: "1.926"
-    fala: "Prata pro DeepTutor, o campeão de ontem. Um professor particular de IA, gratuito, que monta aulas sob medida pra você. Mil novecentas e vinte e seis estrelas."
+    fala: "Prata pro DeepTutor, o campeêo de ontem. Um professor particular de IA, gratuito, que monta aulas sob medida pra você. Mil novecentas e vinte e seis estrelas."
   - etapa: repo
     repo: "pbakaus/impeccable"
     desc: "Ensina a IA a caprichar no visual e a pegar aquele design com cara de robô."
@@ -75,7 +75,7 @@ partes:
     numero: "2.881"
     fala: "E o primeiro lugar é o Impeccable. Ele ensina a sua IA a caprichar no visual e dedura aquele design genérico, com cara de robô. Duas mil oitocentas e oitenta e uma estrelas. Num dia."
   - etapa: comentario
-    fala: "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "Qual desses você vai testar primeiro? Me conta aqui embaixo. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "doze mil seiscentas e quarenta": "12.640"
   "cem mil": "100 mil"
@@ -96,5 +96,5 @@ cta: {a: "QUAL VOCÊ VAI TESTAR? 👇", b: "comenta o número aqui embaixo", com
 club: "aprenda a usar essas IAs de verdade"
 publicar:
   titulo: "Caçador de design de robô ganhou 2.881 estrelas em 1 dia: o Top 10 do GitHub hoje"
-  contexto: "O Top 10 do GitHub de 29/10/2026, do décimo ao primeiro, explicado sem jargão. O Impeccable, que ensina a IA a caprichar no visual e a pegar design com cara de robô, saltou do sexto lugar de ontem para o primeiro, com 2.881 estrelas."
-  telegram: "O que bombou hoje no GitHub: o Impeccable, que ensina a IA a caprichar no visual e dedura design com cara de robô, saiu do sexto lugar de ontem para o primeiro, com 2.881 estrelas em um dia. O professor de IA DeepTutor ficou com a prata. E um alerta: a coleção para burlar as travas das IAs subiu para o bronze."
+  contexto: "O Top 10 do GitHub de 29/10/2026, do décimo ao primeiro, explicado sem jargêo. O Impeccable, que ensina a IA a caprichar no visual e a pegar design com cara de robô, saltou do sexto lugar de ontem para o primeiro, com 2.881 estrelas."
+  telegram: "O que bombou hoje no GitHub: o Impeccable, que ensina a IA a caprichar no visual e dedura design com cara de robô, saiu do sexto lugar de ontem para o primeiro, com 2.881 estrelas em um dia. O professor de IA DeepTutor ficou com a prata. E um alerta: a coleçêo para burlar as travas das IAs subiu para o bronze."

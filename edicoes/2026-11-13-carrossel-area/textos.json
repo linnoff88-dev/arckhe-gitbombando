@@ -33,7 +33,7 @@
     "SEU AGENTE TRABALHA",
     "SEM VOCÊ OLHAR"
    ],
-   "o_que_e": "Uma ferramenta que deixa agentes de terminal, como Claude Code e Codex, trabalhando sozinhos e só chama você quando precisa de uma decisão.",
+   "o_que_e": "Uma ferramenta que deixa agentes de terminal, como Claude Code e Codex, trabalhando sozinhos e só chama você quando precisa de uma decisêo.",
    "beneficios": [
     {
      "icone": "cpu",
@@ -43,7 +43,7 @@
     {
      "icone": "chat",
      "titulo": "Avisa onde você está",
-     "texto": "Manda a pergunta para Slack, Discord ou notificação no computador."
+     "texto": "Manda a pergunta para Slack, Discord ou notificaçêo no computador."
     }
    ],
    "fluxo": [
@@ -61,7 +61,7 @@
    "beneficios": [
     {
      "icone": "shield",
-     "titulo": "Aprovação humana",
+     "titulo": "Aprovaçêo humana",
      "texto": "Ações sensíveis esperam uma pessoa aprovar dentro da própria conversa."
     },
     {
@@ -149,6 +149,6 @@
    ]
   }
  },
- "legenda_abertura": "Agentes de IA que mexem no celular, conversam com sua equipe e trabalham enquanto você faz outra coisa: esses são os projetos de automação que mais crescem no GitHub. Arrasta o carrossel para ver os seis. E no ARCKHÉ AI está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
- "telegram": "Saiu o carrossel com os seis repositórios de automação e produtividade que mais crescem no GitHub, de assistente no celular a navegador feito para IA. Dá uma olhada no post. No ARCKHÉ AI está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
+ "legenda_abertura": "Agentes de IA que mexem no celular, conversam com sua equipe e trabalham enquanto você faz outra coisa: esses sêo os projetos de automaçêo que mais crescem no GitHub. Arrasta o carrossel para ver os seis. E no ARCKHÉ AI está tudo lá, mas você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "telegram": "Saiu o carrossel com os seis repositórios de automaçêo e produtividade que mais crescem no GitHub, de assistente no celular a navegador feito para IA. Dá uma olhada no post. No ARCKHÉ AI está tudo lá, e você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
 }

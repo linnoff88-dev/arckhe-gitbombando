@@ -33,7 +33,7 @@
     "SUA IA FAZ SITES",
     "DO JEITO MODERNO?"
    ],
-   "o_que_e": "Um pacote de habilidades do Google Chrome que ensina a sua IA de programação a montar sites com as práticas atuais da web, sem truques velhos.",
+   "o_que_e": "Um pacote de habilidades do Google Chrome que ensina a sua IA de programaçêo a montar sites com as práticas atuais da web, sem truques velhos.",
    "beneficios": [
     {
      "icone": "globe",
@@ -67,7 +67,7 @@
     "REVISE O PLANO",
     "ANTES DA IA AGIR"
    ],
-   "o_que_e": "Um painel no navegador para você ler, anotar e corrigir os planos e o código da sua IA de programação, mandando o retorno com um clique.",
+   "o_que_e": "Um painel no navegador para você ler, anotar e corrigir os planos e o código da sua IA de programaçêo, mandando o retorno com um clique.",
    "beneficios": [
     {
      "icone": "bot",
@@ -135,7 +135,7 @@
     "SUA IA NO",
     "NAVEGADOR REAL"
    ],
-   "o_que_e": "Uma ferramenta do Google Chrome que deixa a sua IA de programação abrir, controlar e investigar um navegador Chrome de verdade.",
+   "o_que_e": "Uma ferramenta do Google Chrome que deixa a sua IA de programaçêo abrir, controlar e investigar um navegador Chrome de verdade.",
    "beneficios": [
     {
      "icone": "search",
@@ -179,7 +179,7 @@
     {
      "icone": "shield",
      "titulo": "Você decide",
-     "texto": "Não dá sinal de compra: organiza o seu processo e o seu risco."
+     "texto": "Nêo dá sinal de compra: organiza o seu processo e o seu risco."
     }
    ],
    "fluxo": [
@@ -208,17 +208,17 @@
     {
      "icone": "shield",
      "titulo": "Caça falhas de segurança",
-     "texto": "Regras prontas para brechas como injeção de SQL e XSS."
+     "texto": "Regras prontas para brechas como injeçêo de SQL e XSS."
     },
     {
      "icone": "zap",
      "titulo": "Gasta menos",
-     "texto": "Usa bem menos processamento da IA que o Claude Code na revisão."
+     "texto": "Usa bem menos processamento da IA que o Claude Code na revisêo."
     }
    ],
    "fluxo": [
     "LIGA UMA IA",
-    "RODA A REVISÃO",
+    "RODA A REVISêO",
     "VÊ OS ERROS"
    ],
    "print": "prints/6.png",
@@ -247,7 +247,7 @@
     {
      "icone": "globe",
      "titulo": "Tem português",
-     "texto": "A documentação está em vários idiomas, incluindo português."
+     "texto": "A documentaçêo está em vários idiomas, incluindo português."
     }
    ],
    "fluxo": [
@@ -366,7 +366,7 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 10 nomes estão",
+  "titulo_a": "Os 10 nomes estêo",
   "titulo_b": "na legenda.",
   "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"

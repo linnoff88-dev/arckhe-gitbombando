@@ -5,7 +5,7 @@ Saiu o carrossel com os 8 repositórios que mais crescem para rodar IA no seu pr
 [[album:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/01-capa.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/02-1.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/03-2.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/04-3.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/05-4.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/06-5.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/07-6.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/08-7.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/09-8.png|/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-carrossel-area/slides/10-fecho.png]]
 ---
 🔗 **Os links**
-1. **FrigadeHQ/yogurt** · +345 ⭐ por dia — Um aplicativo grátis que grava suas chamadas, transcreve a fala e resume a reunião, com tudo processado no seu computador.
+1. **FrigadeHQ/yogurt** · +345 ⭐ por dia — Um aplicativo grátis que grava suas chamadas, transcreve a fala e resume a reuniêo, com tudo processado no seu computador.
    https://github.com/FrigadeHQ/yogurt
 2. **Edge0-AI/Edge0** · +172 ⭐ por dia — Um programa de código aberto que roda modelos de IA grandes direto no notebook e no celular, lendo partes do modelo do disco.
    https://github.com/Edge0-AI/Edge0

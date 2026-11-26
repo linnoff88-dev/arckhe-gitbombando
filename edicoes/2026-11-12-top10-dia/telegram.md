@@ -11,7 +11,7 @@ O Astryx da Meta segue no topo do GitHub com +2.776 estrelas, e o Sure, app de f
    https://github.com/we-promise/sure
 3. **addyosmani/agent-skills** · +787 ⭐ — Os hábitos de um programador sênior empacotados pra IA seguir sempre, passo a passo.
    https://github.com/addyosmani/agent-skills
-4. **Alishahryar1/free-claude-code** · +636 ⭐ — Promete usar o Claude Code e outros assistentes de programação de graça, pelo terminal.
+4. **Alishahryar1/free-claude-code** · +636 ⭐ — Promete usar o Claude Code e outros assistentes de programaçêo de graça, pelo terminal.
    https://github.com/Alishahryar1/free-claude-code
 5. **pookjw/HermesEnabler** · +390 ⭐ — Libera os mostradores exclusivos da Hermès em qualquer Apple Watch, sem pagar o modelo de luxo.
    https://github.com/pookjw/HermesEnabler

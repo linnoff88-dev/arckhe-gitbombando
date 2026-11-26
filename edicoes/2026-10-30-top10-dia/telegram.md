@@ -1,6 +1,6 @@
 🔥 **Top 10 do dia · 30/10/2026**
 
-Disputa apertada no GitHub hoje: o Impeccable ficou em primeiro com 2.299 estrelas, só 17 à frente do DeepTutor. No bronze, uma coleção polêmica para burlar as travas das IAs, e de surpresa um programa de astrologia chinesa no quinto lugar.
+Disputa apertada no GitHub hoje: o Impeccable ficou em primeiro com 2.299 estrelas, só 17 à frente do DeepTutor. No bronze, uma coleçêo polêmica para burlar as travas das IAs, e de surpresa um programa de astrologia chinesa no quinto lugar.
 
 [[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-10-30-top10-dia/video.mp4]]
 ---
@@ -9,7 +9,7 @@ Disputa apertada no GitHub hoje: o Impeccable ficou em primeiro com 2.299 estrel
    https://github.com/pbakaus/impeccable
 2. **HKUDS/DeepTutor** · +2.282 ⭐ — Professor particular de IA que monta aulas sob medida e acompanha você a vida toda.
    https://github.com/HKUDS/DeepTutor
-3. **togg53192-cmd/jailbreaks** · +2.053 ⭐ — Coleção de textos feitos para burlar as travas de segurança de várias IAs. Polêmico.
+3. **togg53192-cmd/jailbreaks** · +2.053 ⭐ — Coleçêo de textos feitos para burlar as travas de segurança de várias IAs. Polêmico.
    https://github.com/togg53192-cmd/jailbreaks
 4. **obra/superpowers** · +1.255 ⭐ — Kit que ensina a IA a trabalhar com método: planejar, testar e revisar antes de entregar.
    https://github.com/obra/superpowers

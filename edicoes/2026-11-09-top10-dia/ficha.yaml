@@ -8,7 +8,7 @@ gancho:
     - {nome: "github.com/trending", trecho: "sherlock-project/sherlock · 4,294 stars today"}
     - {nome: "github.com/sherlock-project/sherlock", trecho: "Hunt down social media accounts by username across 400+ social networks"}
 abertura:
-  cena: "sala de investigação escura à noite, telas com perfis de redes sociais ligados por fios, só a luz amarela vindo do centro"
+  cena: "sala de investigaçêo escura à noite, telas com perfis de redes sociais ligados por fios, só a luz amarela vindo do centro"
 partes:
   - etapa: gancho
     fala: "Quatro mil pessoas em um único dia correram atrás de um programa que caça as suas contas em mais de quatrocentas redes. Só com o seu apelido."
@@ -23,10 +23,10 @@ partes:
     fala: "Abrindo em décimo, o GBrain, do chefe da Y Combinator. Ele dá à sua IA uma memória que você controla: guarda fatos com a fonte e deixa você corrigir. Duzentas e quinze estrelas."
   - etapa: repo
     repo: "ruvnet/RuView"
-    desc: "Usa o sinal do WiFi pra perceber pessoas, respiração e batimentos, sem câmera nenhuma."
+    desc: "Usa o sinal do WiFi pra perceber pessoas, respiraçêo e batimentos, sem câmera nenhuma."
     destaque: "sem câmera nenhuma"
     numero: "245"
-    fala: "Nono, e esse assusta. O RuView usa o sinal do WiFi da casa pra perceber pessoas atrás da parede, até a respiração, sem câmera nenhuma. É polêmico, cuidado com a privacidade. Duzentas e quarenta e cinco estrelas."
+    fala: "Nono, e esse assusta. O RuView usa o sinal do WiFi da casa pra perceber pessoas atrás da parede, até a respiraçêo, sem câmera nenhuma. É polêmico, cuidado com a privacidade. Duzentas e quarenta e cinco estrelas."
   - etapa: repo
     repo: "ZhuLinsen/daily_stock_analysis"
     desc: "Uma IA que analisa ações todo dia, junta notícias e manda o resumo pra você, de graça."
@@ -56,13 +56,13 @@ partes:
     desc: "Da Anthropic: as receitas oficiais que ensinam tarefas novas à IA."
     destaque: "receitas oficiais"
     numero: "1.052"
-    fala: "Em quarto, a Anthropic de novo. O Skills traz as receitas oficiais que ensinam o Claude a fazer tarefas novas, como planilha e apresentação. Mil e cinquenta e duas estrelas."
+    fala: "Em quarto, a Anthropic de novo. O Skills traz as receitas oficiais que ensinam o Claude a fazer tarefas novas, como planilha e apresentaçêo. Mil e cinquenta e duas estrelas."
   - etapa: repo
     repo: "milind-soni/OpenMausBot"
     desc: "Um time de robôs de IA num app de conversa, com um computador próprio pra trabalhar."
     destaque: "computador próprio"
     numero: "1.589"
-    fala: "E agora o pódio. Em terceiro, o OpenMausBot, que não sai do Top dez. Você conversa com um time de robôs de IA como se fossem contatos, e cada um tem um computador só dele. Mil quinhentas e oitenta e nove estrelas."
+    fala: "E agora o pódio. Em terceiro, o OpenMausBot, que nêo sai do Top dez. Você conversa com um time de robôs de IA como se fossem contatos, e cada um tem um computador só dele. Mil quinhentas e oitenta e nove estrelas."
   - etapa: repo
     repo: "meta/astryx"
     desc: "Da Meta: o kit de telas usado em treze mil apps internos, agora aberto e pronto pra IA."
@@ -76,7 +76,7 @@ partes:
     numero: "4.294"
     fala: "E o número um é o Sherlock. Você digita um apelido e ele acha a pessoa em mais de quatrocentas redes. Ontem era terceiro. Hoje disparou. É polêmico, use só pra se proteger. Quatro mil duzentas e noventa e quatro estrelas."
   - etapa: comentario
-    fala: "Você teria coragem de procurar o seu próprio apelido? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "Você teria coragem de procurar o seu próprio apelido? Conta aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "treze mil duzentas e setenta e sete": "13.277"
   "Duzentas e quinze": "215"

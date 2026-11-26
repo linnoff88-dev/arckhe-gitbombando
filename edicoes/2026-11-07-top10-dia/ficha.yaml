@@ -23,10 +23,10 @@ partes:
     fala: "Abrindo em décimo, o Ruff. Ele revisa programas em Python e arruma a bagunça num piscar de olhos, bem mais rápido que os rivais. Cento e sessenta e nove estrelas."
   - etapa: repo
     repo: "rust-lang/rust"
-    desc: "A linguagem de programação preferida de quem quer programa rápido e que não trava."
-    destaque: "não trava"
+    desc: "A linguagem de programaçêo preferida de quem quer programa rápido e que nêo trava."
+    destaque: "nêo trava"
     numero: "192"
-    fala: "Nono, a própria linguagem Rust. É a preferida de quem quer programa rápido e que não trava. Cento e noventa e duas estrelas."
+    fala: "Nono, a própria linguagem Rust. É a preferida de quem quer programa rápido e que nêo trava. Cento e noventa e duas estrelas."
   - etapa: repo
     repo: "react/react"
     desc: "Criado no Facebook: o kit que monta boa parte dos sites e aplicativos que você usa."
@@ -35,10 +35,10 @@ partes:
     fala: "Em oitavo, o React, criado no Facebook. Boa parte dos sites e aplicativos que você usa hoje é montada com ele. Duzentas e quarenta e oito estrelas."
   - etapa: repo
     repo: "microsoft/vscode"
-    desc: "Da Microsoft: o editor de programação mais usado do planeta, e de graça."
+    desc: "Da Microsoft: o editor de programaçêo mais usado do planeta, e de graça."
     destaque: "de graça"
     numero: "301"
-    fala: "Sétimo, o Visual Studio Code, da Microsoft. É o editor de programação mais usado do planeta, e é de graça. Trezentas e uma estrelas."
+    fala: "Sétimo, o Visual Studio Code, da Microsoft. É o editor de programaçêo mais usado do planeta, e é de graça. Trezentas e uma estrelas."
   - etapa: repo
     repo: "zed-industries/zed"
     desc: "O rival do VS Code: editor super rápido, feito pra várias pessoas e a IA juntas."
@@ -61,13 +61,13 @@ partes:
     desc: "Da NVIDIA: um mapa dos dados da empresa para a IA parar de inventar números."
     destaque: "parar de inventar números"
     numero: "2.015"
-    fala: "E agora o pódio. Em terceiro, a NVIDIA, que ontem era a número um e não sai do Top dez. O Auto Ontology mostra pra IA onde estão os dados, e ela para de inventar números. Duas mil e quinze estrelas."
+    fala: "E agora o pódio. Em terceiro, a NVIDIA, que ontem era a número um e nêo sai do Top dez. O Auto Ontology mostra pra IA onde estêo os dados, e ela para de inventar números. Duas mil e quinze estrelas."
   - etapa: repo
     repo: "mattpocock/skills"
-    desc: "As receitas de um programador veterano para a IA trabalhar com capricho, não no chute."
-    destaque: "não no chute"
+    desc: "As receitas de um programador veterano para a IA trabalhar com capricho, nêo no chute."
+    destaque: "nêo no chute"
     numero: "2.070"
-    fala: "Em segundo, o Skills, que não sai do Top dez: já é a sexta vez. São as receitas de um veterano pra IA trabalhar com capricho, não no chute. Duas mil e setenta estrelas."
+    fala: "Em segundo, o Skills, que nêo sai do Top dez: já é a sexta vez. Sêo as receitas de um veterano pra IA trabalhar com capricho, nêo no chute. Duas mil e setenta estrelas."
   - etapa: repo
     repo: "cloudflare/security-audit-skill"
     desc: "Da Cloudflare: a sua IA vira um auditor que caça falhas de segurança antes dos hackers."
@@ -75,7 +75,7 @@ partes:
     numero: "2.548"
     fala: "E o número um é da Cloudflare. O Security Audit transforma a sua IA num auditor que caça falhas antes dos hackers. Use só no que é seu. Duas mil quinhentas e quarenta e oito estrelas."
   - etapa: comentario
-    fala: "Você deixaria uma IA caçar as falhas do seu sistema? Responde aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "Você deixaria uma IA caçar as falhas do seu sistema? Responde aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "oito mil seiscentas e noventa e oito": "8.698"
   "Cento e sessenta e nove": "169"

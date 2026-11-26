@@ -31,7 +31,7 @@
     "SUA IA MONTA",
     "TELAS ACESSÍVEIS"
    ],
-   "o_que_e": "Uma biblioteca de comportamentos de tela, como foco, seleção e arrastar, para seus agentes de IA criarem interfaces.",
+   "o_que_e": "Uma biblioteca de comportamentos de tela, como foco, seleçêo e arrastar, para seus agentes de IA criarem interfaces.",
    "beneficios": [
     {
      "icone": "code",
@@ -41,7 +41,7 @@
     {
      "icone": "bot",
      "titulo": "O agente escreve",
-     "texto": "Você não precisa aprender o código: seus agentes escrevem por você."
+     "texto": "Você nêo precisa aprender o código: seus agentes escrevem por você."
     }
    ],
    "fluxo": [
@@ -109,7 +109,7 @@
     {
      "icone": "terminal",
      "titulo": "Roda em todo lugar",
-     "texto": "Funciona em Linux, macOS e Windows, com instalação de uma linha."
+     "texto": "Funciona em Linux, macOS e Windows, com instalaçêo de uma linha."
     }
    ],
    "fluxo": [
@@ -138,7 +138,7 @@
     {
      "icone": "shield",
      "titulo": "Pede antes de pagar",
-     "texto": "Por padrão, o Pinky pede sua aprovação antes de qualquer pagamento."
+     "texto": "Por padrêo, o Pinky pede sua aprovaçêo antes de qualquer pagamento."
     },
     {
      "icone": "cpu",
@@ -171,8 +171,8 @@
    "beneficios": [
     {
      "icone": "lock",
-     "titulo": "Seguro por padrão",
-     "texto": "Ações sensíveis esperam a aprovação de uma pessoa no próprio chat."
+     "titulo": "Seguro por padrêo",
+     "texto": "Ações sensíveis esperam a aprovaçêo de uma pessoa no próprio chat."
     },
     {
      "icone": "database",
@@ -235,7 +235,7 @@
     "AGENTE DE CÓDIGO",
     "MAIS BARATO"
    ],
-   "o_que_e": "Uma ferramenta da Microsoft que deixa agentes de programação mais baratos, aprendendo com as sessões que já rodaram no projeto.",
+   "o_que_e": "Uma ferramenta da Microsoft que deixa agentes de programaçêo mais baratos, aprendendo com as sessões que já rodaram no projeto.",
    "beneficios": [
     {
      "icone": "chart",
@@ -245,7 +245,7 @@
     {
      "icone": "brain",
      "titulo": "Lembra o projeto",
-     "texto": "Guarda fatos do projeto, como comandos que funcionam, para não repetir erros."
+     "texto": "Guarda fatos do projeto, como comandos que funcionam, para nêo repetir erros."
     }
    ],
    "fluxo": [
@@ -296,9 +296,9 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 8 nomes estão",
+  "titulo_a": "Os 8 nomes estêo",
   "titulo_b": "na legenda.",
-  "texto": "Busque o nome no GitHub. Salve para testar depois. Amanhã tem outra área, sempre às 18h.",
+  "texto": "Busque o nome no GitHub. Salve para testar depois. Amanhê tem outra área, sempre às 18h.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"
  }
 }

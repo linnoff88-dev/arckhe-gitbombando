@@ -4,4 +4,4 @@
 Telegram ARCKHÉ.DEV: ok (tópico 7597)
 Instagram/TikTok ARCKHÉ.tech (FTD): ok · instagram, tiktok
 12 slides · revisor: aprovado
-🟥 SUGESTÃO: No slide do ag-ui (4/12) o print está quase vazio e apagado; quando o print do README não mostrar conteúdo legível, prefira o cartão automático do GitHub. No slide do paper-orchestra (11/12), o selo de estrelas cobre parte do diagrama; vale ajustar a posição do selo quando o print ocupar o quadro in
+🟥 SUGESTêO: No slide do ag-ui (4/12) o print está quase vazio e apagado; quando o print do README nêo mostrar conteúdo legível, prefira o cartêo automático do GitHub. No slide do paper-orchestra (11/12), o selo de estrelas cobre parte do diagrama; vale ajustar a posiçêo do selo quando o print ocupar o quadro in

@@ -4,7 +4,7 @@
   python3 coleta/retrato.py            (timer gitbombando-retrato, de hora em hora)
 
 É daqui que nasce a curva de estrelas de cada projeto no vídeo: a lista de stargazers da API do GitHub responde 404 desde
-2026, então o próprio gitbombando guarda o total de cada projeto a cada hora. Uma linha por retrato:
+2026, entêo o próprio gitbombando guarda o total de cada projeto a cada hora. Uma linha por retrato:
 {"t": "<ISO UTC>", "e": {"dono/repo": estrelas, ...}}. Projetos que saíram do Trending continuam sendo seguidos por 35 dias.
 """
 import datetime as dt, json, sys

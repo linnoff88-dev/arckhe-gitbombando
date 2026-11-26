@@ -9,7 +9,7 @@
     "SUA IA CAÇA",
     "FALHAS NO CÓDIGO?"
    ],
-   "o_que_e": "Uma habilidade da Cloudflare que transforma o seu assistente de programação num auditor que procura falhas de segurança em seis etapas.",
+   "o_que_e": "Uma habilidade da Cloudflare que transforma o seu assistente de programaçêo num auditor que procura falhas de segurança em seis etapas.",
    "beneficios": [
     {
      "icone": "shield",
@@ -81,7 +81,7 @@
     "PROGRAMAR SEM",
     "ESPERAR O EDITOR"
    ],
-   "o_que_e": "Um editor de programação muito rápido, feito pelos criadores do Atom, em que várias pessoas editam o mesmo código ao mesmo tempo.",
+   "o_que_e": "Um editor de programaçêo muito rápido, feito pelos criadores do Atom, em que várias pessoas editam o mesmo código ao mesmo tempo.",
    "beneficios": [
     {
      "icone": "zap",
@@ -105,7 +105,7 @@
     "SUA IA PROGRAMA",
     "COM CAPRICHO?"
    ],
-   "o_que_e": "Uma coleção de habilidades que um programador veterano usa todo dia para a IA fazer engenharia de verdade, sem programar no chute.",
+   "o_que_e": "Uma coleçêo de habilidades que um programador veterano usa todo dia para a IA fazer engenharia de verdade, sem programar no chute.",
    "beneficios": [
     {
      "icone": "wand",
@@ -115,7 +115,7 @@
     {
      "icone": "terminal",
      "titulo": "Instala em 30 segundos",
-     "texto": "Tem instalação pronta para Claude Code, Codex e GitHub Copilot."
+     "texto": "Tem instalaçêo pronta para Claude Code, Codex e GitHub Copilot."
     }
    ],
    "fluxo": [
@@ -129,7 +129,7 @@
     "SUA IA ENTENDE",
     "A NUVEM DO GOOGLE"
    ],
-   "o_que_e": "Uma coleção oficial do Google de habilidades que ensinam o seu assistente de IA a usar os produtos e a nuvem do Google.",
+   "o_que_e": "Uma coleçêo oficial do Google de habilidades que ensinam o seu assistente de IA a usar os produtos e a nuvem do Google.",
    "beneficios": [
     {
      "icone": "globe",
@@ -153,12 +153,12 @@
     "ENSINE TAREFAS",
     "NOVAS AO CLAUDE"
    ],
-   "o_que_e": "Uma coleção oficial da Anthropic de pastas com instruções e scripts que o Claude carrega para fazer tarefas especiais sempre do mesmo jeito.",
+   "o_que_e": "Uma coleçêo oficial da Anthropic de pastas com instruções e scripts que o Claude carrega para fazer tarefas especiais sempre do mesmo jeito.",
    "beneficios": [
     {
      "icone": "layers",
      "titulo": "Da arte à empresa",
-     "texto": "Tem exemplos de arte, música, design, testes de sites e comunicação."
+     "texto": "Tem exemplos de arte, música, design, testes de sites e comunicaçêo."
     },
     {
      "icone": "folder",
@@ -177,7 +177,7 @@
     "CÓDIGO PYTHON",
     "ARRUMADO NA HORA"
    ],
-   "o_que_e": "Uma ferramenta que revisa e arruma programas em Python, apontando erros e deixando o código no padrão, muito mais rápido que as rivais.",
+   "o_que_e": "Uma ferramenta que revisa e arruma programas em Python, apontando erros e deixando o código no padrêo, muito mais rápido que as rivais.",
    "beneficios": [
     {
      "icone": "zap",
@@ -187,7 +187,7 @@
     {
      "icone": "wand",
      "titulo": "Corrige sozinha",
-     "texto": "Conserta erros comuns, como tirar importações que não são usadas."
+     "texto": "Conserta erros comuns, como tirar importações que nêo sêo usadas."
     }
    ],
    "fluxo": [
@@ -245,6 +245,6 @@
    ]
   }
  },
- "legenda_abertura": "Google, Anthropic e Cloudflare abriram as receitas que ensinam a IA a trabalhar, e todas estão no Top 10 do GitHub de hoje. Arrasta para o lado e veja o que cada projeto faz. Para aprender a usar tudo isso, os cursos grátis estão no ARCKHÉ AI.",
- "telegram": "Saiu o Top 10 do GitHub de hoje: Google, Anthropic e Cloudflare liberaram as receitas que ensinam a IA a trabalhar. Veja no carrossel o que cada projeto faz. Os cursos grátis para aprender a usar estão no ARCKHÉ AI."
+ "legenda_abertura": "Google, Anthropic e Cloudflare abriram as receitas que ensinam a IA a trabalhar, e todas estêo no Top 10 do GitHub de hoje. Arrasta para o lado e veja o que cada projeto faz. Para aprender a usar tudo isso, os cursos grátis estêo no ARCKHÉ AI.",
+ "telegram": "Saiu o Top 10 do GitHub de hoje: Google, Anthropic e Cloudflare liberaram as receitas que ensinam a IA a trabalhar. Veja no carrossel o que cada projeto faz. Os cursos grátis para aprender a usar estêo no ARCKHÉ AI."
 }

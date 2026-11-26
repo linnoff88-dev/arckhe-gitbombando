@@ -13,7 +13,7 @@ O Top 10 da semana no GitHub somou 79.373 estrelas. No topo, o T3 Code, que coma
    https://github.com/D4Vinci/Scrapling
 4. **pbakaus/impeccable** · +7.623 ⭐ — Ensina a IA a caprichar no visual e dedura o design com cara de robô antes de ir pro ar.
    https://github.com/pbakaus/impeccable
-5. **thedotmack/claude-mem** · +7.482 ⭐ — Dá memória à IA: ela lembra o que fez nas conversas anteriores e não começa do zero.
+5. **thedotmack/claude-mem** · +7.482 ⭐ — Dá memória à IA: ela lembra o que fez nas conversas anteriores e nêo começa do zero.
    https://github.com/thedotmack/claude-mem
 6. **milind-soni/OpenMausBot** · +7.077 ⭐ — Seu time de robôs de IA num aplicativo de conversa, cada um com seu próprio computador.
    https://github.com/milind-soni/OpenMausBot

@@ -33,7 +33,7 @@
     "NÚMEROS CERTOS",
     "NA RESPOSTA DA IA"
    ],
-   "o_que_e": "Uma biblioteca da NVIDIA que monta um mapa dos dados da empresa, dizendo onde cada dado está e o que significa, para a IA não errar.",
+   "o_que_e": "Uma biblioteca da NVIDIA que monta um mapa dos dados da empresa, dizendo onde cada dado está e o que significa, para a IA nêo errar.",
    "beneficios": [
     {
      "icone": "database",
@@ -55,7 +55,7 @@
   "D4Vinci/Scrapling": {
    "gancho": [
     "DADOS DE SITES",
-    "SEM COPIAR À MÃO"
+    "SEM COPIAR À MêO"
    ],
    "o_que_e": "Uma ferramenta em Python que coleta dados de sites, de uma página só até o site inteiro, inclusive dos que tentam bloquear robôs.",
    "beneficios": [
@@ -81,7 +81,7 @@
     "UMA FOTO GRAVADA",
     "NO SEU CD?"
    ],
-   "o_que_e": "Um programa que transforma uma imagem em dados de gravação, e o desenho aparece a olho nu na superfície de CDs, DVDs e Blu-ray.",
+   "o_que_e": "Um programa que transforma uma imagem em dados de gravaçêo, e o desenho aparece a olho nu na superfície de CDs, DVDs e Blu-ray.",
    "beneficios": [
     {
      "icone": "image",
@@ -91,7 +91,7 @@
     {
      "icone": "download",
      "titulo": "Pronto no Windows",
-     "texto": "No Windows é baixar e abrir; Linux e Mac têm versão de terminal."
+     "texto": "No Windows é baixar e abrir; Linux e Mac têm versêo de terminal."
     }
    ],
    "fluxo": [
@@ -105,7 +105,7 @@
     "A IA PROGRAMA",
     "COMO UM VETERANO"
    ],
-   "o_que_e": "Uma coleção de habilidades que um programador experiente usa todo dia para guiar a IA, pequenas e fáceis de adaptar.",
+   "o_que_e": "Uma coleçêo de habilidades que um programador experiente usa todo dia para guiar a IA, pequenas e fáceis de adaptar.",
    "beneficios": [
     {
      "icone": "wand",
@@ -129,7 +129,7 @@
     "A IA LEMBRA",
     "DA ÚLTIMA CONVERSA"
    ],
-   "o_que_e": "Um complemento para o Claude Code e outros assistentes que guarda o que a IA fez em cada sessão e traz de volta nas próximas.",
+   "o_que_e": "Um complemento para o Claude Code e outros assistentes que guarda o que a IA fez em cada sessêo e traz de volta nas próximas.",
    "beneficios": [
     {
      "icone": "brain",
@@ -158,7 +158,7 @@
     {
      "icone": "lock",
      "titulo": "Sem conta nem chave",
-     "texto": "Não pede conta, senha de acesso nem plano pago para liberar recursos."
+     "texto": "Nêo pede conta, senha de acesso nem plano pago para liberar recursos."
     },
     {
      "icone": "terminal",
@@ -177,7 +177,7 @@
     "A IA PLANEJA",
     "ANTES DE PROGRAMAR"
    ],
-   "o_que_e": "Um kit do próprio GitHub com roteiros prontos para a IA de programação planejar, corrigir erros e avaliar ideias passo a passo.",
+   "o_que_e": "Um kit do próprio GitHub com roteiros prontos para a IA de programaçêo planejar, corrigir erros e avaliar ideias passo a passo.",
    "beneficios": [
     {
      "icone": "layers",
@@ -187,7 +187,7 @@
     {
      "icone": "folder",
      "titulo": "Tudo documentado",
-     "texto": "Cada etapa deixa registro: o plano, a causa do erro e a verificação."
+     "texto": "Cada etapa deixa registro: o plano, a causa do erro e a verificaçêo."
     }
    ],
    "fluxo": [
@@ -206,7 +206,7 @@
     {
      "icone": "wand",
      "titulo": "Do tema ao vídeo",
-     "texto": "Roteiro, cenas, legenda e música de fundo num vídeo em alta definição."
+     "texto": "Roteiro, cenas, legenda e música de fundo num vídeo em alta definiçêo."
     },
     {
      "icone": "video",
@@ -245,6 +245,6 @@
    ]
   }
  },
- "legenda_abertura": "A IA já enxerga e usa os programas do seu computador, e esse foi o projeto que mais cresceu hoje no GitHub. Arrasta o carrossel para ver os 10 projetos do dia e o que cada um faz. Para aprender a usar ferramentas assim, os cursos são grátis no ARCKHÉ AI.",
+ "legenda_abertura": "A IA já enxerga e usa os programas do seu computador, e esse foi o projeto que mais cresceu hoje no GitHub. Arrasta o carrossel para ver os 10 projetos do dia e o que cada um faz. Para aprender a usar ferramentas assim, os cursos sêo grátis no ARCKHÉ AI.",
  "telegram": "Saiu o Top 10 do dia no GitHub: IA que usa os programas do computador, memória para o Claude Code, vídeo curto a partir de um tema e mais. Veja o carrossel com o que cada projeto faz. Cursos grátis de IA no ARCKHÉ AI."
 }

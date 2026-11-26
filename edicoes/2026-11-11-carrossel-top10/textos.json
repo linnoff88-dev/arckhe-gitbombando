@@ -62,12 +62,12 @@
     {
      "icone": "chart",
      "titulo": "Vários mercados",
-     "texto": "Ações da China, Hong Kong, EUA, Japão, Coreia, Taiwan e fundos de índice."
+     "texto": "Ações da China, Hong Kong, EUA, Japêo, Coreia, Taiwan e fundos de índice."
     },
     {
      "icone": "chat",
      "titulo": "Aviso no Telegram",
-     "texto": "Manda o painel de decisão por Telegram, Discord, Slack ou e-mail."
+     "texto": "Manda o painel de decisêo por Telegram, Discord, Slack ou e-mail."
     }
    ],
    "fluxo": [
@@ -139,7 +139,7 @@
     {
      "icone": "download",
      "titulo": "Instala pela loja",
-     "texto": "Entra pelo HACS ou pela loja do Home Assistant, em todo tipo de instalação."
+     "texto": "Entra pelo HACS ou pela loja do Home Assistant, em todo tipo de instalaçêo."
     }
    ],
    "fluxo": [
@@ -201,12 +201,12 @@
     "APRENDA ALGORITMOS",
     "LENDO O CÓDIGO"
    ],
-   "o_que_e": "Uma coleção aberta com os algoritmos clássicos da programação, como busca e ordenação, todos escritos em Java para estudar.",
+   "o_que_e": "Uma coleçêo aberta com os algoritmos clássicos da programaçêo, como busca e ordenaçêo, todos escritos em Java para estudar.",
    "beneficios": [
     {
      "icone": "brain",
      "titulo": "Feito para estudar",
-     "texto": "O próprio projeto avisa: o foco é aprender, não a velocidade máxima."
+     "texto": "O próprio projeto avisa: o foco é aprender, nêo a velocidade máxima."
     },
     {
      "icone": "globe",
@@ -225,12 +225,12 @@
     "FALHAS NO CÓDIGO?",
     "A IA ACHA E CORRIGE"
    ],
-   "o_que_e": "Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confere se são reais e ajuda você a corrigir.",
+   "o_que_e": "Uma ferramenta da OpenAI que procura falhas de segurança no seu código, confere se sêo reais e ajuda você a corrigir.",
    "beneficios": [
     {
      "icone": "shield",
      "titulo": "Confere e corrige",
-     "texto": "Valida cada falha achada, gera a correção e confirma se ficou certa."
+     "texto": "Valida cada falha achada, gera a correçêo e confirma se ficou certa."
     },
     {
      "icone": "link",
@@ -246,5 +246,5 @@
   }
  },
  "legenda_abertura": "Meta, OpenAI e Google Chrome abriram projetos novos e o GitHub inteiro foi atrás. Arrasta para o lado e veja os 10 que mais ganharam estrelas hoje, explicados em português simples. Quer aprender a usar IA de graça? Está tudo no ARCKHÉ AI.",
- "telegram": "Saiu o Top 10 do dia no GitHub: Meta, OpenAI e Google Chrome no meio dos projetos que mais cresceram hoje. Passa o carrossel para ver o que cada um faz e como se usa. Os cursos grátis de IA estão no ARCKHÉ AI."
+ "telegram": "Saiu o Top 10 do dia no GitHub: Meta, OpenAI e Google Chrome no meio dos projetos que mais cresceram hoje. Passa o carrossel para ver o que cada um faz e como se usa. Os cursos grátis de IA estêo no ARCKHÉ AI."
 }

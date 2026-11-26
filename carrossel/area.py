@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Coleta do carrossel "Top da área": os repositórios que mais crescem numa área (uma área por dia da semana).
 
-uso: python3 carrossel/area.py <pasta-da-edição> [AAAA-MM-DD]
+uso: python3 carrossel/area.py <pasta-da-ediçêo> [AAAA-MM-DD]
 grava <pasta>/pesquisa/area.json. Só a API do GitHub (busca por tópico, via `gh api`).
 
 Critério: repositórios criados nos últimos 120 dias (se faltar, 365), com atividade nas últimas 2 semanas,
-ordenados pelas estrelas por dia desde a criação. Ficam de fora os que já saíram nessa área nas últimas 8 semanas
-(historico/carrossel-area.jsonl), senão os gigantes aparecem toda semana.
+ordenados pelas estrelas por dia desde a criaçêo. Ficam de fora os que já saíram nessa área nas últimas 8 semanas
+(historico/carrossel-area.jsonl), senêo os gigantes aparecem toda semana.
 """
 import base64
 import datetime as dt
@@ -23,7 +23,7 @@ sys.path.insert(0, str(R))
 from auto.ia import executar as executar_ia
 HIST = R / "historico/carrossel-area.jsonl"
 QTD = 8
-# conteúdo adulto/sem filtro não entra (revisor reprovou em 04/11/2026)
+# conteúdo adulto/sem filtro nêo entra (revisor reprovou em 04/11/2026)
 IMPROPRIO = re.compile(r"nsfw|uncensor|adult|porn|hentai|nude|nudify|undress|18\+|xxx|deepnude|jailbreak|sex", re.I)
 
 # 1 = segunda … 7 = domingo (Nei, 04/11/2026: "um por dia, pegando assunto e vendo os melhores de cada um")
@@ -36,7 +36,7 @@ AREAS = {
         "topicos": ["video-generation", "text-to-video", "image-generation", "text-to-speech", "comfyui", "video-editing"]},
     4: {"chave": "seguranca", "nome": "SEGURANÇA", "curto": "segurança digital",
         "topicos": ["security", "cybersecurity", "pentesting", "security-tools", "osint", "red-team"]},
-    5: {"chave": "automacao", "nome": "AUTOMAÇÃO", "curto": "automação e produtividade",
+    5: {"chave": "automacao", "nome": "AUTOMAÇêO", "curto": "automaçêo e produtividade",
         "topicos": ["automation", "workflow-automation", "productivity", "self-hosted", "browser-automation", "rpa"]},
     6: {"chave": "dev-web", "nome": "DEV WEB E APPS", "curto": "desenvolvimento web e apps",
         "topicos": ["web-development", "nextjs", "react", "frontend", "fullstack", "mobile-app"]},
@@ -98,11 +98,11 @@ def no_tema(area, itens, n=16, pasta=None):
     import os
     cand = [{"nome": it["nome"], "descricao": it["descricao_en"][:200], "topicos": it["topicos"][:10]} for it in itens[:n]]
     pedido = (f"Tema da lista: {area['curto']} ({area['nome']}). Para cada repositório abaixo, decida se ele É sobre esse tema "
-              "(o propósito principal do projeto, não só uma etiqueta ou um recurso secundário). Na dúvida, fica.\n"
+              "(o propósito principal do projeto, nêo só uma etiqueta ou um recurso secundário). Na dúvida, fica.\n"
               f"{json.dumps(cand, ensure_ascii=False)}\n"
               'Responda APENAS uma linha JSON, sem crase: {"fora": ["dono/repo", ...], "motivo": {"dono/repo": "frase curta"}}')
     try:
-        # O chamador fornece a pasta para registrar a configuração usada na edição.
+        # O chamador fornece a pasta para registrar a configuraçêo usada na ediçêo.
         resposta = executar_ia("carrossel_filtro", pedido, pasta or R / "auto/logs")
         j = json.loads(re.search(r"\{.*\}", resposta, re.S).group(0))
         fora = set(j.get("fora") or [])

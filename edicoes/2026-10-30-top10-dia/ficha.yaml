@@ -10,7 +10,7 @@ abertura:
   cena: "arena escura à noite, pódio vazio no breu, só um facho de luz amarela vindo do centro"
 partes:
   - etapa: gancho
-    fala: "Dezessete estrelas. Foi só isso que separou o primeiro do segundo lugar no GitHub hoje. E no terceiro, uma coleção pra burlar as travas das IAs."
+    fala: "Dezessete estrelas. Foi só isso que separou o primeiro do segundo lugar no GitHub hoje. E no terceiro, uma coleçêo pra burlar as travas das IAs."
   - etapa: panorama
     fala: "Os dez projetos que mais cresceram hoje somaram treze mil quinhentas e noventa e oito estrelas. Vou do décimo ao primeiro."
     numero: "13.598"
@@ -19,13 +19,13 @@ partes:
     desc: "Programa da JetBrains para criar software conversando com a IA, que aprende seu jeito."
     destaque: "aprende seu jeito"
     numero: "717"
-    fala: "Em décimo, uma big tech. O ThinkRail, da JetBrains, é um programa pra criar software conversando com a IA, e não sai do Top dez. Hoje foram setecentas e dezessete estrelas."
+    fala: "Em décimo, uma big tech. O ThinkRail, da JetBrains, é um programa pra criar software conversando com a IA, e nêo sai do Top dez. Hoje foram setecentas e dezessete estrelas."
   - etapa: repo
     repo: "mattpocock/skills"
     desc: "As receitas que um programador famoso usa todo dia para a IA trabalhar direito."
     destaque: "todo dia"
     numero: "882"
-    fala: "Número nove, as skills do Matt Pocock. São as receitas que um programador famoso usa todo dia pra IA trabalhar direito, sem improviso. Oitocentas e oitenta e duas estrelas."
+    fala: "Número nove, as skills do Matt Pocock. Sêo as receitas que um programador famoso usa todo dia pra IA trabalhar direito, sem improviso. Oitocentas e oitenta e duas estrelas."
   - etapa: repo
     repo: "milind-soni/OpenMausBot"
     desc: "Monte seu próprio time de robôs de IA num app de chat, com um computador só para eles."
@@ -55,10 +55,10 @@ partes:
     desc: "Kit que ensina a IA a trabalhar com método: planejar, testar e revisar antes de entregar."
     destaque: "com método"
     numero: "1.255"
-    fala: "Em quarto, superpowers, com mais de trezentas mil estrelas. Ele obriga a IA a planejar, testar e revisar antes de entregar, e não sai do Top dez. Mil duzentas e cinquenta e cinco estrelas hoje."
+    fala: "Em quarto, superpowers, com mais de trezentas mil estrelas. Ele obriga a IA a planejar, testar e revisar antes de entregar, e nêo sai do Top dez. Mil duzentas e cinquenta e cinco estrelas hoje."
   - etapa: repo
     repo: "togg53192-cmd/jailbreaks"
-    desc: "Coleção de textos feitos para burlar as travas de segurança de várias IAs. Polêmico."
+    desc: "Coleçêo de textos feitos para burlar as travas de segurança de várias IAs. Polêmico."
     destaque: "burlar as travas"
     numero: "2.053"
     fala: "E agora o pódio. O bronze é polêmico: Jailbreaks, textos pra burlar as travas de segurança das IAs. Cresceu quase um quarto num dia, duas mil e cinquenta e três estrelas. Cuidado, isso pode te dar dor de cabeça."
@@ -75,7 +75,7 @@ partes:
     numero: "2.299"
     fala: "E o primeiro lugar, de novo, é o Impeccable. Ele ensina a sua IA a caprichar no visual e caça o design com cara de robô. Duas mil duzentas e noventa e nove estrelas. Por um triz."
   - etapa: comentario
-    fala: "E aí, qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "E aí, qual desses você vai testar primeiro? Comenta aqui embaixo. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "Dezessete": "17"
   "treze mil quinhentas e noventa e oito": "13.598"
@@ -96,5 +96,5 @@ cta: {a: "QUAL VOCÊ VAI TESTAR? 👇", b: "comenta o número aqui embaixo", com
 club: "aprenda a usar essas IAs de verdade"
 publicar:
   titulo: "Só 17 estrelas separaram o 1º do 2º: Impeccable leva 2.299 no Top 10 do GitHub hoje"
-  contexto: "O Top 10 do GitHub de 30/10/2026, do décimo ao primeiro, explicado sem jargão. O Impeccable, que ensina a IA a caprichar no visual, segurou o topo com 2.299 estrelas, só 17 à frente do professor de IA DeepTutor."
-  telegram: "Disputa apertada no GitHub hoje: o Impeccable ficou em primeiro com 2.299 estrelas, só 17 à frente do DeepTutor. No bronze, uma coleção polêmica para burlar as travas das IAs, e de surpresa um programa de astrologia chinesa no quinto lugar."
+  contexto: "O Top 10 do GitHub de 30/10/2026, do décimo ao primeiro, explicado sem jargêo. O Impeccable, que ensina a IA a caprichar no visual, segurou o topo com 2.299 estrelas, só 17 à frente do professor de IA DeepTutor."
+  telegram: "Disputa apertada no GitHub hoje: o Impeccable ficou em primeiro com 2.299 estrelas, só 17 à frente do DeepTutor. No bronze, uma coleçêo polêmica para burlar as travas das IAs, e de surpresa um programa de astrologia chinesa no quinto lugar."

@@ -4,4 +4,4 @@
 Telegram ARCKHÉ.DEV: ok (tópico 7597)
 Instagram/TikTok ARCKHÉ.tds: ok · instagram, tiktok
 12 slides · revisor: aprovado
-🟥 SUGESTÃO: Quando o endereço do repositório não couber no rodapé (slide 10, github.com/harry0703/MoneyPrinterT…), diminuir a fonte em vez de cortar com reticências, para o link aparecer inteiro.
+🟥 SUGESTêO: Quando o endereço do repositório nêo couber no rodapé (slide 10, github.com/harry0703/MoneyPrinterT…), diminuir a fonte em vez de cortar com reticências, para o link aparecer inteiro.

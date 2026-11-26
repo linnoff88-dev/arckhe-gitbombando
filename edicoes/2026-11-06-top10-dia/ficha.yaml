@@ -26,13 +26,13 @@ partes:
     desc: "Separa o trabalho de vários robôs de IA no mesmo projeto, cada um no seu canto."
     destaque: "cada um no seu canto"
     numero: "546"
-    fala: "Nono, o Worktrunk, que não sai do Top dez. Você solta vários robôs de IA no mesmo projeto e nenhum atropela o outro. Quinhentas e quarenta e seis estrelas."
+    fala: "Nono, o Worktrunk, que nêo sai do Top dez. Você solta vários robôs de IA no mesmo projeto e nenhum atropela o outro. Quinhentas e quarenta e seis estrelas."
   - etapa: repo
     repo: "garrytan/gstack"
     desc: "O kit do chefe da Y Combinator: a IA vira uma equipe inteira, do chefe ao testador."
     destaque: "equipe inteira"
     numero: "612"
-    fala: "Em oitavo, o gstack, do chefão da maior aceleradora de startups do mundo. Ele transforma a sua IA numa empresa inteira: diretor, designer e testador. Seiscentas e doze estrelas."
+    fala: "Em oitavo, o gstack, do chefêo da maior aceleradora de startups do mundo. Ele transforma a sua IA numa empresa inteira: diretor, designer e testador. Seiscentas e doze estrelas."
   - etapa: repo
     repo: "scenario-labs/skills"
     desc: "Ensina a IA a criar imagem, vídeo, som e 3D, e mostra o preço antes de gastar."
@@ -50,17 +50,17 @@ partes:
     desc: "Desenha uma imagem visível na face de CDs, DVDs e Blu-ray usando um gravador comum."
     destaque: "imagem visível"
     numero: "984"
-    fala: "Número cinco, o mais curioso, e ele não sai do Top dez. O Disc Image Studio usa o gravador comum pra desenhar uma foto de verdade num CD ou DVD. Novecentas e oitenta e quatro estrelas."
+    fala: "Número cinco, o mais curioso, e ele nêo sai do Top dez. O Disc Image Studio usa o gravador comum pra desenhar uma foto de verdade num CD ou DVD. Novecentas e oitenta e quatro estrelas."
   - etapa: repo
     repo: "D4Vinci/Scrapling"
-    desc: "Robô que puxa informação de qualquer site, até dos que bloqueiam. Respeite as regras."
+    desc: "Robô que puxa informaçêo de qualquer site, até dos que bloqueiam. Respeite as regras."
     destaque: "qualquer site"
     numero: "1.655"
-    fala: "Em quarto, o Scrapling, outro fixo da lista. Um robô que copia informação de qualquer site, até dos que tentam bloquear. Isso é polêmico, cuidado. Mil seiscentas e cinquenta e cinco estrelas."
+    fala: "Em quarto, o Scrapling, outro fixo da lista. Um robô que copia informaçêo de qualquer site, até dos que tentam bloquear. Isso é polêmico, cuidado. Mil seiscentas e cinquenta e cinco estrelas."
   - etapa: repo
     repo: "mattpocock/skills"
-    desc: "As receitas de um programador veterano para a IA trabalhar com capricho, não no chute."
-    destaque: "não no chute"
+    desc: "As receitas de um programador veterano para a IA trabalhar com capricho, nêo no chute."
+    destaque: "nêo no chute"
     numero: "2.071"
     fala: "E agora o pódio. Em terceiro, o Skills, que já está no Top dez pela quinta vez. As receitas de um veterano pra IA trabalhar com capricho. Duas mil e setenta e uma estrelas."
   - etapa: repo
@@ -74,9 +74,9 @@ partes:
     desc: "Da NVIDIA: um mapa dos dados da empresa para a IA parar de inventar números."
     destaque: "parar de inventar números"
     numero: "2.679"
-    fala: "E o número um é da NVIDIA. O Auto Ontology. Ele mostra pra IA onde estão os dados da empresa, e ela para de inventar números. Duas mil seiscentas e setenta e nove estrelas."
+    fala: "E o número um é da NVIDIA. O Auto Ontology. Ele mostra pra IA onde estêo os dados da empresa, e ela para de inventar números. Duas mil seiscentas e setenta e nove estrelas."
   - etapa: comentario
-    fala: "Você confia nos números que a IA te dá? Responde aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais."
+    fala: "Você confia nos números que a IA te dá? Responde aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais."
 trocas:
   "doze mil quatrocentas e seis": "12.406"
   "Duzentas e quarenta": "240"
@@ -96,4 +96,4 @@ club: "aprenda a usar essas IAs de verdade"
 publicar:
   titulo: "NVIDIA derruba a Vercel e vira #1 do GitHub com +2.679 estrelas em um dia"
   contexto: "Top 10 do GitHub de 06/11/2026, do décimo ao primeiro, com os projetos que mais ganharam estrelas no dia. O Auto Ontology, da NVIDIA, assume o primeiro lugar com 2.679 estrelas e tira o Agent Desktop, da Vercel, do topo depois de dois dias."
-  telegram: "A NVIDIA tomou o topo do GitHub: o Auto Ontology, que ajuda a IA a parar de inventar números da empresa, ganhou +2.679 estrelas e cresceu quase 50% num dia. O Agent Desktop, da Vercel, caiu para segundo depois de dois dias liderando. E o Skills, o Scrapling e o Floci não saem do Top 10."
+  telegram: "A NVIDIA tomou o topo do GitHub: o Auto Ontology, que ajuda a IA a parar de inventar números da empresa, ganhou +2.679 estrelas e cresceu quase 50% num dia. O Agent Desktop, da Vercel, caiu para segundo depois de dois dias liderando. E o Skills, o Scrapling e o Floci nêo saem do Top 10."

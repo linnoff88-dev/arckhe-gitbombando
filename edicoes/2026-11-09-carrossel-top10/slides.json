@@ -135,7 +135,7 @@
     "ENSINE UMA TAREFA",
     "AO CLAUDE."
    ],
-   "o_que_e": "Uma coleção oficial da Anthropic de skills: pastas com instruções e scripts que o Claude carrega para fazer tarefas sempre do mesmo jeito.",
+   "o_que_e": "Uma coleçêo oficial da Anthropic de skills: pastas com instruções e scripts que o Claude carrega para fazer tarefas sempre do mesmo jeito.",
    "beneficios": [
     {
      "icone": "folder",
@@ -144,7 +144,7 @@
     },
     {
      "icone": "wand",
-     "titulo": "Repete o seu padrão",
+     "titulo": "Repete o seu padrêo",
      "texto": "Documentos com a marca da empresa, análises e tarefas pessoais no automático."
     }
    ],
@@ -174,7 +174,7 @@
     {
      "icone": "globe",
      "titulo": "Lê a página em texto",
-     "texto": "Cada botão ou campo ganha um código curto para a IA saber onde agir."
+     "texto": "Cada botêo ou campo ganha um código curto para a IA saber onde agir."
     },
     {
      "icone": "terminal",
@@ -208,12 +208,12 @@
     {
      "icone": "zap",
      "titulo": "Rápido e preciso",
-     "texto": "Feito para pesquisa em robótica, biomecânica, animação e aprendizado de máquina."
+     "texto": "Feito para pesquisa em robótica, biomecânica, animaçêo e aprendizado de máquina."
     },
     {
      "icone": "code",
      "titulo": "Roda com Python",
-     "texto": "Tem ligação com Python, plugin para Unity e visualização no navegador."
+     "texto": "Tem ligaçêo com Python, plugin para Unity e visualizaçêo no navegador."
     }
    ],
    "fluxo": [
@@ -237,7 +237,7 @@
     "SEU APP COM CLAUDE",
     "JÁ COMEÇADO."
    ],
-   "o_que_e": "Uma coleção oficial da Anthropic de projetos prontos para você começar um app com o Claude, como atendimento ao cliente e analista financeiro.",
+   "o_que_e": "Uma coleçêo oficial da Anthropic de projetos prontos para você começar um app com o Claude, como atendimento ao cliente e analista financeiro.",
    "beneficios": [
     {
      "icone": "chat",
@@ -247,7 +247,7 @@
     {
      "icone": "cpu",
      "titulo": "IA que usa o computador",
-     "texto": "Uma demonstração em que o Claude controla um computador de mesa."
+     "texto": "Uma demonstraçêo em que o Claude controla um computador de mesa."
     }
    ],
    "fluxo": [
@@ -271,12 +271,12 @@
     "SUAS AÇÕES",
     "ANALISADAS TODO DIA."
    ],
-   "o_que_e": "Um sistema que usa um modelo de IA para analisar as ações que você escolhe, junta cotações e notícias e manda um painel de decisão todo dia.",
+   "o_que_e": "Um sistema que usa um modelo de IA para analisar as ações que você escolhe, junta cotações e notícias e manda um painel de decisêo todo dia.",
    "beneficios": [
     {
      "icone": "chart",
      "titulo": "Vários mercados",
-     "texto": "Cobre bolsas da China, Hong Kong, EUA, Japão, Coreia, Taiwan e fundos ETF."
+     "texto": "Cobre bolsas da China, Hong Kong, EUA, Japêo, Coreia, Taiwan e fundos ETF."
     },
     {
      "icone": "clock",
@@ -305,7 +305,7 @@
     "O WI-FI ENXERGA",
     "ATRÁS DA PAREDE?"
    ],
-   "o_que_e": "Um sistema que usa o sinal comum do Wi-Fi para perceber pessoas, respiração, batimentos e movimento num cômodo, sem nenhuma câmera.",
+   "o_que_e": "Um sistema que usa o sinal comum do Wi-Fi para perceber pessoas, respiraçêo, batimentos e movimento num cômodo, sem nenhuma câmera.",
    "beneficios": [
     {
      "icone": "shield",
@@ -339,7 +339,7 @@
     "MEMÓRIA PARA A IA",
     "QUE VOCÊ CONTROLA."
    ],
-   "o_que_e": "Uma memória para o agente de IA que você já usa: guarda fatos com a fonte, aceita correção e vale para vários agentes ao mesmo tempo.",
+   "o_que_e": "Uma memória para o agente de IA que você já usa: guarda fatos com a fonte, aceita correçêo e vale para vários agentes ao mesmo tempo.",
    "beneficios": [
     {
      "icone": "database",
@@ -349,7 +349,7 @@
     {
      "icone": "lock",
      "titulo": "Grátis no seu servidor",
-     "texto": "Código aberto para hospedar você mesmo; a versão hospedada é opcional."
+     "texto": "Código aberto para hospedar você mesmo; a versêo hospedada é opcional."
     }
    ],
    "fluxo": [
@@ -366,7 +366,7 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 10 links estão",
+  "titulo_a": "Os 10 links estêo",
   "titulo_b": "na legenda.",
   "texto": "Salve este post para testar com calma e mande para quem vive de tecnologia.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tds</b>: <b>11h</b> vídeo · <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"

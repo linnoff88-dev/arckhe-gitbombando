@@ -9,7 +9,7 @@
     "IA QUE PERGUNTA",
     "ANTES DE PROGRAMAR"
    ],
-   "o_que_e": "Um conjunto de habilidades que ensina seu assistente de programação a perguntar, planejar e só depois escrever o código.",
+   "o_que_e": "Um conjunto de habilidades que ensina seu assistente de programaçêo a perguntar, planejar e só depois escrever o código.",
    "beneficios": [
     {
      "icone": "brain",
@@ -57,7 +57,7 @@
     "IA DENTRO",
     "DO SEU APLICATIVO"
    ],
-   "o_que_e": "Um padrão aberto que define como assistentes de IA conversam com aplicativos, para levar o mesmo agente a vários lugares.",
+   "o_que_e": "Um padrêo aberto que define como assistentes de IA conversam com aplicativos, para levar o mesmo agente a vários lugares.",
    "beneficios": [
     {
      "icone": "globe",
@@ -81,7 +81,7 @@
     "CAÇAR FALHAS",
     "COM O CLAUDE?"
    ],
-   "o_que_e": "Um pacote de habilidades para o Claude Code que o faz agir como um caçador de falhas de segurança. Use só com permissão.",
+   "o_que_e": "Um pacote de habilidades para o Claude Code que o faz agir como um caçador de falhas de segurança. Use só com permissêo.",
    "beneficios": [
     {
      "icone": "shield",
@@ -102,10 +102,10 @@
   },
   "alibaba/open-code-review": {
    "gancho": [
-    "REVISÃO DE CÓDIGO",
+    "REVISêO DE CÓDIGO",
     "FEITA PELA IA"
    ],
-   "o_que_e": "Um programa de terminal que lê as mudanças no seu código e deixa comentários de revisão linha por linha, usando IA.",
+   "o_que_e": "Um programa de terminal que lê as mudanças no seu código e deixa comentários de revisêo linha por linha, usando IA.",
    "beneficios": [
     {
      "icone": "shield",
@@ -129,7 +129,7 @@
     "MÉTODO E MEMÓRIA",
     "PRO SEU AGENTE"
    ],
-   "o_que_e": "Um conjunto de habilidades, memória e segurança para assistentes de programação como Claude Code, Codex e Cursor.",
+   "o_que_e": "Um conjunto de habilidades, memória e segurança para assistentes de programaçêo como Claude Code, Codex e Cursor.",
    "beneficios": [
     {
      "icone": "layers",
@@ -139,7 +139,7 @@
     {
      "icone": "download",
      "titulo": "Grátis e aberto",
-     "texto": "Licença MIT; só a versão paga cobre repositórios privados."
+     "texto": "Licença MIT; só a versêo paga cobre repositórios privados."
     }
    ],
    "fluxo": [
@@ -163,7 +163,7 @@
     {
      "icone": "code",
      "titulo": "Revisa o código",
-     "texto": "Revise mudanças locais ou pedidos de alteração no GitHub."
+     "texto": "Revise mudanças locais ou pedidos de alteraçêo no GitHub."
     }
    ],
    "fluxo": [
@@ -177,7 +177,7 @@
     "VÁRIAS IAS",
     "COM SEU OK"
    ],
-   "o_que_e": "Uma área de trabalho que roda no seu servidor, onde várias IAs de programação trabalham em equipe e você aprova cada etapa.",
+   "o_que_e": "Uma área de trabalho que roda no seu servidor, onde várias IAs de programaçêo trabalham em equipe e você aprova cada etapa.",
    "beneficios": [
     {
      "icone": "chat",
@@ -201,11 +201,11 @@
     "SUA IA VIRA",
     "DESIGNER DE TELAS"
    ],
-   "o_que_e": "Uma coleção de habilidades do Google que liga seu assistente de programação ao Google Stitch para criar telas e sites.",
+   "o_que_e": "Uma coleçêo de habilidades do Google que liga seu assistente de programaçêo ao Google Stitch para criar telas e sites.",
    "beneficios": [
     {
      "icone": "wand",
-     "titulo": "Design e construção",
+     "titulo": "Design e construçêo",
      "texto": "Pacotes separados para desenhar telas, montar componentes e utilidades."
     },
     {

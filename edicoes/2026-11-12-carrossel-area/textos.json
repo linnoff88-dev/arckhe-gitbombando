@@ -6,14 +6,14 @@
  "repos": {
   "N1nEmAn/sapper-v2": {
    "gancho": [
-    "TESTE DE INVASÃO",
+    "TESTE DE INVASêO",
     "SEM NINGUÉM OLHANDO"
    ],
-   "o_que_e": "Um time de agentes de IA que faz sozinho, por horas, testes de invasão autorizados para achar falhas de segurança antes de um atacante.",
+   "o_que_e": "Um time de agentes de IA que faz sozinho, por horas, testes de invasêo autorizados para achar falhas de segurança antes de um atacante.",
    "beneficios": [
     {
      "icone": "shield",
-     "titulo": "Campeão em competição",
+     "titulo": "Campeêo em competiçêo",
      "texto": "Venceu o desafio de ataque e defesa da Tencent Cloud, 8 horas sem humano."
     },
     {
@@ -38,7 +38,7 @@
     {
      "icone": "search",
      "titulo": "Acha sem placa ou marco",
-     "texto": "Usa a geometria de pontes, ruas e montanhas quando a foto não tem texto."
+     "texto": "Usa a geometria de pontes, ruas e montanhas quando a foto nêo tem texto."
     },
     {
      "icone": "bot",
@@ -66,7 +66,7 @@
     },
     {
      "icone": "shield",
-     "titulo": "Foco em detecção",
+     "titulo": "Foco em detecçêo",
      "texto": "Feito para quem defende entender como agem os ataques autônomos com IA."
     }
    ],
@@ -78,15 +78,15 @@
   },
   "lizTheDeveloper/flyover-scrub": {
    "gancho": [
-    "AVIÃO NO ÁUDIO",
+    "AVIêO NO ÁUDIO",
     "DIZ ONDE VOCÊ ESTÁ"
    ],
-   "o_que_e": "Um programa que apaga do áudio dos seus vídeos o som de aviões passando, que pode revelar o lugar exato da gravação.",
+   "o_que_e": "Um programa que apaga do áudio dos seus vídeos o som de aviões passando, que pode revelar o lugar exato da gravaçêo.",
    "beneficios": [
     {
      "icone": "mic",
      "titulo": "Tira o zumbido da rede",
-     "texto": "Também remove o chiado da rede elétrica, que pode datar a gravação."
+     "texto": "Também remove o chiado da rede elétrica, que pode datar a gravaçêo."
     },
     {
      "icone": "search",
@@ -139,7 +139,7 @@
     {
      "icone": "brain",
      "titulo": "Também para aprender",
-     "texto": "Tem seção para estudar a linguagem de máquina e o básico do assunto."
+     "texto": "Tem seçêo para estudar a linguagem de máquina e o básico do assunto."
     }
    ],
    "fluxo": [
@@ -150,15 +150,15 @@
   },
   "1337isnot1337/DOPPLERGEIST": {
    "gancho": [
-    "O SOM DO AVIÃO",
-    "ACHA A GRAVAÇÃO"
+    "O SOM DO AVIêO",
+    "ACHA A GRAVAÇêO"
    ],
    "o_que_e": "Um programa em Python que descobre onde um áudio foi gravado comparando o som de aviões passando com o histórico de voos.",
    "beneficios": [
     {
      "icone": "search",
      "titulo": "Acha o som sozinho",
-     "texto": "Varre a gravação inteira atrás dos sons de aviões em movimento."
+     "texto": "Varre a gravaçêo inteira atrás dos sons de aviões em movimento."
     },
     {
      "icone": "database",
@@ -197,6 +197,6 @@
    ]
   }
  },
- "legenda_abertura": "O som de um avião passando pode revelar onde você gravou um vídeo, e dois dos projetos que mais crescem em segurança digital no GitHub mostram isso: um ataca, o outro protege. Arraste o carrossel e veja os 8. Aprenda IA de graça no ARCKHÉ AI, direto na internet.",
- "telegram": "Saiu o carrossel com os 8 repositórios de segurança digital que mais crescem no GitHub, do teste de invasão feito por agentes de IA ao rastreio de cripto roubada. Veja quais você já pode testar. Cursos de IA grátis no ARCKHÉ AI, direto na internet."
+ "legenda_abertura": "O som de um aviêo passando pode revelar onde você gravou um vídeo, e dois dos projetos que mais crescem em segurança digital no GitHub mostram isso: um ataca, o outro protege. Arraste o carrossel e veja os 8. Aprenda IA de graça no ARCKHÉ AI, direto na internet.",
+ "telegram": "Saiu o carrossel com os 8 repositórios de segurança digital que mais crescem no GitHub, do teste de invasêo feito por agentes de IA ao rastreio de cripto roubada. Veja quais você já pode testar. Cursos de IA grátis no ARCKHÉ AI, direto na internet."
 }

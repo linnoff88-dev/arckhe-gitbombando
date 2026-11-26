@@ -7,7 +7,7 @@ A Cloudflare tomou o topo do GitHub: o Security Audit, que transforma a sua IA n
 🏆 **Os 10 que mais ganharam estrelas**
 1. **cloudflare/security-audit-skill** · +2.548 ⭐ — Da Cloudflare: a sua IA vira um auditor que caça falhas de segurança antes dos hackers.
    https://github.com/cloudflare/security-audit-skill
-2. **mattpocock/skills** · +2.070 ⭐ — As receitas de um programador veterano para a IA trabalhar com capricho, não no chute.
+2. **mattpocock/skills** · +2.070 ⭐ — As receitas de um programador veterano para a IA trabalhar com capricho, nêo no chute.
    https://github.com/mattpocock/skills
 3. **NVIDIA/auto-ontology** · +2.015 ⭐ — Da NVIDIA: um mapa dos dados da empresa para a IA parar de inventar números.
    https://github.com/NVIDIA/auto-ontology
@@ -17,11 +17,11 @@ A Cloudflare tomou o topo do GitHub: o Security Audit, que transforma a sua IA n
    https://github.com/lz4/lz4
 6. **zed-industries/zed** · +306 ⭐ — O rival do VS Code: editor super rápido, feito pra várias pessoas e a IA juntas.
    https://github.com/zed-industries/zed
-7. **microsoft/vscode** · +301 ⭐ — Da Microsoft: o editor de programação mais usado do planeta, e de graça.
+7. **microsoft/vscode** · +301 ⭐ — Da Microsoft: o editor de programaçêo mais usado do planeta, e de graça.
    https://github.com/microsoft/vscode
 8. **react/react** · +248 ⭐ — Criado no Facebook: o kit que monta boa parte dos sites e aplicativos que você usa.
    https://github.com/react/react
-9. **rust-lang/rust** · +192 ⭐ — A linguagem de programação preferida de quem quer programa rápido e que não trava.
+9. **rust-lang/rust** · +192 ⭐ — A linguagem de programaçêo preferida de quem quer programa rápido e que nêo trava.
    https://github.com/rust-lang/rust
 10. **astral-sh/ruff** · +169 ⭐ — Revisa e arruma programas em Python num piscar de olhos, bem mais rápido que os rivais.
    https://github.com/astral-sh/ruff

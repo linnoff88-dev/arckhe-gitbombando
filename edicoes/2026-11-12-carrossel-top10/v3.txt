@@ -4,4 +4,4 @@
 Telegram ARCKHÉ.DEV: ok (tópico 7597)
 Instagram/TikTok ARCKHÉ.tech (FTD): ok · instagram, tiktok
 12 slides · revisor: aprovado
-🟥 SUGESTÃO: No slide 9 (modern-web-guidance-src) o print é só o cartão automático do GitHub e a URL do rodapé termina em reticências. Vale tentar um print do README e encurtar a URL quando ela for longa.
+🟥 SUGESTêO: No slide 9 (modern-web-guidance-src) o print é só o cartêo automático do GitHub e a URL do rodapé termina em reticências. Vale tentar um print do README e encurtar a URL quando ela for longa.

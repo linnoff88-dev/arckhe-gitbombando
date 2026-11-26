@@ -21,8 +21,8 @@
  },
  {
   "id": "f5",
-  "fala": "Em oitavo, o Plannotator, que não sai do Top dez. A IA mostra o plano, você anota, corrige e devolve com um clique. Quem manda é você. Seiscentas e oitenta e nove estrelas.",
-  "legenda": "Em oitavo, o Plannotator, que não sai do Top dez. A IA mostra o plano, você anota, corrige e devolve com um clique. Quem manda é você. 689 estrelas."
+  "fala": "Em oitavo, o Plannotator, que nêo sai do Top dez. A IA mostra o plano, você anota, corrige e devolve com um clique. Quem manda é você. Seiscentas e oitenta e nove estrelas.",
+  "legenda": "Em oitavo, o Plannotator, que nêo sai do Top dez. A IA mostra o plano, você anota, corrige e devolve com um clique. Quem manda é você. 689 estrelas."
  },
  {
   "id": "f6",
@@ -31,13 +31,13 @@
  },
  {
   "id": "f7",
-  "fala": "Em sexto, o Google de novo, que não sai do Top dez. O Chrome DevTools para agentes deixa a sua IA abrir o navegador e achar o erro do site sozinha. Oitocentas e trinta e sete estrelas.",
-  "legenda": "Em sexto, o Google de novo, que não sai do Top dez. O Chrome DevTools para agentes deixa a sua IA abrir o navegador e achar o erro do site sozinha. 837 estrelas."
+  "fala": "Em sexto, o Google de novo, que nêo sai do Top dez. O Chrome DevTools para agentes deixa a sua IA abrir o navegador e achar o erro do site sozinha. Oitocentas e trinta e sete estrelas.",
+  "legenda": "Em sexto, o Google de novo, que nêo sai do Top dez. O Chrome DevTools para agentes deixa a sua IA abrir o navegador e achar o erro do site sozinha. 837 estrelas."
  },
  {
   "id": "f8",
-  "fala": "Quinto, a IA analista de bolsa, que também não sai do Top dez. Ela organiza sua análise e seu risco. Mas não é conselho de investimento, cuidado. Oitocentas e quarenta e uma estrelas.",
-  "legenda": "Quinto, a IA analista de bolsa, que também não sai do Top dez. Ela organiza sua análise e seu risco. Mas não é conselho de investimento, cuidado. 841 estrelas."
+  "fala": "Quinto, a IA analista de bolsa, que também nêo sai do Top dez. Ela organiza sua análise e seu risco. Mas nêo é conselho de investimento, cuidado. Oitocentas e quarenta e uma estrelas.",
+  "legenda": "Quinto, a IA analista de bolsa, que também nêo sai do Top dez. Ela organiza sua análise e seu risco. Mas nêo é conselho de investimento, cuidado. 841 estrelas."
  },
  {
   "id": "f9",
@@ -46,18 +46,18 @@
  },
  {
   "id": "f10",
-  "fala": "E agora o pódio. Terceiro, a gigante chinesa Tencent. O LoopForge põe várias inteligências artificiais pra programar em equipe, mas só entrega com a sua aprovação. Cresceu noventa por cento num dia. Mil e dezesseis estrelas.",
-  "legenda": "E agora o pódio. Terceiro, a gigante chinesa Tencent. O LoopForge põe várias inteligências artificiais pra programar em equipe, mas só entrega com a sua aprovação. Cresceu 90% num dia. 1.016 estrelas."
+  "fala": "E agora o pódio. Terceiro, a gigante chinesa Tencent. O LoopForge põe várias inteligências artificiais pra programar em equipe, mas só entrega com a sua aprovaçêo. Cresceu noventa por cento num dia. Mil e dezesseis estrelas.",
+  "legenda": "E agora o pódio. Terceiro, a gigante chinesa Tencent. O LoopForge põe várias inteligências artificiais pra programar em equipe, mas só entrega com a sua aprovaçêo. Cresceu 90% num dia. 1.016 estrelas."
  },
  {
   "id": "f11",
-  "fala": "Em segundo, o ex-campeão. O Modern Web Guidance, do Google, ensina a sua IA a fazer sites do jeito certo de hoje. Foram três dias no topo. Hoje caiu. Mil e duzentas estrelas.",
-  "legenda": "Em segundo, o ex-campeão. O Modern Web Guidance, do Google, ensina a sua IA a fazer sites do jeito certo de hoje. Foram três dias no topo. Hoje caiu. 1.200 estrelas."
+  "fala": "Em segundo, o ex-campeêo. O Modern Web Guidance, do Google, ensina a sua IA a fazer sites do jeito certo de hoje. Foram três dias no topo. Hoje caiu. Mil e duzentas estrelas.",
+  "legenda": "Em segundo, o ex-campeêo. O Modern Web Guidance, do Google, ensina a sua IA a fazer sites do jeito certo de hoje. Foram três dias no topo. Hoje caiu. 1.200 estrelas."
  },
  {
   "id": "f12",
-  "fala": "E o número um derrubou o Google. Ontem era oitavo. O Univer é um kit aberto pra montar o seu próprio escritório, com planilha, texto e apresentação, e a IA trabalhando junto. Mil oitocentas e setenta e oito estrelas.",
-  "legenda": "E o número um derrubou o Google. Ontem era oitavo. O Univer é um kit aberto pra montar o seu próprio escritório, com planilha, texto e apresentação, e a IA trabalhando junto. 1.878 estrelas."
+  "fala": "E o número um derrubou o Google. Ontem era oitavo. O Univer é um kit aberto pra montar o seu próprio escritório, com planilha, texto e apresentaçêo, e a IA trabalhando junto. Mil oitocentas e setenta e oito estrelas.",
+  "legenda": "E o número um derrubou o Google. Ontem era oitavo. O Univer é um kit aberto pra montar o seu próprio escritório, com planilha, texto e apresentaçêo, e a IA trabalhando junto. 1.878 estrelas."
  },
  {
   "id": "f13",

@@ -31,7 +31,7 @@
    "url": "https://github.com/meta/astryx",
    "gancho": [
     "AS TELAS DA META",
-    "AGORA SÃO SUAS"
+    "AGORA SêO SUAS"
    ],
    "o_que_e": "Um kit aberto de botões, menus e telas que a Meta usou em mais de treze mil apps internos, pronto para você e a IA montarem sites.",
    "beneficios": [
@@ -101,7 +101,7 @@
     "A IA PROGRAMANDO",
     "COMO UM SÊNIOR"
    ],
-   "o_que_e": "Um pacote de habilidades que faz a IA de programação seguir os hábitos de um programador sênior, da ideia ao lançamento.",
+   "o_que_e": "Um pacote de habilidades que faz a IA de programaçêo seguir os hábitos de um programador sênior, da ideia ao lançamento.",
    "beneficios": [
     {
      "icone": "terminal",
@@ -135,7 +135,7 @@
     "CLAUDE CODE",
     "SEM PAGAR?"
    ],
-   "o_que_e": "Um programa que promete usar o Claude Code e outros assistentes de programação de graça, ligando cada um a outros modelos de IA.",
+   "o_que_e": "Um programa que promete usar o Claude Code e outros assistentes de programaçêo de graça, ligando cada um a outros modelos de IA.",
    "beneficios": [
     {
      "icone": "layers",
@@ -212,7 +212,7 @@
     },
     {
      "icone": "shield",
-     "titulo": "Pede sua aprovação",
+     "titulo": "Pede sua aprovaçêo",
      "texto": "A IA espera o seu aval antes de enviar, e você assume quando quiser."
     }
    ],
@@ -271,7 +271,7 @@
     "SITES MODERNOS",
     "FEITOS PELA IA"
    ],
-   "o_que_e": "Um conjunto de habilidades do Google Chrome que ensina a IA de programação a montar sites do jeito moderno, sem truques velhos.",
+   "o_que_e": "Um conjunto de habilidades do Google Chrome que ensina a IA de programaçêo a montar sites do jeito moderno, sem truques velhos.",
    "beneficios": [
     {
      "icone": "globe",
@@ -315,7 +315,7 @@
     {
      "icone": "chat",
      "titulo": "Guia em português",
-     "texto": "A documentação tem versão em português do Brasil."
+     "texto": "A documentaçêo tem versêo em português do Brasil."
     }
    ],
    "fluxo": [
@@ -366,7 +366,7 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 10 nomes estão",
+  "titulo_a": "Os 10 nomes estêo",
   "titulo_b": "na legenda.",
   "texto": "Busque o nome no GitHub. Salve este post para testar com calma e mande para quem vive de tecnologia.",
   "agenda": "Todo dia no <b>@ARCKHÉ.tech</b>: <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"

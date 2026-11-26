@@ -57,7 +57,7 @@
     "ENSINE TAREFAS",
     "NOVAS AO CLAUDE."
    ],
-   "o_que_e": "Uma coleção oficial da Anthropic de receitas: pastas com instruções e scripts que o Claude carrega para fazer tarefas sempre do mesmo jeito.",
+   "o_que_e": "Uma coleçêo oficial da Anthropic de receitas: pastas com instruções e scripts que o Claude carrega para fazer tarefas sempre do mesmo jeito.",
    "beneficios": [
     {
      "icone": "folder",
@@ -67,7 +67,7 @@
     {
      "icone": "wand",
      "titulo": "Da arte à empresa",
-     "texto": "Exemplos para design, música, testes de sites e comunicação interna."
+     "texto": "Exemplos para design, música, testes de sites e comunicaçêo interna."
     }
    ],
    "fluxo": [
@@ -81,7 +81,7 @@
     "IA QUE PROGRAMA",
     "DE VERDADE?"
    ],
-   "o_que_e": "Uma coleção de receitas pequenas que um programador experiente usa todo dia para a IA programar com método, sem você perder o controle.",
+   "o_que_e": "Uma coleçêo de receitas pequenas que um programador experiente usa todo dia para a IA programar com método, sem você perder o controle.",
    "beneficios": [
     {
      "icone": "terminal",
@@ -138,7 +138,7 @@
     },
     {
      "icone": "terminal",
-     "titulo": "Um comando por ação",
+     "titulo": "Um comando por açêo",
      "texto": "Abrir, ler, clicar: cada passo é uma linha curta no terminal."
     }
    ],
@@ -153,7 +153,7 @@
     "SEU APP DE IA",
     "JÁ COMEÇA PRONTO."
    ],
-   "o_que_e": "Uma coleção da Anthropic de projetos prontos para você usar como ponto de partida e criar o seu próprio aplicativo com o Claude.",
+   "o_que_e": "Uma coleçêo da Anthropic de projetos prontos para você usar como ponto de partida e criar o seu próprio aplicativo com o Claude.",
    "beneficios": [
     {
      "icone": "bot",
@@ -177,7 +177,7 @@
     "A IA COM HÁBITOS",
     "DE SÊNIOR."
    ],
-   "o_que_e": "Uma coleção de receitas com os hábitos de um programador sênior, para a IA seguir as mesmas etapas: planejar, construir, testar e revisar.",
+   "o_que_e": "Uma coleçêo de receitas com os hábitos de um programador sênior, para a IA seguir as mesmas etapas: planejar, construir, testar e revisar.",
    "beneficios": [
     {
      "icone": "terminal",
@@ -201,7 +201,7 @@
     "ROBÔ TREINA",
     "ANTES DE EXISTIR."
    ],
-   "o_que_e": "Um simulador de física do Google DeepMind que calcula com rapidez e precisão como robôs, corpos e objetos se movem e se tocam.",
+   "o_que_e": "Um simulador de física do Google DeepMind que calcula com rapidez e precisêo como robôs, corpos e objetos se movem e se tocam.",
    "beneficios": [
     {
      "icone": "globe",
@@ -225,7 +225,7 @@
     "CONVERSA COM IA",
     "POR UM MÊS?"
    ],
-   "o_que_e": "Um complemento que resume a conversa com a IA enquanto você trabalha, para a mesma sessão durar um mês gastando cinco vezes menos.",
+   "o_que_e": "Um complemento que resume a conversa com a IA enquanto você trabalha, para a mesma sessêo durar um mês gastando cinco vezes menos.",
    "beneficios": [
     {
      "icone": "zap",
@@ -245,6 +245,6 @@
    ]
   }
  },
- "legenda_abertura": "Hoje o GitHub foi tomado por receitas prontas para a IA: Anthropic, Meta e Google DeepMind no Top 10 do dia. Passa o carrossel e veja o que cada projeto faz por você. Para aprender a usar tudo isso, os cursos grátis de IA estão no ARCKHÉ AI.",
+ "legenda_abertura": "Hoje o GitHub foi tomado por receitas prontas para a IA: Anthropic, Meta e Google DeepMind no Top 10 do dia. Passa o carrossel e veja o que cada projeto faz por você. Para aprender a usar tudo isso, os cursos grátis de IA estêo no ARCKHÉ AI.",
  "telegram": "Saiu o Top 10 do GitHub de hoje: receitas para o Claude, um navegador só da IA e o kit de telas da Meta. Veja o carrossel e escolha o que testar primeiro. Cursos grátis de IA no ARCKHÉ AI."
 }

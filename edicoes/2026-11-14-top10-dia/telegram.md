@@ -1,6 +1,6 @@
 🔥 **Top 10 do dia · 14/11/2026**
 
-O Google segue no primeiro lugar do GitHub pelo segundo dia, com +1.225 estrelas no Modern Web Guidance, e ainda emplacou o Chrome DevTools para agentes em quarto. No pódio também estão o revisor de código da Alibaba e um analista de ações com IA.
+O Google segue no primeiro lugar do GitHub pelo segundo dia, com +1.225 estrelas no Modern Web Guidance, e ainda emplacou o Chrome DevTools para agentes em quarto. No pódio também estêo o revisor de código da Alibaba e um analista de ações com IA.
 
 [[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-top10-dia/video.mp4]]
 ---

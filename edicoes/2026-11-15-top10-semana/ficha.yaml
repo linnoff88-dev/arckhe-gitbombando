@@ -32,7 +32,7 @@ partes:
   desc: Receitas de programador experiente para a IA que programa trabalhar com qualidade.
   destaque: programador experiente
   numero: '3.670'
-  fala: 'Número nove, agent-skills. São as manias boas de um programador sênior empacotadas
+  fala: 'Número nove, agent-skills. Sêo as manias boas de um programador sênior empacotadas
     pra IA: planejar, testar e revisar sempre. Já passa de cem mil estrelas e somou
     três mil seiscentas e setenta estrelas.'
 - etapa: repo
@@ -41,7 +41,7 @@ partes:
     abandonado.
   destaque: finanças pessoais
   numero: '4.483'
-  fala: Em oitavo, Sure. Um app de finanças pessoais que custou quase um milhão de
+  fala: Em oitavo, Sure. Um app de finanças pessoais que custou quase um milhêo de
     dólares, foi abandonado e a comunidade ressuscitou de graça. Ganhou quatro mil
     quatrocentas e oitenta e três estrelas.
 - etapa: repo
@@ -50,14 +50,14 @@ partes:
   destaque: todo dia
   numero: '4.526'
   fala: 'Sétimo lugar, um analista de ações com IA. Ele lê o mercado e as notícias
-    e te manda um resumo todo dia. Mas cuidado: não é conselho de investimento. Foram
+    e te manda um resumo todo dia. Mas cuidado: nêo é conselho de investimento. Foram
     quatro mil quinhentas e vinte e seis estrelas.'
 - etapa: repo
   repo: vercel-labs/agent-browser
   desc: 'Dá um navegador para a IA: ela abre sites, clica e preenche sozinha.'
   destaque: navegador
   numero: '4.601'
-  fala: 'Em sexto, agent-browser, da Vercel. Ele entrega um navegador na mão da IA:
+  fala: 'Em sexto, agent-browser, da Vercel. Ele entrega um navegador na mêo da IA:
     ela abre sites, clica e preenche formulários sozinha. Somou quatro mil seiscentas
     e uma estrelas.'
 - etapa: repo
@@ -74,8 +74,8 @@ partes:
     específicas.
   destaque: oficiais
   numero: '6.220'
-  fala: Em quarto, skills, da Anthropic, a dona do Claude. São as receitas oficiais
-    que ensinam a IA a fazer documento, planilha e apresentação. Já tem quase duzentas
+  fala: Em quarto, skills, da Anthropic, a dona do Claude. Sêo as receitas oficiais
+    que ensinam a IA a fazer documento, planilha e apresentaçêo. Já tem quase duzentas
     mil estrelas e ganhou seis mil duzentas e vinte estrelas.
 - etapa: repo
   repo: milind-soni/OpenMausBot
@@ -94,7 +94,7 @@ partes:
   numero: '12.401'
   fala: 'Em segundo, Sherlock. Você digita um nome de usuário e ele caça essa pessoa
     em mais de quatrocentas redes sociais. Isso é polêmico, cuidado: pode virar ferramenta
-    de perseguição. Foram doze mil quatrocentas e uma estrelas.'
+    de perseguiçêo. Foram doze mil quatrocentas e uma estrelas.'
 - etapa: repo
   repo: meta/astryx
   desc: O kit de design da Meta, usado em mais de treze mil apps, agora aberto e pronto
@@ -124,7 +124,7 @@ trocas:
   cem mil: 100 mil
   duzentas mil: 200 mil
   quatrocentas redes: 400 redes
-  um milhão de dólares: US$ 1 milhão
+  um milhêo de dólares: US$ 1 milhêo
   sete dias: 7 dias
 cores:
   bombando: '#FACC15'

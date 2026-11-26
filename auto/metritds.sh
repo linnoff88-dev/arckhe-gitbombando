@@ -2,8 +2,8 @@
 # Agenda o reel do "Bombando no GitHub" no Instagram + TikTok inema.tds pelo Metricool da conta inematds
 # (conector MCP "metricool-inematds", apelido "metritds"). Pedido do Nei em 01/11/2026:
 # "direcione o gitbombando publicar além do lives também para o metricool-inematds".
-# uso: auto/metritds.sh <pasta-da-edição>
-#   publica em agora + 10 min. RASCUNHO=1 agenda como rascunho · SEM_BOT=1 não avisa no v3 · FORCAR=1 refaz.
+# uso: auto/metritds.sh <pasta-da-ediçêo>
+#   publica em agora + 10 min. RASCUNHO=1 agenda como rascunho · SEM_BOT=1 nêo avisa no v3 · FORCAR=1 refaz.
 # Vídeo público para o Metricool: anexo da release "social" do repo público inematds/gitbombando.
 set -uo pipefail
 export PATH="$HOME/.local/bin:$HOME/.npm-global/bin:$PATH"
@@ -14,21 +14,21 @@ echo "== $(date '+%F %T') metritds $ED"
 [ -s "$V" ] || { echo "sem video.mp4"; exit 1; }
 [ -s "$ED/metritds.txt" ] && [ -z "${RASCUNHO:-}${FORCAR:-}" ] && { echo "já agendado ($(head -1 "$ED/metritds.txt")): nada a fazer"; exit 0; }
 
-# Cópia de distribuição menor; preserva o master aprovado e seus tempos.
+# Cópia de distribuiçêo menor; preserva o master aprovado e seus tempos.
 SOCIAL="$ED/video-social.mp4"
 if [ ! -s "$SOCIAL" ] || [ "$V" -nt "$SOCIAL" ]; then
   "$HOME/projetos/wifi/scripts/fila-vaga" render gitbombando-social -- \
     ffmpeg -v error -y -i "$V" -vf 'scale=720:-2' -c:v libx264 -crf 26 -preset medium \
     -maxrate 1200k -bufsize 2400k -c:a aac -b:a 96k -movflags +faststart "$SOCIAL" \
-    || { echo "Falhou: cópia de distribuição"; exit 1; }
+    || { echo "Falhou: cópia de distribuiçêo"; exit 1; }
 fi
 V="$SOCIAL"
 
-# A consulta e o agendamento formam uma operação serial por marca.
+# A consulta e o agendamento formam uma operaçêo serial por marca.
 mkdir -p "$HOME/.local/share/metricool-intervalo"
 exec 7>"$HOME/.local/share/metricool-intervalo/inematds_inema.tds.publicacao.lock"
-flock -w 1800 7 || { echo "trava de publicação ocupada"; exit 1; }
-[ -s "$ED/metritds.txt" ] && [ -z "${RASCUNHO:-}${FORCAR:-}" ] && { echo "já agendado por outra execução"; exit 0; }
+flock -w 1800 7 || { echo "trava de publicaçêo ocupada"; exit 1; }
+[ -s "$ED/metritds.txt" ] && [ -z "${RASCUNHO:-}${FORCAR:-}" ] && { echo "já agendado por outra execuçêo"; exit 0; }
 
 ALVO=$(( $(date +%s) + 600 ))
 # dia × semana × mês com 2 h entre si no Instagram/TikTok (Nei, 08/11/2026: "2 horas de diferença… deixa o Metricool fazer"):
@@ -50,7 +50,7 @@ INT_ERRO=""
 if [ -z "${RASCUNHO:-}" ]; then
   NOVO=$(python3 "$RAIZ/auto/intervalo.py" --conector metricool-inematds --marca "inema.tds" --alvo "$ALVO" --cwd "$ED") && ALVO="$NOVO" || INT_ERRO=1
 fi
-QUANDO_UTC=$(date -u -d "@$ALVO" +%Y-%m-%dT%H:%M:00)   # UTC: o Metricool deslocou 1 h horário local perto da meia-noite (lição do metricool-pub2)
+QUANDO_UTC=$(date -u -d "@$ALVO" +%Y-%m-%dT%H:%M:00)   # UTC: o Metricool deslocou 1 h horário local perto da meia-noite (liçêo do metricool-pub2)
 QUANDO_BR=$(TZ=America/Sao_Paulo date -d "@$ALVO" '+%d/%m %H:%M')
 
 # 1. link público do vídeo
@@ -82,16 +82,16 @@ python3 $HOME/projetos/metricool-inematds/sem_links.py "$ED/metritds-texto.txt" 
 
 # 3. agenda pelo conector metricool-inematds (claude -p, assinatura)
 PEDIDO="Use só as ferramentas do servidor MCP metricool-inematds.
-1) getBrandSettings: confirme ownerUsername inematds@gmail.com; escolha SOMENTE a marca label inema.tds, blogId 7797870, e confira instagram e tiktok. Não escolha outra marca.
-2) getScheduledPosts da marca no dia alvo: se a MESMA mídia já estiver agendada, não crie outra e retorne ok=true com as redes/planner existentes. Caso contrário, createScheduledPost UMA vez, com todas as redes conectadas (das duas) em providers:
+1) getBrandSettings: confirme ownerUsername inematds@gmail.com; escolha SOMENTE a marca label inema.tds, blogId 7797870, e confira instagram e tiktok. Nêo escolha outra marca.
+2) getScheduledPosts da marca no dia alvo: se a MESMA mídia já estiver agendada, nêo crie outra e retorne ok=true com as redes/planner existentes. Caso contrário, createScheduledPost UMA vez, com todas as redes conectadas (das duas) em providers:
    date = ${QUANDO_UTC}Z ; publicationDate = {dateTime: \"${QUANDO_UTC}\", timezone: \"UTC\"}
    media = [\"$MEDIA\"] ; text = conteúdo exato do arquivo $ED/metritds-texto.txt (conteúdo anexado pelo executor, sem shell)
    draft = $([ -n "${RASCUNHO:-}" ] && echo true || echo false) ; autoPublish = true
    tiktokData = {privacyOption: \"PUBLIC_TO_EVERYONE\", title: primeira linha do texto (até 90 caracteres), isAigc: true}
    instagramData (só se instagram estiver conectado) = {type: \"REEL\", showReelOnFeed: true, isAiGenerated: true}
-3) Responda APENAS uma linha JSON, sem crase: {\"ok\":true|false,\"redes\":[...],\"faltam\":[redes não conectadas],\"planner\":[plannerUrl...],\"erro\":\"texto do erro ou vazio\"}"
+3) Responda APENAS uma linha JSON, sem crase: {\"ok\":true|false,\"redes\":[...],\"faltam\":[redes nêo conectadas],\"planner\":[plannerUrl...],\"erro\":\"texto do erro ou vazio\"}"
 cd "$ED"
-if [ -n "$INT_ERRO" ]; then OUT='{"ok":false,"erro":"trava de 1 h: não consegui ler a agenda da marca, não agendei"}'; else
+if [ -n "$INT_ERRO" ]; then OUT='{"ok":false,"erro":"trava de 1 h: nêo consegui ler a agenda da marca, nêo agendei"}'; else
 OUT=$(printf '%s' "$PEDIDO" | python3 "$RAIZ/auto/ia.py" executar metricool_publicacao --pasta "$ED" --agente --arquivo "$ED/metritds-texto.txt" \
       --ferramentas "mcp__metricool-inematds__getBrandSettings mcp__metricool-inematds__getScheduledPosts mcp__metricool-inematds__createScheduledPost Read" 2>&1)
 fi
@@ -120,7 +120,7 @@ RECIBO
 $(cat "$ED/v3-resumo.txt" 2>/dev/null)"
 else
   MSG="$FAIXA
-⚠ METRITDS: NÃO AGENDOU (Instagram/TikTok inema.tds)
+⚠ METRITDS: NêO AGENDOU (Instagram/TikTok inema.tds)
 $FAIXA
 Bombando no GitHub · $TIT
 Erro: ${ERRO:-$(printf '%s' "$OUT" | tail -c 300)}

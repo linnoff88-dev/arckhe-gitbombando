@@ -170,7 +170,7 @@
     "sorting-algorithms"
    ],
    "readme": "# The Algorithms - Java\n[ ](https://github.com/TheAlgorithms/Java/actions/workflows/build.yml)\n[ ](https://codecov.io/gh/TheAlgorithms/Java)\n[ ](https://discord.gg/c7MnfGFGa6)\n[ ](https://gitpod.io/#https://github.com/TheAlgorithms/Java)\nYou can run and edit the algorithms, or contribute to them using Gitpod.io (a free online development environment) with a single click.\n[ ](https://gitpod.io/#https://github.com/TheAlgorithms/Java)\n### All algorithms are implemented in Java (for educational purposes)\nThese implementations are intended for learning purposes. As such, they may be less efficient than the Java standard library.\n## Contribution Guidelines\nPlease read our [Contribution Guidelines](CONTRIBUTING.md) before you contribute to this project.\n## Algorithms\nOur [directory](DIRECTORY.md) contains the full list of algorithms implemented in Java.",
-   "desc_pt": "Uma biblioteca gigante com as receitas clássicas da programação, todas em Java."
+   "desc_pt": "Uma biblioteca gigante com as receitas clássicas da programaçêo, todas em Java."
   },
   {
    "pos": 10,

@@ -6,20 +6,20 @@
  "repos": {
   "FrigadeHQ/yogurt": {
    "gancho": [
-    "ATA DE REUNIÃO",
+    "ATA DE REUNIêO",
     "SEM SAIR DO PC"
    ],
-   "o_que_e": "Um aplicativo grátis que grava suas chamadas, transcreve a fala e resume a reunião, com tudo processado no seu computador.",
+   "o_que_e": "Um aplicativo grátis que grava suas chamadas, transcreve a fala e resume a reuniêo, com tudo processado no seu computador.",
    "beneficios": [
     {
      "icone": "lock",
-     "titulo": "Privado por padrão",
-     "texto": "Áudio, transcrição e IA ficam no seu computador, sem conta."
+     "titulo": "Privado por padrêo",
+     "texto": "Áudio, transcriçêo e IA ficam no seu computador, sem conta."
     },
     {
      "icone": "mic",
      "titulo": "Sem robô na chamada",
-     "texto": "Grava Zoom, Teams e Meet sem colocar um bot na reunião."
+     "texto": "Grava Zoom, Teams e Meet sem colocar um bot na reuniêo."
     }
    ],
    "fluxo": [
@@ -186,7 +186,7 @@
     },
     {
      "icone": "clock",
-     "titulo": "Compressão rápida",
+     "titulo": "Compressêo rápida",
      "texto": "Comprime um modelo de 122 bilhões de parâmetros em 64 minutos."
     }
    ],

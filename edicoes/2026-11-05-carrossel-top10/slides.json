@@ -48,7 +48,7 @@
    ],
    "fluxo": [
     "INSTALA",
-    "DÁ A PERMISSÃO",
+    "DÁ A PERMISSêO",
     "A IA OPERA"
    ],
    "print": "prints/1.png",
@@ -106,7 +106,7 @@
     {
      "icone": "shield",
      "titulo": "Passa por bloqueios",
-     "texto": "Usa navegadores discretos e lida com a verificação do Cloudflare."
+     "texto": "Usa navegadores discretos e lida com a verificaçêo do Cloudflare."
     },
     {
      "icone": "download",
@@ -145,7 +145,7 @@
     {
      "icone": "download",
      "titulo": "Pronto no Windows",
-     "texto": "No Windows é baixar e abrir; Linux e Mac têm versão de teste."
+     "texto": "No Windows é baixar e abrir; Linux e Mac têm versêo de teste."
     }
    ],
    "fluxo": [
@@ -169,7 +169,7 @@
     "IA QUE PROGRAMA",
     "COM MÉTODO"
    ],
-   "o_que_e": "Um pacote de habilidades que um programador veterano usa todo dia para a IA programar com método, e não no chute.",
+   "o_que_e": "Um pacote de habilidades que um programador veterano usa todo dia para a IA programar com método, e nêo no chute.",
    "beneficios": [
     {
      "icone": "bot",
@@ -203,12 +203,12 @@
     "SUA IA LEMBRA",
     "DE ONTEM?"
    ],
-   "o_que_e": "Um complemento que guarda o que a sua IA fez em cada sessão, resume tudo e devolve esse contexto na próxima conversa.",
+   "o_que_e": "Um complemento que guarda o que a sua IA fez em cada sessêo, resume tudo e devolve esse contexto na próxima conversa.",
    "beneficios": [
     {
      "icone": "brain",
      "titulo": "Memória entre sessões",
-     "texto": "Grava o que foi feito e resume com IA para não começar do zero."
+     "texto": "Grava o que foi feito e resume com IA para nêo começar do zero."
     },
     {
      "icone": "link",
@@ -242,7 +242,7 @@
     {
      "icone": "lock",
      "titulo": "Sem conta nem cadastro",
-     "texto": "Não pede chave de acesso nem plano pago para liberar recursos."
+     "texto": "Nêo pede chave de acesso nem plano pago para liberar recursos."
     },
     {
      "icone": "layers",
@@ -271,7 +271,7 @@
     "PRIMEIRO O PLANO,",
     "DEPOIS O CÓDIGO"
    ],
-   "o_que_e": "Um kit do GitHub que faz a IA de programação escrever a especificação e o plano antes de mexer no código.",
+   "o_que_e": "Um kit do GitHub que faz a IA de programaçêo escrever a especificaçêo e o plano antes de mexer no código.",
    "beneficios": [
     {
      "icone": "layers",
@@ -281,7 +281,7 @@
     {
      "icone": "folder",
      "titulo": "Tudo documentado",
-     "texto": "Cada etapa deixa registro: plano, causa do erro e verificação feita."
+     "texto": "Cada etapa deixa registro: plano, causa do erro e verificaçêo feita."
     }
    ],
    "fluxo": [
@@ -310,7 +310,7 @@
     {
      "icone": "video",
      "titulo": "Vídeo completo",
-     "texto": "Roteiro, imagens, legenda e música de fundo num vídeo em alta definição."
+     "texto": "Roteiro, imagens, legenda e música de fundo num vídeo em alta definiçêo."
     },
     {
      "icone": "globe",
@@ -349,7 +349,7 @@
     {
      "icone": "zap",
      "titulo": "Automatiza a rotina",
-     "texto": "Roda tarefas automáticas e reaproveita a compilação para ganhar tempo."
+     "texto": "Roda tarefas automáticas e reaproveita a compilaçêo para ganhar tempo."
     }
    ],
    "fluxo": [
@@ -366,7 +366,7 @@
   }
  ],
  "fecho": {
-  "titulo_a": "Os 10 links estão",
+  "titulo_a": "Os 10 links estêo",
   "titulo_b": "na legenda.",
   "texto": "Salve este post para testar com calma e mande para quem vive de tecnologia.",
   "agenda": "Todo dia no <b>@inema.tds</b>: <b>11h</b> vídeo · <b>14h</b> Top 10 do GitHub · <b>18h</b> Top da área"

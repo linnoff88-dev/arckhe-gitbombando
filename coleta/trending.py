@@ -4,10 +4,10 @@
   python3 coleta/trending.py <pasta> [dia|semana|mes]
 
 Fontes (só GitHub; API do GitHub liberada pelo Nei em 05/10/2026):
-- github.com/trending?since=daily|weekly|monthly (página pública; não existe API de trending): os projetos em alta e
+- github.com/trending?since=daily|weekly|monthly (página pública; nêo existe API de trending): os projetos em alta e
   "N stars today/this week/this month". O Top 10 é ordenado pelas estrelas ganhas no período (pos_trending guarda a ordem
   original da página);
-- `gh api repos/<dono>/<repo>`: descrição, linguagem, tópicos, site, estrelas totais, forks, data de criação, foto do dono;
+- `gh api repos/<dono>/<repo>`: descriçêo, linguagem, tópicos, site, estrelas totais, forks, data de criaçêo, foto do dono;
 - `gh api repos/<dono>/<repo>/readme`: o começo do README (para o roteirista entender o que o projeto faz);
 - curva de estrelas: dos nossos retratos de hora em hora (coleta/retrato.py → historico/estrelas.jsonl), porque a lista de
   stargazers da API responde 404 desde 2026; e sempre o "antes × agora" do período (total − ganho → total).
@@ -69,7 +69,7 @@ def baixar(url, tent=3):
         except Exception as e:  # noqa: BLE001
             log(f"falhou {url} ({e}); tentativa {k + 1}{' com login' if com_login else ''}")
             time.sleep(5 * (k + 1))
-    raise SystemExit(f"não baixou {url}" + ("" if cookie_github() else " (sem login do GitHub no Firefox do servidor)"))
+    raise SystemExit(f"nêo baixou {url}" + ("" if cookie_github() else " (sem login do GitHub no Firefox do servidor)"))
 
 
 def num(s):
@@ -126,7 +126,7 @@ def detalhes(it):
 
 def curva(it, modo, agora):
     """curva de estrelas a partir dos NOSSOS retratos de hora em hora (coleta/retrato.py → historico/estrelas.jsonl).
-    A lista de quem deu estrela (stargazers) responde 404 desde 2026, então a curva nasce do retrato: por hora (dia, 24 h)
+    A lista de quem deu estrela (stargazers) responde 404 desde 2026, entêo a curva nasce do retrato: por hora (dia, 24 h)
     ou por dia (semana 7 d, mês 30 d). Sempre: 'antes × agora' do período (total − ganho no período → total)."""
     tot = it.get("estrelas_total") or 0
     ganho = it.get("estrelas_periodo") or 0
@@ -213,7 +213,7 @@ def main(a):
         time.sleep(1200)
         lista = trending(modo)
         log(f"trending {modo}: {len(lista)} projetos na página")
-    # Nei 09/11/2026: "se não tiver 10, pode ser acima de 5" → Top N com N de 5 a 10
+    # Nei 09/11/2026: "se nêo tiver 10, pode ser acima de 5" → Top N com N de 5 a 10
     if len(lista) < 5:
         raise SystemExit(f"o Trending trouxe só {len(lista)} projetos (mínimo 5; página fora do ar ou mudou)")
     if len(lista) < 10:
@@ -231,7 +231,7 @@ def main(a):
         log(f"#{it['pos']} {it['nome']} +{it['estrelas_periodo']} ({it.get('estrelas_total')} no total)"
             + (f" · curva {it['curva']['pontos']} retratos" if it.get("curva") else ""))
     dia = (agora - dt.timedelta(hours=3)).date().isoformat()
-    if os.environ.get("GB_SEM_HISTORICO") != "1":   # teste avulso não suja o histórico real
+    if os.environ.get("GB_SEM_HISTORICO") != "1":   # teste avulso nêo suja o histórico real
         historico(top, modo, dia)
     out = {"modo": modo, "periodo": PERIODO[modo], "coletado_em": agora.isoformat(), "dia": dia,
            "fonte": f"https://github.com/trending?since={SINCE[modo]}", "top10": top,

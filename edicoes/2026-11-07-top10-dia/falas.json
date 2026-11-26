@@ -16,8 +16,8 @@
  },
  {
   "id": "f4",
-  "fala": "Nono, a própria linguagem Rust. É a preferida de quem quer programa rápido e que não trava. Cento e noventa e duas estrelas.",
-  "legenda": "Nono, a própria linguagem Rust. É a preferida de quem quer programa rápido e que não trava. 192 estrelas."
+  "fala": "Nono, a própria linguagem Rust. É a preferida de quem quer programa rápido e que nêo trava. Cento e noventa e duas estrelas.",
+  "legenda": "Nono, a própria linguagem Rust. É a preferida de quem quer programa rápido e que nêo trava. 192 estrelas."
  },
  {
   "id": "f5",
@@ -26,8 +26,8 @@
  },
  {
   "id": "f6",
-  "fala": "Sétimo, o Visual Studio Code, da Microsoft. É o editor de programação mais usado do planeta, e é de graça. Trezentas e uma estrelas.",
-  "legenda": "Sétimo, o Visual Studio Code, da Microsoft. É o editor de programação mais usado do planeta, e é de graça. 301 estrelas."
+  "fala": "Sétimo, o Visual Studio Code, da Microsoft. É o editor de programaçêo mais usado do planeta, e é de graça. Trezentas e uma estrelas.",
+  "legenda": "Sétimo, o Visual Studio Code, da Microsoft. É o editor de programaçêo mais usado do planeta, e é de graça. 301 estrelas."
  },
  {
   "id": "f7",
@@ -46,13 +46,13 @@
  },
  {
   "id": "f10",
-  "fala": "E agora o pódio. Em terceiro, a NVIDIA, que ontem era a número um e não sai do Top dez. O Auto Ontology mostra pra IA onde estão os dados, e ela para de inventar números. Duas mil e quinze estrelas.",
-  "legenda": "E agora o pódio. Em terceiro, a NVIDIA, que ontem era a número um e não sai do Top dez. O Auto Ontology mostra pra IA onde estão os dados, e ela para de inventar números. 2.015 estrelas."
+  "fala": "E agora o pódio. Em terceiro, a NVIDIA, que ontem era a número um e nêo sai do Top dez. O Auto Ontology mostra pra IA onde estêo os dados, e ela para de inventar números. Duas mil e quinze estrelas.",
+  "legenda": "E agora o pódio. Em terceiro, a NVIDIA, que ontem era a número um e nêo sai do Top dez. O Auto Ontology mostra pra IA onde estêo os dados, e ela para de inventar números. 2.015 estrelas."
  },
  {
   "id": "f11",
-  "fala": "Em segundo, o Skills, que não sai do Top dez: já é a sexta vez. São as receitas de um veterano pra IA trabalhar com capricho, não no chute. Duas mil e setenta estrelas.",
-  "legenda": "Em segundo, o Skills, que não sai do Top dez: já é a sexta vez. São as receitas de um veterano pra IA trabalhar com capricho, não no chute. 2.070 estrelas."
+  "fala": "Em segundo, o Skills, que nêo sai do Top dez: já é a sexta vez. Sêo as receitas de um veterano pra IA trabalhar com capricho, nêo no chute. Duas mil e setenta estrelas.",
+  "legenda": "Em segundo, o Skills, que nêo sai do Top dez: já é a sexta vez. Sêo as receitas de um veterano pra IA trabalhar com capricho, nêo no chute. 2.070 estrelas."
  },
  {
   "id": "f12",
@@ -61,7 +61,7 @@
  },
  {
   "id": "f13",
-  "fala": "Você deixaria uma IA caçar as falhas do seu sistema? Responde aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhã tem mais.",
-  "legenda": "Você deixaria uma IA caçar as falhas do seu sistema? Responde aqui nos comentários. Tá tudo no ARCKHÉ AI, e amanhã tem mais."
+  "fala": "Você deixaria uma IA caçar as falhas do seu sistema? Responde aqui nos comentários. Tá tudo no ARCKHÉ ponto club, e amanhê tem mais.",
+  "legenda": "Você deixaria uma IA caçar as falhas do seu sistema? Responde aqui nos comentários. Tá tudo no ARCKHÉ AI, e amanhê tem mais."
  }
 ]

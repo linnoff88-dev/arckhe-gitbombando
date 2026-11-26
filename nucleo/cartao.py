@@ -1,6 +1,6 @@
 """Cartões do gitbombando (1080x1920, tudo na metade de CIMA; a de baixo fica para legenda, painel e avatar).
 
-- cartao_repo: a posição (#10 … #1) grande, foto do dono, nome, o que faz em português, linguagem e estrelas;
+- cartao_repo: a posiçêo (#10 … #1) grande, foto do dono, nome, o que faz em português, linguagem e estrelas;
 - cartao_ranking: os 10 projetos em barras (estrelas ganhas no período) — o "panorama".
 
 HTML desenhado aqui e fotografado pelo Chrome headless do Playwright (o mesmo do pecas.screenshot).
@@ -76,14 +76,14 @@ def _foto(pasta, it):
 
 def fotografar(doc, saida, espera=6000):
     if not CHROME:
-        raise SystemExit("Chrome headless do Playwright não encontrado em ~/.cache/ms-playwright")
+        raise SystemExit("Chrome headless do Playwright nêo encontrado em ~/.cache/ms-playwright")
     with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False) as f:
         f.write(doc); tmp = f.name
     subprocess.run([str(CHROME[-1]), "--no-sandbox", "--hide-scrollbars", "--window-size=1080,1920", "--force-device-scale-factor=1",
                     f"--virtual-time-budget={espera}", f"--screenshot={saida}", "file://" + tmp], capture_output=True, timeout=120)
     Path(tmp).unlink(missing_ok=True)
     if not Path(saida).exists():
-        raise SystemExit(f"cartão não saiu: {saida}")
+        raise SystemExit(f"cartêo nêo saiu: {saida}")
     return Path(saida)
 
 

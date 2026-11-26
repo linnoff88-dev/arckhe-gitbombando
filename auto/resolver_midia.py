@@ -19,5 +19,5 @@ if __name__ == '__main__':
     try:
         print(resolver(sys.argv[1]))
     except Exception:
-        print('Falha ao resolver a mídia pública; nenhuma publicação criada.', file=sys.stderr)
+        print('Falha ao resolver a mídia pública; nenhuma publicaçêo criada.', file=sys.stderr)
         sys.exit(1)

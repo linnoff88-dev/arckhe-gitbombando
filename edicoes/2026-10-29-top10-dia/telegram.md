@@ -1,6 +1,6 @@
 🔥 **Top 10 do dia · 29/10/2026**
 
-O que bombou hoje no GitHub: o Impeccable, que ensina a IA a caprichar no visual e dedura design com cara de robô, saiu do sexto lugar de ontem para o primeiro, com 2.881 estrelas em um dia. O professor de IA DeepTutor ficou com a prata. E um alerta: a coleção para burlar as travas das IAs subiu para o bronze.
+O que bombou hoje no GitHub: o Impeccable, que ensina a IA a caprichar no visual e dedura design com cara de robô, saiu do sexto lugar de ontem para o primeiro, com 2.881 estrelas em um dia. O professor de IA DeepTutor ficou com a prata. E um alerta: a coleçêo para burlar as travas das IAs subiu para o bronze.
 
 [[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-10-29-top10-dia/video.mp4]]
 ---
@@ -9,7 +9,7 @@ O que bombou hoje no GitHub: o Impeccable, que ensina a IA a caprichar no visual
    https://github.com/pbakaus/impeccable
 2. **HKUDS/DeepTutor** · +1.926 ⭐ — Professor particular de IA que monta aulas sob medida e acompanha você a vida toda.
    https://github.com/HKUDS/DeepTutor
-3. **togg53192-cmd/jailbreaks** · +1.610 ⭐ — Coleção de textos feitos para burlar as travas de segurança de várias IAs. Polêmico.
+3. **togg53192-cmd/jailbreaks** · +1.610 ⭐ — Coleçêo de textos feitos para burlar as travas de segurança de várias IAs. Polêmico.
    https://github.com/togg53192-cmd/jailbreaks
 4. **milind-soni/OpenMausBot** · +1.190 ⭐ — Monte seu próprio time de robôs de IA num app de chat, aberto e no seu computador.
    https://github.com/milind-soni/OpenMausBot

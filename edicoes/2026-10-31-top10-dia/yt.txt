@@ -1,4 +1,4 @@
-A IA que não esquece mais nada: Claude Mem leva 1.723 estrelas e lidera o GitHub hoje
+A IA que nêo esquece mais nada: Claude Mem leva 1.723 estrelas e lidera o GitHub hoje
 
 #1 thedotmack/claude-mem — https://github.com/thedotmack/claude-mem
 #2 Donchitos/Claude-Code-Game-Studios — https://github.com/Donchitos/Claude-Code-Game-Studios

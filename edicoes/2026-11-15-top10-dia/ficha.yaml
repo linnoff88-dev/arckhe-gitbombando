@@ -8,7 +8,7 @@ gancho:
     - {nome: "github.com/trending", trecho: "GoogleChrome/modern-web-guidance-src · 1,220 stars today"}
     - {nome: "github.com/trending", trecho: "ChromeDevTools/chrome-devtools-mcp · 718 stars today"}
 abertura:
-  cena: "sala de servidores escura à noite, fumaça baixa no chão, só a luz amarela explodindo do centro"
+  cena: "sala de servidores escura à noite, fumaça baixa no chêo, só a luz amarela explodindo do centro"
 partes:
   - etapa: gancho
     fala: "Ninguém tira o Google do primeiro lugar do GitHub. Mais um dia no topo. E tem um segundo projeto dele bem perto do pódio."
@@ -26,31 +26,31 @@ partes:
     desc: "Um vigia grátis que avisa na hora quando o seu site ou sistema sai do ar."
     destaque: "avisa na hora"
     numero: "352"
-    fala: "Nono lugar, o Uptime Kuma, que não sai do Top dez. É um vigia gratuito que fica de olho no seu site e te avisa no instante em que ele cai. Trezentas e cinquenta e duas estrelas."
+    fala: "Nono lugar, o Uptime Kuma, que nêo sai do Top dez. É um vigia gratuito que fica de olho no seu site e te avisa no instante em que ele cai. Trezentas e cinquenta e duas estrelas."
   - etapa: repo
     repo: "dream-num/univer"
     desc: "Kit pra montar o seu próprio escritório com IA: planilhas, textos e slides."
     destaque: "escritório com IA"
     numero: "495"
-    fala: "Em oitavo, o Univer. É um kit pra você montar o seu próprio escritório, com planilha, texto e apresentação, onde a IA também trabalha junto. Quatrocentas e noventa e cinco estrelas."
+    fala: "Em oitavo, o Univer. É um kit pra você montar o seu próprio escritório, com planilha, texto e apresentaçêo, onde a IA também trabalha junto. Quatrocentas e noventa e cinco estrelas."
   - etapa: repo
     repo: "we-promise/sure"
     desc: "Um aplicativo de finanças pessoais aberto e grátis pra organizar todo o seu dinheiro."
     destaque: "aberto e grátis"
     numero: "520"
-    fala: "Sétimo, o Sure, outro que não sai do Top dez. É o aplicativo de finanças aberto e gratuito pra você ver pra onde vai cada centavo, sem pagar assinatura. Quinhentas e vinte estrelas."
+    fala: "Sétimo, o Sure, outro que nêo sai do Top dez. É o aplicativo de finanças aberto e gratuito pra você ver pra onde vai cada centavo, sem pagar assinatura. Quinhentas e vinte estrelas."
   - etapa: repo
     repo: "alibaba/open-code-review"
     desc: "Da Alibaba: o revisor de código com IA que já achou milhões de erros lá dentro."
     destaque: "milhões de erros"
     numero: "688"
-    fala: "Em sexto, a Alibaba, que também não sai do Top dez. O Open Code Review é o revisor de IA que ela usava por dentro e que já pegou milhões de erros. Seiscentas e oitenta e oito estrelas."
+    fala: "Em sexto, a Alibaba, que também nêo sai do Top dez. O Open Code Review é o revisor de IA que ela usava por dentro e que já pegou milhões de erros. Seiscentas e oitenta e oito estrelas."
   - etapa: repo
     repo: "tradermonty/claude-trading-skills"
     desc: "Habilidades pro Claude analisar a bolsa, montar gráficos e testar estratégias de ações."
     destaque: "analisar a bolsa"
     numero: "707"
-    fala: "Quinto, a IA que vira seu analista de bolsa. O Claude Trading Skills ensina o Claude a ler o mercado e testar estratégias. Só não é conselho de investimento, cuidado. Setecentas e sete estrelas."
+    fala: "Quinto, a IA que vira seu analista de bolsa. O Claude Trading Skills ensina o Claude a ler o mercado e testar estratégias. Só nêo é conselho de investimento, cuidado. Setecentas e sete estrelas."
   - etapa: repo
     repo: "ChromeDevTools/chrome-devtools-mcp"
     desc: "Do Google Chrome: deixa a sua IA abrir, mexer e investigar um navegador de verdade."
@@ -62,13 +62,13 @@ partes:
     desc: "Promete deixar vídeo e jogo de console mais nítido e mais fluido, usando a placa de vídeo."
     destaque: "mais nítido e mais fluido"
     numero: "731"
-    fala: "E agora o pódio. Terceiro, o Veyra, que não sai do Top dez. Cresceu quase quarenta por cento num dia. Promete deixar jogo de console mais nítido e fluido. Promessa grande, confira antes. Setecentas e trinta e uma estrelas."
+    fala: "E agora o pódio. Terceiro, o Veyra, que nêo sai do Top dez. Cresceu quase quarenta por cento num dia. Promete deixar jogo de console mais nítido e fluido. Promessa grande, confira antes. Setecentas e trinta e uma estrelas."
   - etapa: repo
     repo: "backnotprop/plannotator"
     desc: "Um painel pra você revisar, anotar e corrigir o plano da sua IA antes dela agir."
     destaque: "antes dela agir"
     numero: "860"
-    fala: "Em segundo, o Plannotator. Ele põe você no controle: a IA mostra o plano, você risca, anota e devolve a correção com um clique. Oitocentas e sessenta estrelas."
+    fala: "Em segundo, o Plannotator. Ele põe você no controle: a IA mostra o plano, você risca, anota e devolve a correçêo com um clique. Oitocentas e sessenta estrelas."
   - etapa: repo
     repo: "GoogleChrome/modern-web-guidance-src"
     desc: "Do Google Chrome: ensina a sua IA a montar sites do jeito moderno, sem truques velhos."
@@ -96,4 +96,4 @@ club: "aprenda a integrar essas IAs de verdade"
 publicar:
   titulo: "Ninguém tira o Google do topo do GitHub: +1.220 estrelas em um dia"
   contexto: "Top 10 do GitHub de 15/11/2026, do décimo ao primeiro, com os projetos que mais ganharam estrelas no dia. O Modern Web Guidance, do Google Chrome, segue em primeiro com 1.220 estrelas, e o Chrome DevTools para agentes, também do Google, aparece em quarto."
-  telegram: "O Google segue no primeiro lugar do GitHub, com +1.220 estrelas no Modern Web Guidance, e ainda emplacou o Chrome DevTools para agentes em quarto. No pódio também estão o Plannotator, que deixa você corrigir o plano da IA, e o Veyra, que cresceu quase 40% num dia."
+  telegram: "O Google segue no primeiro lugar do GitHub, com +1.220 estrelas no Modern Web Guidance, e ainda emplacou o Chrome DevTools para agentes em quarto. No pódio também estêo o Plannotator, que deixa você corrigir o plano da IA, e o Veyra, que cresceu quase 40% num dia."

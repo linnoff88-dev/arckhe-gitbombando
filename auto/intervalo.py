@@ -2,17 +2,17 @@
 """Cópia local da trava metricool-linnoff88-dev (15/11/2026), com motor em ia.yaml.
 
 Trava de 1 hora entre publicações da mesma marca no Metricool (Nei, 12/11/2026:
-"não pode colocar vídeo com menos de uma hora entre publicações, a menos que eu autorize, valendo para todos").
+"nêo pode colocar vídeo com menos de uma hora entre publicações, a menos que eu autorize, valendo para todos").
 
 uso: intervalo.py --conector metricool-linnoff88-dev|metricool-pub2 --marca <label> --alvo <epoch> [--cwd <pasta>]
   imprime no stdout o epoch final (o próprio alvo ou o 1º horário livre depois dele, a >= 60 min de qualquer
   outro post da marca) e o motivo no stderr. Depois de agendar com sucesso, o script chamador registra o horário:
      intervalo.py --registrar --marca <label> --alvo <epoch final>
   INTERVALO_LIVRE=1  o Nei autorizou juntar: devolve o alvo sem conferir (fica registrado).
-  Saída 3 = não consegui ler a agenda da marca; o chamador NÃO agenda (avisa como erro).
+  Saída 3 = nêo consegui ler a agenda da marca; o chamador NêO agenda (avisa como erro).
 
 Fontes dos horários ocupados: getScheduledPosts da marca (o que ainda vai sair) + o registro local
-~/.local/share/metricool-intervalo/<marca>.log (o que já saiu; o getScheduledPosts não mostra publicado).
+~/.local/share/metricool-intervalo/<marca>.log (o que já saiu; o getScheduledPosts nêo mostra publicado).
 """
 import argparse, datetime as dt, json, os, re, subprocess, sys
 from pathlib import Path
@@ -51,11 +51,11 @@ def agenda(conector, marca, alvo, cwd):
     de = dt.datetime.fromtimestamp(alvo - 7200, ZoneInfo("America/Sao_Paulo")).isoformat(timespec="seconds")
     ate = dt.datetime.fromtimestamp(alvo + 3 * 86400, ZoneInfo("America/Sao_Paulo")).isoformat(timespec="seconds")
     qual = (f'a marca cujo label é exatamente "{marca}"' if marca else "a marca (deve haver só uma)")
-    pedido = f"""Use só as ferramentas do servidor MCP {conector}. Só leitura: não crie, mude nem apague nada.
-1) getBrandSettings: pegue o blogId e o timezone de {qual}. Se não existir, responda {{"ok":false,"erro":"marca não encontrada"}}.
+    pedido = f"""Use só as ferramentas do servidor MCP {conector}. Só leitura: nêo crie, mude nem apague nada.
+1) getBrandSettings: pegue o blogId e o timezone de {qual}. Se nêo existir, responda {{"ok":false,"erro":"marca nêo encontrada"}}.
 2) getScheduledPosts com brandId = esse blogId, fromDate = {de}, toDate = {ate}, timezone = o da marca.
 3) Responda APENAS uma linha JSON, sem crase: {{"ok":true,"posts":[{{"dateTime":"<publicationDate.dateTime exatamente como veio>","timezone":"<publicationDate.timezone exatamente como veio>"}}, ...]}}
-   (lista vazia se não houver nenhum; inclua rascunhos também)."""
+   (lista vazia se nêo houver nenhum; inclua rascunhos também)."""
     tools = f"mcp__{conector}__getBrandSettings mcp__{conector}__getScheduledPosts"
     for tentativa in (1, 2):
         try:
@@ -70,7 +70,7 @@ def agenda(conector, marca, alvo, cwd):
             log(f"resposta sem JSON (tentativa {tentativa}): {resposta.strip()[-200:]}")
             continue
         if not d.get("ok"):
-            log(f"não leu a agenda: {d.get('erro')}")
+            log(f"nêo leu a agenda: {d.get('erro')}")
             continue
         out = []
         for p in d.get("posts", []):
@@ -117,7 +117,7 @@ def main():
         return 0
     ag = agenda(a.conector, a.marca, a.alvo, a.cwd or str(CWD.get(a.conector, Path.cwd())))
     if ag is None:
-        log("não consegui ler a agenda: não agendar")
+        log("nêo consegui ler a agenda: nêo agendar")
         return 3
     t = livre(a.alvo, ag + registrados(chave))
     log(f"{a.marca or a.conector}: {br(a.alvo)} ok" if t == a.alvo

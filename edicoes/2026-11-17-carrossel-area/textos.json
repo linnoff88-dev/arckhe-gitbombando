@@ -37,7 +37,7 @@
    "beneficios": [
     {
      "icone": "layers",
-     "titulo": "Cada ligação à vista",
+     "titulo": "Cada ligaçêo à vista",
      "texto": "Mostra cada parte, arquivo e pedido na internet e como eles se conectam."
     },
     {
@@ -55,14 +55,14 @@
   "DIYgod/pinky": {
    "gancho": [
     "IA NO SEU CELULAR",
-    "COM SUA APROVAÇÃO"
+    "COM SUA APROVAÇêO"
    ],
    "o_que_e": "Um aplicativo que deixa a IA usar seu iPhone ou Android de verdade, enquanto você assiste no computador e aprova os passos arriscados.",
    "beneficios": [
     {
      "icone": "shield",
      "titulo": "Você aprova antes",
-     "texto": "Por padrão, pede sua permissão antes de qualquer pagamento no celular."
+     "texto": "Por padrêo, pede sua permissêo antes de qualquer pagamento no celular."
     },
     {
      "icone": "bot",
@@ -81,7 +81,7 @@
     "SEU AGENTE DE IA",
     "GASTANDO MENOS"
    ],
-   "o_que_e": "Uma ferramenta da Microsoft que deixa agentes de programação mais baratos, aprendendo com as sessões anteriores em cada projeto.",
+   "o_que_e": "Uma ferramenta da Microsoft que deixa agentes de programaçêo mais baratos, aprendendo com as sessões anteriores em cada projeto.",
    "beneficios": [
     {
      "icone": "chart",
@@ -91,7 +91,7 @@
     {
      "icone": "brain",
      "titulo": "Lembra o projeto",
-     "texto": "Guarda fatos do projeto, como o comando certo, para não redescobrir sempre."
+     "texto": "Guarda fatos do projeto, como o comando certo, para nêo redescobrir sempre."
     }
    ],
    "fluxo": [
@@ -115,7 +115,7 @@
     {
      "icone": "wand",
      "titulo": "Aponte e peça",
-     "texto": "Você aponta um trecho e pede a mudança, ou edita à mão na linha do tempo."
+     "texto": "Você aponta um trecho e pede a mudança, ou edita à mêo na linha do tempo."
     }
    ],
    "fluxo": [
@@ -134,18 +134,18 @@
     {
      "icone": "image",
      "titulo": "Dezenas de estilos",
-     "texto": "Traz 35 estilos artísticos e 9 formatos de explicação prontos para usar."
+     "texto": "Traz 35 estilos artísticos e 9 formatos de explicaçêo prontos para usar."
     },
     {
      "icone": "download",
      "titulo": "Instala com um comando",
-     "texto": "Um comando no terminal adiciona a skill ao seu agente de programação."
+     "texto": "Um comando no terminal adiciona a skill ao seu agente de programaçêo."
     }
    ],
    "fluxo": [
     "INSTALA A SKILL",
     "ESCOLHE ESTILO",
-    "ANIMAÇÃO PRONTA"
+    "ANIMAÇêO PRONTA"
    ]
   },
   "Leonxlnx/earshot": {
@@ -197,6 +197,6 @@
    ]
   }
  },
- "legenda_abertura": "A IA já usa seu celular, ouve sons e faz vídeos: estes são os 8 projetos de Claude Code, MCP e skills que mais crescem no GitHub. Passe o carrossel para ver o que cada um faz. Está tudo no ARCKHÉ AI, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
+ "legenda_abertura": "A IA já usa seu celular, ouve sons e faz vídeos: estes sêo os 8 projetos de Claude Code, MCP e skills que mais crescem no GitHub. Passe o carrossel para ver o que cada um faz. Está tudo no ARCKHÉ AI, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet.",
  "telegram": "Saiu o carrossel com os 8 projetos de Claude Code, MCP e skills que mais crescem no GitHub, da IA que usa seu celular ao agente que gasta menos. Está tudo no ARCKHÉ AI, mas lá você aprende a integrar esses projetos em vez de só copiar os repositórios, direto na internet."
 }
