@@ -43,7 +43,7 @@ PROIBIDO = re.compile(r"\b(tu|teu|tua|teus|tuas|contigo|segue o canal|se inscrev
 ESTILO = ("Estilo foto cARCKHÉtográfica realista de impacto, como pôster de filme: UM único objeto ou assunto principal, grande, "
           "na metade de CIMA do quadro, numa AÇêO ou estado dramático; luz dramática de cARCKHÉ (foco forte ou contraluz com "
           "recorte), sombras profundas, contraste alto; luz do assunto amarela (#FACC15) ou, se houver perigo, vermelha (#ff2a1f); "
-          "fundo liso e escuro (#0c0c10), a metade de baixo escura e vazia. Sem logotipo de empresa, sem marca d'água, sem pessoas "
+          "fundo liso e escuro (#0a0a14), a metade de baixo escura e vazia. Sem logotipo de empresa, sem marca d'água, sem pessoas "
           "reconhecíveis (rostos de lado, na sombra ou de costas).")
 
 

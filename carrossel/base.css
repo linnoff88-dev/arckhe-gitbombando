@@ -1,12 +1,12 @@
-/* Carrossel do Bombando no GitHub — preto #0c0c10 + amarelo #FACC15, Sora nos títulos, Inter no corpo (ARCKHÉ-design) */
+/* Carrossel do Bombando no GitHub — preto #0a0a14 + amarelo #6C67BD, Sora nos títulos, Inter no corpo (ARCKHÉ-design) */
 @font-face { font-family: Sora; font-weight: 100 800; src: url("{{FONTS}}/Sora.ttf"); }
 @font-face { font-family: Inter; font-weight: 400; src: url("{{FONTS}}/Inter-400.ttf"); }
 @font-face { font-family: Inter; font-weight: 500; src: url("{{FONTS}}/Inter-500.ttf"); }
 @font-face { font-family: Inter; font-weight: 700; src: url("{{FONTS}}/Inter-700.ttf"); }
 
 :root {
-  --bg: #0c0c10; --bg2: #14141b; --card: #16161e; --line: #272730;
-  --txt: #e9e9ee; --mut: #9a9aa6; --amb: #FACC15; --amb-ink: #1a1206;
+  --bg: #0a0a14; --bg2: #14141f; --card: #1a1a2e; --line: #26263a;
+  --txt: #e8e6e0; --mut: #9a97a8; --amb: #6C67BD; --amb-ink: #0a0a14;
   --amb-line: rgba(250, 204, 21, .45); --amb-glow: rgba(250, 204, 21, .16);
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -81,7 +81,7 @@ svg { display: block; }
 .capa { padding: 0; }
 .mosaico { position: absolute; left: -90px; right: -90px; top: -60px; display: grid; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 250px; gap: 14px; transform: rotate(-6deg); opacity: .7; }
 .mosaico img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; }
-.veu { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(12, 12, 16, .25) 0%, rgba(12, 12, 16, .55) 28%, rgba(12, 12, 16, .93) 48%, #0c0c10 64%); }
+.veu { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(12, 12, 16, .25) 0%, rgba(12, 12, 16, .55) 28%, rgba(12, 12, 16, .93) 48%, #0a0a14 64%); }
 .capa .dentro { position: relative; z-index: 1; height: 100%; display: flex; flex-direction: column; align-items: center; padding: 70px 60px 90px; text-align: center; }
 .kicker { font: 800 26px/1 Sora, sans-serif; letter-spacing: .2em; color: var(--amb); border: 2px solid var(--amb-line); padding: 14px 24px;
   border-radius: 999px; background: rgba(12, 12, 16, .7); }

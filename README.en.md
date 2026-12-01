@@ -1,6 +1,6 @@
 # gitbombando — Bombando no GitHub
 
-[![Bombando no GitHub](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
+[![Bombando no GitHub](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gitbombando/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ gitbombando automatically creates a vertical reel (9:16) called **Bombando no Gi
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-gitbombando/
 
 ---
 

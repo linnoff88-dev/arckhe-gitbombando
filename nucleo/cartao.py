@@ -4,7 +4,7 @@
 - cartao_ranking: os 10 projetos em barras (estrelas ganhas no período) — o "panorama".
 
 HTML desenhado aqui e fotografado pelo Chrome headless do Playwright (o mesmo do pecas.screenshot).
-Cores e fontes do kit ARCKHÉ: preto #0c0c10, amarelo #FACC15, títulos Archivo Black/Sora, corpo Inter.
+Cores e fontes do kit ARCKHÉ: preto #0a0a14, amarelo #FACC15, títulos Archivo Black/Sora, corpo Inter.
 """
 import html, subprocess, tempfile
 from pathlib import Path
@@ -21,7 +21,7 @@ BASE = """<!doctype html><html><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;800;900&family=Sora:wght@700;800&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-html,body{width:1080px;height:1920px;background:#0c0c10;color:#e6e6e6;font-family:Inter,sans-serif;overflow:hidden}
+html,body{width:1080px;height:1920px;background:#0a0a14;color:#e6e6e6;font-family:Inter,sans-serif;overflow:hidden}
 .glow{position:absolute;left:-200px;top:-260px;width:1480px;height:1300px;
   background:radial-gradient(ellipse at 50% 40%,rgba(250,204,21,.16),rgba(250,204,21,0) 62%)}
 .grade{position:absolute;inset:0;height:1180px;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
@@ -36,14 +36,14 @@ CSS_REPO = """
   text-shadow:0 0 60px rgba(250,204,21,.35)}
 .pos small{font-size:120px;vertical-align:top;letter-spacing:0;margin-right:6px;opacity:.9}
 .foto{position:absolute;left:64px;top:220px;width:220px;height:220px;border-radius:36px;border:6px solid #FACC15;
-  object-fit:cover;background:#16161e;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+  object-fit:cover;background:#1a1a2e;box-shadow:0 20px 60px rgba(0,0,0,.6)}
 .nome{position:absolute;left:64px;right:64px;top:480px}
 .dono{font:800 38px Inter;color:#a8a8b3;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .repo{font:400 %TAM%px/1.02 'Archivo Black';color:#fff;letter-spacing:-1px;word-break:break-word}
 .desc{position:absolute;left:64px;right:64px;top:%DESC_Y%px;font:800 44px/1.25 Inter;color:#f1f1f1}
 .desc b{background:linear-gradient(transparent 58%,rgba(250,204,21,.85) 58%);color:#fff}
 .chips{position:absolute;left:64px;right:64px;top:%CHIPS_Y%px;display:flex;flex-wrap:wrap;gap:14px}
-.chip{border:2px solid #272730;background:#16161e;border-radius:40px;padding:10px 22px;font:800 30px Inter;color:#e6e6e6;white-space:nowrap}
+.chip{border:2px solid #26263a;background:#1a1a2e;border-radius:40px;padding:10px 22px;font:800 30px Inter;color:#e6e6e6;white-space:nowrap}
 .chip i{display:inline-block;width:20px;height:20px;border-radius:50%;margin-right:10px;vertical-align:-1px}
 .chip.am{border-color:#FACC15;color:#FACC15}
 .chip.vm{border-color:#ff2a1f;color:#ff8a80}
@@ -56,7 +56,7 @@ CSS_RANK = """
 .lista{position:absolute;left:56px;right:56px;top:318px}
 .r{display:flex;align-items:center;gap:16px;height:76px}
 .n{flex:0 0 64px;font:400 40px 'Archivo Black';color:#FACC15;text-align:right}
-.r img{flex:0 0 52px;width:52px;height:52px;border-radius:12px;background:#16161e}
+.r img{flex:0 0 52px;width:52px;height:52px;border-radius:12px;background:#1a1a2e}
 .nm{flex:0 0 330px;font:800 30px Inter;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .bar{flex:1;height:34px;background:rgba(255,255,255,.07);border-radius:9px;overflow:hidden}
 .bar i{display:block;height:100%;background:#FACC15;border-radius:9px}

@@ -187,9 +187,9 @@ def main(a):
 
 
 def cartao(nome, saida):
-    """Cartêo 1200x630 preto #0c0c10 com o nome do repo em amarelo #FACC15 (padrêo ARCKHÉ)."""
+    """Cartêo 1200x630 preto #0a0a14 com o nome do repo em amarelo #FACC15 (padrêo ARCKHÉ)."""
     from PIL import ImageDraw, ImageFont
-    im = Image.new("RGB", (1200, 630), "#0c0c10"); d = ImageDraw.Draw(im)
+    im = Image.new("RGB", (1200, 630), "#0a0a14"); d = ImageDraw.Draw(im)
     def fonte(t):
         for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "DejaVuSans-Bold.ttf"):
             try:

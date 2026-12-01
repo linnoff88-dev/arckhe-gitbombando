@@ -1,6 +1,6 @@
 # gitbombando — Bombando no GitHub
 
-[![Bombando no GitHub](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Bombando no GitHub](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gitbombando/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -18,7 +18,7 @@ ARCKHÉ.DEV en Telegram. Es para quienes quieren saber qué está causando furor
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-gitbombando/
 
 ---
 

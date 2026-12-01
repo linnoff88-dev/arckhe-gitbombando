@@ -1,11 +1,12 @@
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8">
+<html lang="pt-BR"><head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon"><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@500;700;900&family=JetBrains+Mono:wght@500;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/deck.gl@9.0.38/dist.min.js"></script>
 <script src="geo.js"></script>
 <script src="cena.js"></script>
 <style>
-:root{--red:#ff2a1f;--amb:#FACC15;--blu:#5ec8ff;--ink:#0b0f14}
+:root{--red:#ff2a1f;--amb:#6C67BD;--blu:#5ec8ff;--ink:#0b0f14}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#05080c;font-family:Inter,sans-serif;color:#fff}
 #mapa{position:absolute;inset:0}
@@ -73,17 +74,17 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#05080c;font-fam
 #club .tx small{display:block;font:700 26px Inter;color:#556}
 /* fecho segurado (Nei, 28/10/2026): depois da última palavra o cartêo fica ~9 s e o gesto de comentar é encenado:
    campo de comentário → texto digitando → Publicar → comentário publicado. Sem legenda (a fala acabou). */
-#fecho{position:absolute;inset:0;background:#0c0c10;opacity:0;pointer-events:none}
+#fecho{position:absolute;inset:0;background:#0a0a14;opacity:0;pointer-events:none}
 #comenta{position:absolute;left:56px;right:56px;top:470px;background:#16161c;border:2px solid rgba(255,255,255,.16);border-radius:28px;
  padding:26px 30px 30px;opacity:0;box-shadow:0 30px 80px rgba(0,0,0,.6)}
-#comenta .h{font:900 26px Inter;letter-spacing:3px;color:#FACC15;text-transform:uppercase;margin-bottom:18px}
+#comenta .h{font:900 26px Inter;letter-spacing:3px;color:#6C67BD;text-transform:uppercase;margin-bottom:18px}
 #comenta .lin{display:flex;align-items:center;gap:18px}
 #comenta .av{flex:0 0 72px;height:72px;border-radius:50%;background:#2a2a33;display:grid;place-items:center;font:900 34px Inter}
-#comenta .cx{flex:1;min-height:76px;border-bottom:3px solid #FACC15;font:800 44px/1.2 Inter;color:#fff;display:flex;align-items:center;overflow-wrap:anywhere}
+#comenta .cx{flex:1;min-height:76px;border-bottom:3px solid #6C67BD;font:800 44px/1.2 Inter;color:#fff;display:flex;align-items:center;overflow-wrap:anywhere}
 #comenta .cx .ph{color:rgba(255,255,255,.38);font-weight:700}
-#comenta .cur{display:inline-block;width:4px;height:48px;background:#FACC15;margin-left:4px;vertical-align:middle}
+#comenta .cur{display:inline-block;width:4px;height:48px;background:#6C67BD;margin-left:4px;vertical-align:middle}
 #comenta .bt{display:flex;justify-content:flex-end;margin-top:22px;position:relative}
-#comenta .pub{background:#FACC15;color:#0c0c10;font:900 38px Inter;border-radius:999px;padding:14px 40px}
+#comenta .pub{background:#6C67BD;color:#0a0a14;font:900 38px Inter;border-radius:999px;padding:14px 40px}
 #comenta .mao{position:absolute;font-size:72px;line-height:1}
 #comenta .pos{display:flex;gap:18px;align-items:flex-start;margin-top:24px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12)}
 #comenta .pos b{display:block;font:800 26px Inter;color:#aab}
@@ -118,9 +119,9 @@ body.cn .painel .n{font-size:170px}body.cn .painel .u{font-size:38px}
 body.cn .painel .lg{display:flex;align-items:center;justify-content:center;flex:1;min-height:260px}
 body.cn .painel .lg img{max-width:100%;max-height:300px;object-fit:contain}
 body.cn .painel .lg.pq{flex:0 0 auto;min-height:0;justify-content:flex-start;margin-bottom:14px}body.cn .painel .lg.pq img{max-height:150px}
-#lista{position:absolute;left:56px;right:56px;top:860px;background:rgba(12,12,16,.88);border:2px solid rgba(250,204,21,.45);border-left:10px solid #FACC15;
+#lista{position:absolute;left:56px;right:56px;top:860px;background:rgba(12,12,16,.88);border:2px solid rgba(250,204,21,.45);border-left:10px solid #6C67BD;
  border-radius:22px;padding:18px 30px 22px;opacity:0;backdrop-filter:blur(6px)}
-#lista .k{font:900 22px Inter;letter-spacing:3px;color:#FACC15;text-transform:uppercase;margin-bottom:8px}
+#lista .k{font:900 22px Inter;letter-spacing:3px;color:#6C67BD;text-transform:uppercase;margin-bottom:8px}
 #lista .it{font:900 46px/1.3 Inter;color:#fff}
 body.cn #cta{top:1290px;left:40px;right:470px;padding:22px 24px;min-height:300px}
 body.cn #cta .a{font-size:52px}
@@ -190,37 +191,37 @@ body.limpo .pino .cx small{font-size:38px}
 body.limpo .pino .pt{width:30px;height:30px}
 /* diagrama animado (19/10/2026, Nei: "visual limpo, nêo só imagem: animações, diagramas"): fundo preto com grade leve,
    nós que acendem na palavra falada; área y 150–1160 (acima da legenda/painel/avatar do modo canto) */
-#diag{position:absolute;inset:0;opacity:0;pointer-events:none;background:#0c0c10;
+#diag{position:absolute;inset:0;opacity:0;pointer-events:none;background:#0a0a14;
   background-image:radial-gradient(ellipse at 50% 32%,rgba(250,204,21,.10),transparent 60%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
   background-size:100% 100%,60px 60px,60px 60px}
 #diag .area{position:absolute;left:60px;right:60px;top:150px;height:1010px}
-#diag .dt{font:900 30px Inter;letter-spacing:4px;color:#FACC15;text-transform:uppercase;margin:0 0 26px 4px}
+#diag .dt{font:900 30px Inter;letter-spacing:4px;color:#6C67BD;text-transform:uppercase;margin:0 0 26px 4px}
 #diag .no{position:relative;display:flex;align-items:center;gap:24px;background:rgba(20,24,32,.94);border:2px solid rgba(255,255,255,.14);border-radius:24px;padding:20px 28px;box-sizing:border-box}
-#diag .no.at{border-color:#FACC15;box-shadow:0 0 44px rgba(250,204,21,.28)}
+#diag .no.at{border-color:#6C67BD;box-shadow:0 0 44px rgba(250,204,21,.28)}
 #diag .no.vd{border-color:#22c55e;box-shadow:0 0 44px rgba(34,197,94,.25)}
 #diag .no .ic{font-size:58px;line-height:1;flex:0 0 auto}
 #diag .no .tx{font:900 44px/1.1 Inter;color:#fff}
 #diag .no .tx small{display:block;font:700 26px/1.25 Inter;color:#a8b0bd;margin-top:6px}
 #diag .no .num{position:absolute;right:22px;top:16px;font:800 22px 'JetBrains Mono';color:rgba(250,204,21,.8)}
 #diag .seta{position:relative;height:58px;margin-left:70px}
-#diag .seta i{position:absolute;left:0;top:0;width:6px;border-radius:3px;background:#FACC15}
-#diag .seta b{position:absolute;left:-11px;width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:18px solid #FACC15}
+#diag .seta i{position:absolute;left:0;top:0;width:6px;border-radius:3px;background:#6C67BD}
+#diag .seta b{position:absolute;left:-11px;width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-top:18px solid #6C67BD}
 #diag .hub{position:absolute;inset:60px 0 0 0}
 #diag .hub svg{position:absolute;inset:0;width:100%;height:100%}
 #diag .hub .no{position:absolute;width:290px;flex-direction:column;align-items:flex-start;gap:8px;padding:18px 22px}
 #diag .hub .no .ic{font-size:48px}#diag .hub .no .tx{font-size:34px}#diag .hub .no .tx small{font-size:23px}
 #diag .hub .cx{position:absolute;width:280px;height:280px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
-  background:radial-gradient(circle,rgba(250,204,21,.22),rgba(20,24,32,.96) 70%);border:3px solid #FACC15;box-shadow:0 0 70px rgba(250,204,21,.3);box-sizing:border-box;padding:20px}
+  background:radial-gradient(circle,rgba(250,204,21,.22),rgba(20,24,32,.96) 70%);border:3px solid #6C67BD;box-shadow:0 0 70px rgba(250,204,21,.3);box-sizing:border-box;padding:20px}
 #diag .hub .cx .ic{font-size:70px}#diag .hub .cx .tx{font:900 34px/1.1 Inter;color:#fff;margin-top:8px}
 #diag .term{background:#07090d;border:2px solid rgba(255,255,255,.16);border-radius:22px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
 #diag .term .bar{height:54px;background:#151922;display:flex;align-items:center;gap:12px;padding:0 22px}
 #diag .term .bar i{width:18px;height:18px;border-radius:50%;background:#3a3f4b}#diag .term .bar i:first-child{background:#ff5f57}#diag .term .bar i:nth-child(2){background:#febc2e}#diag .term .bar i:nth-child(3){background:#28c840}
 #diag .term .bar span{margin-left:14px;font:800 22px 'JetBrains Mono';color:#8b93a1}
 #diag .term .ln{font:500 33px/1.45 'JetBrains Mono';color:#d6dbe3;padding:0 30px;white-space:pre-wrap;word-break:break-word}
-#diag .term .ln.cmd{color:#fff;font-weight:800}#diag .term .ln.cmd::before{content:'$ ';color:#FACC15}
+#diag .term .ln.cmd{color:#fff;font-weight:800}#diag .term .ln.cmd::before{content:'$ ';color:#6C67BD}
 #diag .term .ln.ok{color:#4ade80;font-weight:800}#diag .term .ln.cm{color:#7d8696}
 #diag .term .corpo{padding:26px 0 34px}
-#diag .term .cur{display:inline-block;width:16px;height:32px;background:#FACC15;vertical-align:-5px;margin-left:4px}
+#diag .term .cur{display:inline-block;width:16px;height:32px;background:#6C67BD;vertical-align:-5px;margin-left:4px}
 #diag .cp .no{padding:12px 24px}#diag .cp .no .ic{font-size:46px}#diag .cp .no .tx{font-size:38px}#diag .cp .no .tx small{font-size:22px;margin-top:3px}
 #diag .cp .seta{height:40px}
 
@@ -467,7 +468,7 @@ function diagrama(t){
     const pos=d.nos.map((n,i)=>{const a=-Math.PI/2+i*2*Math.PI/N; return [cx+R[0]*Math.cos(a)*(N>4?1:.9), cy+R[1]*Math.sin(a)];});
     let sv=`<svg viewBox="0 0 ${W} ${H}">`;
     d.nos.forEach((n,i)=>{ const k=ent(n.t,.45); if(!k) return; const [x,y]=pos[i];
-      sv+=`<line x1="${cx}" y1="${cy}" x2="${cx+(x-cx)*k}" y2="${cy+(y-cy)*k}" stroke="${i===ultimo?'#FACC15':'rgba(250,204,21,.45)'}" stroke-width="${i===ultimo?6:4}" stroke-linecap="round"/>`; });
+      sv+=`<line x1="${cx}" y1="${cy}" x2="${cx+(x-cx)*k}" y2="${cy+(y-cy)*k}" stroke="${i===ultimo?'#6C67BD':'rgba(250,204,21,.45)'}" stroke-width="${i===ultimo?6:4}" stroke-linecap="round"/>`; });
     sv+='</svg>';
     h+=`<div class="hub">${sv}`;
     if(d.centro){const k=ent(Math.min(d.centro.t,d.ini+.3),.5); h+=`<div class="cx" style="left:${cx-140}px;top:${cy-140}px;opacity:${k};transform:scale(${.8+.2*k})"><div class="ic">${d.centro.ic||''}</div><div class="tx">${d.centro.txt}</div></div>`;}
