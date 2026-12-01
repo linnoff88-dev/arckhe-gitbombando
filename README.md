@@ -1,6 +1,6 @@
 # gitbombando — Bombando no GitHub
 
-[![Bombando no GitHub](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gitbombando/guia/)
+[![Bombando no GitHub](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gitbombando/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
