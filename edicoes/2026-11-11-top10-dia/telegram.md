@@ -2,7 +2,7 @@
 
 O Astryx da Meta segue no topo do GitHub com +2.842 estrelas. Em segundo, o Sure, app de finanças pessoais aberto e gratuito, e no pódio ainda uma IA que analisa a bolsa todo dia. Google, OpenAI e Vercel também aparecem.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-11-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-11-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **meta/astryx** · +2.842 ⭐ — Da Meta: o kit de telas usado em treze mil apps internos, agora aberto e pronto pra IA.

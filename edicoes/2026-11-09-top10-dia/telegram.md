@@ -2,7 +2,7 @@
 
 O Sherlock, que acha suas contas em mais de 400 redes só pelo apelido, disparou ao topo do GitHub com +4.294 estrelas. Em segundo, a Meta abriu o Astryx, o kit de telas de 13 mil apps internos. Anthropic, Google DeepMind e um WiFi que enxerga atrás da parede completam a lista.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-09-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-09-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **sherlock-project/sherlock** · +4.294 ⭐ — Procura um nome de usuário em mais de quatrocentas redes sociais e lista onde ele existe.

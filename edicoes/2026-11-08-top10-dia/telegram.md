@@ -2,7 +2,7 @@
 
 A Cloudflare segurou o topo do GitHub pelo segundo dia: o Security Audit, que faz a IA caçar falhas de segurança, ganhou +2.085 estrelas. No pódio também o OpenMausBot, time de robôs de IA de graça, e o Sherlock, que acha suas contas em mais de 400 redes só pelo apelido. Google e Anthropic disputam as receitas de IA no meio da lista.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-08-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **cloudflare/security-audit-skill** · +2.085 ⭐ — Da Cloudflare: a sua IA vira um auditor que caça falhas de segurança antes dos hackers.

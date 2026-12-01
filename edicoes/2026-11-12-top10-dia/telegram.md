@@ -2,7 +2,7 @@
 
 O Astryx da Meta segue no topo do GitHub com +2.776 estrelas, e o Sure, app de finanças aberto, segura o segundo lugar. A surpresa do dia: um projeto que libera os mostradores de luxo da Hermès em qualquer Apple Watch cresceu 41% em 24 horas.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-12-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-12-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **meta/astryx** · +2.776 ⭐ — Da Meta: o kit de telas usado em treze mil apps internos, agora aberto e pronto pra IA.

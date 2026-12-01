@@ -2,7 +2,7 @@
 
 O que bombou no GitHub este mês: o rea, uma IA que desmonta qualquer programa para entender como funciona, ganhou 426.427 estrelas, mais que os outros nove juntos. Logo atrás, um estúdio de voz grátis que faz o que a ElevenLabs cobra. E um alerta: um conversor de jogos de PS5 para PC também subiu forte.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-top10-mes/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-04-top10-mes/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **morluto/rea** · +426.427 ⭐ — IA que desmonta qualquer programa, do aplicativo ao código de máquina.

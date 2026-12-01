@@ -2,7 +2,7 @@
 
 O Google Chrome saltou do oitavo para o primeiro lugar do GitHub com +1.875 estrelas, quase 84% a mais em um dia. No pódio também estêo o Sure, app de finanças aberto, e o Codex Security da OpenAI, que caça falhas no código.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-13-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-13-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **GoogleChrome/modern-web-guidance-src** · +1.875 ⭐ — Do Google Chrome: ensina a sua IA a montar sites do jeito moderno, sem truques velhos.

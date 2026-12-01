@@ -2,7 +2,7 @@
 
 A Meta abriu o Astryx, o kit de telas de mais de 13 mil apps internos, e ele assumiu o topo do GitHub com +3.111 estrelas. O Sherlock, caça-apelidos de ontem, caiu para segundo. Anthropic aparece duas vezes, e a IA agora manda na sua casa inteligente.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-10-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-10-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **meta/astryx** · +3.111 ⭐ — Da Meta: o kit de telas usado em treze mil apps internos, agora aberto e pronto pra IA.

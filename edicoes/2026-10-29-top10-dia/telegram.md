@@ -2,7 +2,7 @@
 
 O que bombou hoje no GitHub: o Impeccable, que ensina a IA a caprichar no visual e dedura design com cara de robô, saiu do sexto lugar de ontem para o primeiro, com 2.881 estrelas em um dia. O professor de IA DeepTutor ficou com a prata. E um alerta: a coleçêo para burlar as travas das IAs subiu para o bronze.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-10-29-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-10-29-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **pbakaus/impeccable** · +2.881 ⭐ — Ensina a IA a caprichar no visual e a pegar aquele design com cara de robô.

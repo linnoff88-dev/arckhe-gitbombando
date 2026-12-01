@@ -359,7 +359,7 @@ def metritds(cd, d, S, leg, titulo):
             j = Path(tmp) / f"gitbombando-{cd.name}-{k:02d}.jpg"
             Image.open(p).convert("RGB").save(j, quality=92)
             arqs.append(j)
-            urls.append(f"https://github.com/linnoff88-dev/gitbombando/releases/download/{rel}/{j.name}")
+            urls.append(f"https://github.com/linnoff88-dev/arckhe-gitbombando/releases/download/{rel}/{j.name}")
         r = subprocess.run(["gh", "release", "upload", rel, *map(str, arqs), "-R", "linnoff88-dev/gitbombando", "--clobber"],
                            capture_output=True, text=True, timeout=900)
         if r.returncode:

@@ -2,7 +2,7 @@
 
 O Top 10 da semana no GitHub somou 63.372 estrelas. No topo, o Astryx, kit de design que a Meta abriu de graça, com 13.660 estrelas em sete dias. Logo atrás, o polêmico Sherlock, que caça contas em mais de 400 redes sociais.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-top10-semana/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-15-top10-semana/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **meta/astryx** · +13.660 ⭐ — O kit de design da Meta, usado em mais de treze mil apps, agora aberto e pronto para IA.

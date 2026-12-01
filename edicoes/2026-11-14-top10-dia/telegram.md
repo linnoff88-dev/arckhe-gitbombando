@@ -2,7 +2,7 @@
 
 O Google segue no primeiro lugar do GitHub pelo segundo dia, com +1.225 estrelas no Modern Web Guidance, e ainda emplacou o Chrome DevTools para agentes em quarto. No pódio também estêo o revisor de código da Alibaba e um analista de ações com IA.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-14-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-14-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **GoogleChrome/modern-web-guidance-src** · +1.225 ⭐ — Do Google Chrome: ensina a sua IA a montar sites do jeito moderno, sem truques velhos.

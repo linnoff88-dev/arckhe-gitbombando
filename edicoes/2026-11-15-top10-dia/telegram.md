@@ -2,7 +2,7 @@
 
 O Google segue no primeiro lugar do GitHub, com +1.220 estrelas no Modern Web Guidance, e ainda emplacou o Chrome DevTools para agentes em quarto. No pódio também estêo o Plannotator, que deixa você corrigir o plano da IA, e o Veyra, que cresceu quase 40% num dia.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-15-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-15-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **GoogleChrome/modern-web-guidance-src** · +1.220 ⭐ — Do Google Chrome: ensina a sua IA a montar sites do jeito moderno, sem truques velhos.

@@ -2,7 +2,7 @@
 
 O Claude Mem, que dá memória para a sua IA, liderou o GitHub hoje com 1.723 estrelas. Na prata, um estúdio de videogame inteiro feito de 49 agentes de IA, e a estreia mais explosiva foi o Orkas, que cresceu quase um quarto num dia.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-10-31-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-10-31-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **thedotmack/claude-mem** · +1.723 ⭐ — Memória para a IA lembrar o que você fez nas conversas anteriores, sem repetir tudo.

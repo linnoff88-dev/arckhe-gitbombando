@@ -2,7 +2,7 @@
 
 O Top 10 da semana no GitHub somou 67.733 estrelas. Três dos dez sêo kits pra IA parar de fazer site com cara de robô: Impeccable, Hallmark e Taste Skill. No topo, o T3 Code, que controla todas as IAs que programam no seu computador até pelo celular.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-top10-semana/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-04-top10-semana/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **pingdotgg/t3code** · +12.542 ⭐ — Controla todas as IAs que programam no seu computador pelo celular, num painel só.

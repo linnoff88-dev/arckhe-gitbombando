@@ -2,7 +2,7 @@
 
 Vercel e NVIDIA tomaram o topo do GitHub hoje. O Agent Desktop, da Vercel, faz a IA usar os programas do seu computador sozinha e levou 2.463 estrelas. A NVIDIA veio logo atrás, com uma ferramenta pra IA parar de errar os números da empresa.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-04-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-04-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **vercel-labs/agent-desktop** · +2.463 ⭐ — Da Vercel: a IA enxerga e usa os programas do seu computador, no Mac, Windows e Linux.

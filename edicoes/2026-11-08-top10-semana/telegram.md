@@ -2,7 +2,7 @@
 
 O Top 10 da semana no GitHub somou 79.373 estrelas. No topo, o T3 Code, que comanda todas as IAs que programam no seu computador até pelo celular, com 17.100 estrelas em sete dias. Na lista ainda tem time de robôs, estúdio de games feito por IA e até astrologia chinesa.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-08-top10-semana/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-08-top10-semana/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **pingdotgg/t3code** · +17.100 ⭐ — Controla todas as IAs que programam no seu computador pelo celular, num painel só.

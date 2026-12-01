@@ -2,7 +2,7 @@
 
 A Cloudflare tomou o topo do GitHub: o Security Audit, que transforma a sua IA num caçador de falhas de segurança, ganhou +2.548 estrelas num dia. A NVIDIA caiu para terceiro e o Skills segue no pódio pela sexta vez. Google, Microsoft e Meta também aparecem no Top 10.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-07-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-07-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **cloudflare/security-audit-skill** · +2.548 ⭐ — Da Cloudflare: a sua IA vira um auditor que caça falhas de segurança antes dos hackers.

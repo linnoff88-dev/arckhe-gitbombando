@@ -2,7 +2,7 @@
 
 Pelo segundo dia seguido, o Agent Desktop da Vercel lidera o GitHub: uma IA que abre programas, clica e digita no seu computador sozinha (+2.470 estrelas). A NVIDIA vem em segundo com o Auto Ontology, que ajuda a IA a acertar os números da empresa. E o Claude Mem e o Skills nêo saem do Top 10.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-05-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-05-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **vercel-labs/agent-desktop** · +2.470 ⭐ — Da Vercel: a IA abre, clica e digita nos programas do seu computador, sozinha.

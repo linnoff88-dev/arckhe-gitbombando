@@ -2,7 +2,7 @@
 
 Disputa apertada no GitHub hoje: o Impeccable ficou em primeiro com 2.299 estrelas, só 17 à frente do DeepTutor. No bronze, uma coleçêo polêmica para burlar as travas das IAs, e de surpresa um programa de astrologia chinesa no quinto lugar.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-10-30-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-10-30-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **pbakaus/impeccable** · +2.299 ⭐ — Ensina a IA a caprichar no visual e a pegar aquele design com cara de robô.

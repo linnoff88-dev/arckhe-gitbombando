@@ -2,7 +2,7 @@
 
 A NVIDIA tomou o topo do GitHub: o Auto Ontology, que ajuda a IA a parar de inventar números da empresa, ganhou +2.679 estrelas e cresceu quase 50% num dia. O Agent Desktop, da Vercel, caiu para segundo depois de dois dias liderando. E o Skills, o Scrapling e o Floci nêo saem do Top 10.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-06-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-06-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **NVIDIA/auto-ontology** · +2.679 ⭐ — Da NVIDIA: um mapa dos dados da empresa para a IA parar de inventar números.

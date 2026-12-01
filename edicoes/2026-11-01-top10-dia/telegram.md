@@ -2,7 +2,7 @@
 
 O T3 Code, que deixa você comandar as IAs do seu computador pelo celular, liderou o GitHub hoje com 3.100 estrelas, o dobro do segundo. No bronze, a estreia Hex: você fala e ele digita, sem mandar nada pra internet.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-01-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-01-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **pingdotgg/t3code** · +3.100 ⭐ — Comande as IAs que rodam no seu computador direto do celular, de onde estiver.

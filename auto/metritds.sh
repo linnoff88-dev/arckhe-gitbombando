@@ -61,7 +61,7 @@ gh release view social -R linnoff88-dev/gitbombando >/dev/null 2>&1 || \
 TMP="$(mktemp -d)"; cp "$V" "$TMP/$NOME"
 gh release upload social "$TMP/$NOME" -R linnoff88-dev/gitbombando --clobber || { echo "Falhou: upload na release"; rm -rf "$TMP"; exit 1; }
 rm -rf "$TMP"
-MEDIA="https://github.com/linnoff88-dev/gitbombando/releases/download/social/$NOME"
+MEDIA="https://github.com/linnoff88-dev/arckhe-gitbombando/releases/download/social/$NOME"
 # Entregar a URL do CDN evita timeout do fetcher do Metricool no redirecionamento GitHub.
 MEDIA=$(python3 "$RAIZ/auto/resolver_midia.py" "$MEDIA") || exit 1
 

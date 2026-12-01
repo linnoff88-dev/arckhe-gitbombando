@@ -2,7 +2,7 @@
 
 O que bombou hoje no GitHub: o DeepTutor, um professor particular de IA aberto e gratuito, ganhou 2.371 estrelas em um dia. Logo atrás, três kits que ensinam a IA a fazer design com cara de profissional. E um alerta: uma coleçêo para burlar as travas das IAs também subiu forte.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-10-28-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-10-28-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **HKUDS/DeepTutor** · +2.371 ⭐ — Professor particular de IA que monta aulas sob medida e acompanha você a vida toda.

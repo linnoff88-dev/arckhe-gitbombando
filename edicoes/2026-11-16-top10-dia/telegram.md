@@ -2,7 +2,7 @@
 
 Virada no GitHub: o Univer, kit aberto pra montar seu próprio escritório com IA, ganhou 1.878 estrelas e tirou o Google do primeiro lugar. No pódio ainda estêo o Modern Web Guidance, do Google, e o LoopForge, da Tencent, que cresceu 90% num dia.
 
-[[img:/home/nmaldaner/projetos/gitbombando/edicoes/2026-11-16-top10-dia/video.mp4]]
+[[img:/home/nmaldaner/projetos/arckhe-gitbombando/edicoes/2026-11-16-top10-dia/video.mp4]]
 ---
 🏆 **Os 10 que mais ganharam estrelas**
 1. **dream-num/univer** · +1.878 ⭐ — Kit pra montar o seu próprio escritório com IA: planilhas, textos e slides.
