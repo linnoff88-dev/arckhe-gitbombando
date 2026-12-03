@@ -14,4 +14,4 @@ Um programa que acha um apelido em mais de 400 redes sociais lidera o Top 10 do 
 10. garrytan/gbrain — https://github.com/garrytan/gbrain
 
 Cursos grátis de IA em ARCKHÉ AI
-#github #opensource #ia #programacao #ARCKHÉclub
+#github #opensource #ia #programacao #ARCKHÉ AI

@@ -12,4 +12,4 @@ A IA já usa seu celular, ouve sons e faz vídeos: estes sêo os 8 projetos de C
 8. Louis-CFM/coucou
 
 Tá tudo no ARCKHÉ AI: lá você aprende a integrar estes projetos em vez de só copiar, direto na internet
-#github #opensource #ia #programacao #ARCKHÉclub
+#github #opensource #ia #programacao #ARCKHÉ AI

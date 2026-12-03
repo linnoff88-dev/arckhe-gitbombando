@@ -12,4 +12,4 @@ Modelos de IA que antes pediam um datacenter agora rodam no notebook, no celular
 8. huawei-csl/MACaQ
 
 Tá tudo no ARCKHÉ AI: lá você aprende a integrar estes projetos em vez de só copiar, direto na internet
-#github #opensource #ia #programacao #ARCKHÉclub
+#github #opensource #ia #programacao #ARCKHÉ AI

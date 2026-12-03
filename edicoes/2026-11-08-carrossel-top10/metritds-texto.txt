@@ -14,4 +14,4 @@ Google, Anthropic e Cloudflare abriram as receitas que ensinam a IA a trabalhar,
 10. ranxianglei/billion-context — https://github.com/ranxianglei/billion-context
 
 Cursos grátis de IA em ARCKHÉ AI
-#github #opensource #ia #programacao #ARCKHÉclub
+#github #opensource #ia #programacao #ARCKHÉ AI

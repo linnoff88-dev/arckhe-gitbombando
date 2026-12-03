@@ -50,7 +50,7 @@ Somente depois de o Nei autorizar expressamente a API da Anthropic para as etapa
 2. Selecionar cada etapa desejada, por exemplo:
 
 ```bash
-./ia configurar roteiro --tipo api --motor anthropic --modelo claude-opus-5-5 --esforco low --chave-nome ARCKHÉpro-api-key
+./ia configurar roteiro --tipo api --motor anthropic --modelo claude-opus-5-5 --esforco low --chave-nome ARCKHÉ AI-api-key
 ./ia validar
 ```
 
@@ -102,7 +102,7 @@ Os dois motores geraram uma ficha do Top 10 de 14/11, com os mesmos dados e o me
 
 | Motor | Modelo / esforço | Resultado do roteiro | Tempo observado |
 |---|---|---|---|
-| API Anthropic, chave ARCKHÉpro-api-key | claude-opus-5-5 / low | 13 partes, 2.275 caracteres, aprovado | 37,87 s |
+| API Anthropic, chave ARCKHÉ AI-api-key | claude-opus-5-5 / low | 13 partes, 2.275 caracteres, aprovado | 37,87 s |
 | Assinatura Codex | gpt-6.1-sol / medium | 13 partes, 1.945 caracteres, aprovado | 42,15 s |
 
 A chamada Anthropic retornou o modelo claude-opus-5-5 e registrou 22.138 tokens de entrada e 4.649 de saída (1.643 de raciocínio). Sêo contagens medidas, nêo estimativa de custo em dinheiro. O teste Codex usou a assinatura, sem chave de API.
@@ -113,7 +113,7 @@ O script `tests/teste_motores_reais.py` permite repetir o teste em um destino no
 
 ## Ativaçêo em produçêo — 15/11/2026 (v1.6.0)
 
-Pedido posterior do Nei: “entao deixa ele operacional com claude api, ok”. Anthropic ativada em roteiro, revisao_video, carrossel_filtro, carrossel_textos e carrossel_revisao. Chave referenciada: ARCKHÉpro-api-key no wifi/.env. Os modelos e esforços permanecem Opus 5.5/low para texto/filtro e Opus 5.5/medium para revisêo. O YAML registra a autorizaçêo e limita o uso às cinco etapas. Nêo é necessário reiniciar os timers; as próximas chamadas leem a configuraçêo.
+Pedido posterior do Nei: “entao deixa ele operacional com claude api, ok”. Anthropic ativada em roteiro, revisao_video, carrossel_filtro, carrossel_textos e carrossel_revisao. Chave referenciada: ARCKHÉ AI-api-key no wifi/.env. Os modelos e esforços permanecem Opus 5.5/low para texto/filtro e Opus 5.5/medium para revisêo. O YAML registra a autorizaçêo e limita o uso às cinco etapas. Nêo é necessário reiniciar os timers; as próximas chamadas leem a configuraçêo.
 
 A capa permanece Codex por assinatura. A consulta da agenda e o agendamento pelo Metricool permanecem Claude por assinatura/MCP: a API de texto nêo fornece esse conector. Portanto, o limite semanal da assinatura ainda pode impedir a publicaçêo no Metricool, embora texto e revisêo já usem API. Nêo houve reexecuçêo de edições anteriores nesta ativaçêo. OpenAI/OpenRouter seguem desativadas.
 

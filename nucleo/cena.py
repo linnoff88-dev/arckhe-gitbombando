@@ -202,7 +202,7 @@ def montar(pasta, ficha, falas):
     fontes = [{"ini": .3, "fim": DUR, "html": ficha["fonte"]}]
 
     cores = {n(k): v for k, v in (ficha.get("cores") or {}).items()}
-    for k in ("ARCKHÉclub", "comentarios", "link"):
+    for k in ("ARCKHÉ AI", "comentarios", "link"):
         cores.setdefault(k, "#FACC15")
     legenda = []
     for t in T:

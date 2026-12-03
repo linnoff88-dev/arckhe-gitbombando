@@ -19,7 +19,7 @@
 #    motor: anthropic
 #    modelo: claude-opus-5-5
 #    esforco: low
-#    chave_nome: ARCKHÉpro-api-key
+#    chave_nome: ARCKHÉ AI-api-key
 #    Autorizada pelo Nei em 15/11 para texto e revisêo dos crons deste projeto.
 #    Escopo registrado abaixo em api.autorizacao e api.etapas_autorizadas.
 #
@@ -66,7 +66,7 @@ api:
     - carrossel_textos
     - carrossel_revisao
   arquivo_chaves: /home/nmaldaner/projetos/wifi/.env
-  chave_nome: ARCKHÉpro-api-key
+  chave_nome: ARCKHÉ AI-api-key
   versao_anthropic: '2023-06-01'
   # Autorizações e referências sêo independentes por serviço. Nêo colocar chaves aqui.
   # OpenAI e OpenRouter estêo preparados, sem autorizaçêo nem teste real de API.

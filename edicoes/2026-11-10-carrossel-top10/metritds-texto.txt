@@ -14,4 +14,4 @@ Hoje o GitHub foi tomado por receitas prontas para a IA: Anthropic, Meta e Googl
 10. ranxianglei/billion-context
 
 Cursos grátis de IA em ARCKHÉ AI
-#github #opensource #ia #programacao #ARCKHÉclub
+#github #opensource #ia #programacao #ARCKHÉ AI

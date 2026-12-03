@@ -14,4 +14,4 @@ Google, Nvidia, Alibaba e Tencent dominaram o GitHub hoje com ferramentas que en
 10. NVIDIA/SkillEvaluator
 
 Tá tudo no ARCKHÉ AI: lá você aprende a integrar estes projetos em vez de só copiar, direto na internet
-#github #opensource #ia #programacao #ARCKHÉclub
+#github #opensource #ia #programacao #ARCKHÉ AI
