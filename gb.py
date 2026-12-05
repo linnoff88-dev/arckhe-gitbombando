@@ -40,8 +40,8 @@ NOME_P = {"dia": "do dia", "semana": "da semana", "mes": "do mês"}
 def nome(d):   # 09/11/2026: Top N (5 a 10) — o Trending às vezes traz menos de 10 projetos
     return f"Top {len(d['top10'])} {NOME_P[d['modo']]}"
 PROIBIDO = re.compile(r"\b(tu|teu|tua|teus|tuas|contigo|segue o canal|se inscreve|inscreva-se|mort[eoa]s?|morreu|óbitos?)\b", re.I)
-ESTILO = ("Estilo foto cARCKHÉtográfica realista de impacto, como pôster de filme: UM único objeto ou assunto principal, grande, "
-          "na metade de CIMA do quadro, numa AÇêO ou estado dramático; luz dramática de cARCKHÉ (foco forte ou contraluz com "
+ESTILO = ("Estilo foto cinematográfica realista de impacto, como pôster de filme: UM único objeto ou assunto principal, grande, "
+          "na metade de CIMA do quadro, numa AÇêO ou estado dramático; luz dramática de cinema (foco forte ou contraluz com "
           "recorte), sombras profundas, contraste alto; luz do assunto amarela (#FACC15) ou, se houver perigo, vermelha (#ff2a1f); "
           "fundo liso e escuro (#0a0a14), a metade de baixo escura e vazia. Sem logotipo de empresa, sem marca d'água, sem pessoas "
           "reconhecíveis (rostos de lado, na sombra ou de costas).")
