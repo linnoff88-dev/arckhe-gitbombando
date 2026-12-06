@@ -78,7 +78,7 @@ systemctl --user enable --now gitbombando-retrato.timer gitbombando-grade-{dia,t
 - **Cada projeto:** cartão com `#posição`, foto do dono, nome, o que faz em português, linguagem, total de estrelas e data de
   criação. Embaixo, o contador das estrelas ganhas chegando ao número no instante em que é dito e o gráfico: a curva por hora
   (dia) ou por dia (semana/mês) quando já há retratos, ou "antes × agora" com o crescimento em %.
-- **Fecho:** pergunta em caixa vermelha, o gesto do comentário sendo digitado e a pílula https://linnoff88-dev.github.io/arckhe-gitbombando.
+- **Fecho:** pergunta em caixa vermelha, o gesto do comentário sendo digitado e a pílula https://linnoff88-dev.github.io/arckhe-gitbombando/
 
 ## Os carrosséis
 
@@ -86,7 +86,7 @@ systemctl --user enable --now gitbombando-retrato.timer gitbombando-grade-{dia,t
   a soma das estrelas.
 - **Um slide por projeto** (do #1 em diante): posição, nome, gancho de 2 linhas, o print do README com as estrelas ganhas, "O que
   é", 2 benefícios, "como usa" em 3 passos e o link do repositório com o total de estrelas.
-- **Fecho:** "os links estão na legenda", a lista dos projetos, a agenda do dia e https://linnoff88-dev.github.io/arckhe-gitbombando. A legenda traz os links.
+- **Fecho:** "os links estão na legenda", a lista dos projetos, a agenda do dia e https://linnoff88-dev.github.io/arckhe-gitbombando/ A legenda traz os links.
 - **Áreas:** segunda agentes de IA · terça Claude Code e MCP · quarta IA para vídeo e imagem · quinta segurança · sexta
   automação · sábado dev web e apps · domingo IA no seu PC (`carrossel/area.py`, `AREAS`).
 
